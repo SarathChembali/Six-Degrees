@@ -55,7 +55,7 @@
   {
    "name": "Perseus",
    "category": "mythology",
-   "qid": "Q10511"
+   "hint": "Greek hero"
   },
   {
    "name": "Prometheus",
@@ -159,7 +159,7 @@
   {
    "name": "Pegasus",
    "category": "mythology",
-   "qid": "Q8864"
+   "hint": "winged horse"
   },
   {
    "name": "Minotaur",
@@ -235,12 +235,12 @@
   {
    "name": "Penicillin",
    "category": "concept",
-   "qid": "Q96398751"
+   "hint": "antibiotic"
   },
   {
    "name": "DNA",
    "category": "concept",
-   "qid": "Q223970"
+   "hint": "molecule"
   },
   {
    "name": "Telephone",
@@ -250,7 +250,7 @@
   {
    "name": "Incandescent light bulb",
    "category": "concept",
-   "qid": "Q47616"
+   "hint": "electric light"
   },
   {
    "name": "Apollo 11",
@@ -647,7 +647,7 @@
   {
    "name": "Queen Victoria",
    "category": "person",
-   "qid": "Q235199"
+   "hint": "monarch"
   },
   {
    "name": "Elizabeth II",
@@ -908,7 +908,7 @@
   {
    "name": "Sony",
    "category": "organization",
-   "qid": "Q396898"
+   "hint": "Japanese conglomerate"
   },
   {
    "name": "Samsung Electronics",
@@ -1005,7 +1005,7 @@
   {
    "name": "China",
    "category": "place",
-   "qid": "Q29520"
+   "qid": "Q148"
   },
   {
    "name": "Great Wall of China",
@@ -1195,17 +1195,17 @@
   {
    "name": "Pizza",
    "category": "concept",
-   "qid": "Q398355"
+   "hint": "Italian dish"
   },
   {
    "name": "Sushi",
    "category": "concept",
-   "qid": "Q538058"
+   "hint": "Japanese dish"
   },
   {
    "name": "Chocolate",
    "category": "concept",
-   "qid": "Q861001"
+   "hint": "food made from cocoa"
   },
   {
    "name": "Coffee",
@@ -1215,12 +1215,12 @@
   {
    "name": "Tea",
    "category": "concept",
-   "qid": "Q3243556"
+   "hint": "beverage"
   },
   {
    "name": "Lion",
    "category": "concept",
-   "qid": "Q23013699"
+   "hint": "species"
   },
   {
    "name": "Giant panda",
@@ -1235,12 +1235,27 @@
   {
    "name": "Kangaroo",
    "category": "concept",
-   "qid": "Q242156"
+   "hint": "marsupial"
   },
   {
    "name": "iPhone",
    "category": "concept",
    "qid": "Q2766"
+  },
+  {
+   "name": "South Africa",
+   "category": "place",
+   "hint": "country"
+  },
+  {
+   "name": "South Korea",
+   "category": "place",
+   "hint": "country"
+  },
+  {
+   "name": "Soviet Union",
+   "category": "place",
+   "hint": "state"
   }
  ]
 }

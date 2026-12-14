@@ -167,7 +167,7 @@ const allIds = [...new Set([...manualIds, ...seedById.keys()])].sort();
 console.log(`Fetching labels for ${seedById.size} seeds…`);
 const labels = await fetchLabels([...seedById.keys()]);
 const names = new Map<string, string>(manual.entities.map((e) => [e.id, e.name]));
-for (const [id, l] of labels) if (!names.has(id)) names.set(id, l.label);
+for (const [id, seed] of seedById) if (!names.has(id)) names.set(id, seed.name);
 
 console.log(`Fetching approved facts between ${allIds.length} entities…`);
 const facts = await fetchFacts(allIds);
@@ -176,10 +176,14 @@ const entities: EntityInput[] = [...seedById.values()]
   .filter((s) => !manualIds.has(s.qid!))
   .map((s) => {
     const l = labels.get(s.qid!);
+    // The seed's name is the player-facing name; Wikidata's label becomes a search alias if different.
+    const aliases = [...new Set([l?.label, ...(l?.aliases ?? [])])].filter(
+      (x): x is string => !!x && x.toLowerCase() !== s.name.toLowerCase(),
+    );
     return {
       id: s.qid!,
-      name: l?.label ? l.label.charAt(0).toUpperCase() + l.label.slice(1) : s.name,
-      aliases: l?.aliases ?? [],
+      name: s.name,
+      aliases: aliases.slice(0, 5),
       category: s.category,
       description: l?.description ? l.description.charAt(0).toUpperCase() + l.description.slice(1) : '',
       ...(s.hub ? { hub: true } : {}),
