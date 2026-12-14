@@ -55,7 +55,8 @@
   {
    "name": "Perseus",
    "category": "mythology",
-   "hint": "Greek hero"
+   "hint": "Greek hero",
+   "qid": "Q130832"
   },
   {
    "name": "Prometheus",
@@ -160,7 +161,8 @@
   {
    "name": "Pegasus",
    "category": "mythology",
-   "hint": "mythological winged horse"
+   "hint": "mythological winged horse",
+   "qid": "Q162797"
   },
   {
    "name": "Minotaur",
@@ -241,12 +243,14 @@
   {
    "name": "Penicillin",
    "category": "concept",
-   "hint": "antibiotic"
+   "hint": "antibiotic",
+   "qid": "Q12190"
   },
   {
    "name": "DNA",
    "category": "concept",
-   "hint": "molecule"
+   "hint": "molecule",
+   "qid": "Q7430"
   },
   {
    "name": "Telephone",
@@ -258,7 +262,8 @@
    "name": "Incandescent light bulb",
    "category": "concept",
    "hint": "electric light",
-   "the": true
+   "the": true,
+   "qid": "Q47616"
   },
   {
    "name": "Apollo 11",
@@ -660,7 +665,8 @@
   {
    "name": "Queen Victoria",
    "category": "person",
-   "hint": "Queen of the United Kingdom"
+   "hint": "Queen of the United Kingdom",
+   "qid": "Q120065877"
   },
   {
    "name": "Elizabeth II",
@@ -924,7 +930,8 @@
   {
    "name": "Sony",
    "category": "organization",
-   "hint": "Japanese multinational conglomerate"
+   "hint": "Japanese multinational conglomerate",
+   "qid": "Q6014034"
   },
   {
    "name": "Samsung Electronics",
@@ -951,7 +958,8 @@
   {
    "name": "Coca-Cola",
    "category": "organization",
-   "hint": "soft drink"
+   "hint": "soft drink",
+   "qid": "Q2813"
   },
   {
    "name": "McDonald's",
@@ -1220,32 +1228,38 @@
   {
    "name": "Pizza",
    "category": "concept",
-   "hint": "Italian dish"
+   "hint": "Italian dish",
+   "qid": "Q177"
   },
   {
    "name": "Sushi",
    "category": "concept",
-   "hint": "Japanese dish"
+   "hint": "Japanese dish",
+   "qid": "Q46383"
   },
   {
    "name": "Chocolate",
    "category": "concept",
-   "hint": "food made from cocoa"
+   "hint": "food made from cocoa",
+   "qid": "Q195"
   },
   {
    "name": "Coffee",
    "category": "concept",
-   "hint": "brewed drink"
+   "hint": "brewed drink",
+   "qid": "Q8486"
   },
   {
    "name": "Tea",
    "category": "concept",
-   "hint": "beverage"
+   "hint": "beverage",
+   "qid": "Q6097"
   },
   {
    "name": "Lion",
    "category": "concept",
-   "hint": "species of big cat"
+   "hint": "species of big cat",
+   "qid": "Q140"
   },
   {
    "name": "Giant panda",
@@ -1260,7 +1274,8 @@
   {
    "name": "Kangaroo",
    "category": "concept",
-   "hint": "marsupial"
+   "hint": "marsupial",
+   "qid": "Q5070208"
   },
   {
    "name": "iPhone",
@@ -1289,39 +1304,46 @@
   {
    "name": "Kingdom of England",
    "category": "place",
-   "hint": "kingdom"
+   "hint": "kingdom",
+   "qid": "Q179876"
   },
   {
    "name": "Ancient Egypt",
    "category": "place",
-   "hint": "civilization"
+   "hint": "civilization",
+   "qid": "Q11768"
   },
   {
    "name": "Ancient Greece",
    "category": "place",
-   "hint": "civilization"
+   "hint": "civilization",
+   "qid": "Q11772"
   },
   {
    "name": "Ancient Rome",
    "category": "place",
-   "hint": "civilization"
+   "hint": "civilization",
+   "qid": "Q18287233"
   },
   {
    "name": "Mongol Empire",
    "category": "place",
    "hint": "empire",
-   "the": true
+   "the": true,
+   "qid": "Q12557"
   },
   {
    "name": "Kingdom of Great Britain",
    "category": "place",
-   "hint": "state"
+   "hint": "state",
+   "qid": "Q161885"
   },
   {
    "name": "Spanish Empire",
    "category": "place",
    "hint": "empire",
-   "the": true
+   "the": true,
+   "qid": "Q80702"
   }
  ]
 }

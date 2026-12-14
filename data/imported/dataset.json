@@ -269,7 +269,8 @@
    "name": "Trojan War",
    "aliases": [],
    "category": "mythology",
-   "description": "Legendary war in Greek mythology"
+   "description": "Legendary war in Greek mythology",
+   "the": true
   },
   {
    "id": "Q80344",
@@ -283,15 +284,11 @@
    "description": "Mountain in Elassona municipality, Greece"
   },
   {
-   "id": "Q8864",
+   "id": "Q162797",
    "name": "Pegasus",
-   "aliases": [
-    "Peg",
-    "Pegasi",
-    "Pegasus (constellation)"
-   ],
+   "aliases": [],
    "category": "mythology",
-   "description": "Constellation in the northern celestial hemisphere"
+   "description": "Mythological creature in Greek mythology"
   },
   {
    "id": "Q129866",
@@ -378,7 +375,8 @@
     "ISS"
    ],
    "category": "concept",
-   "description": "Modular space station in low Earth orbit"
+   "description": "Modular space station in low Earth orbit",
+   "the": true
   },
   {
    "id": "Q2513",
@@ -389,7 +387,8 @@
     "Hubble"
    ],
    "category": "concept",
-   "description": "NASA and ESA space telescope (launched 1990)"
+   "description": "NASA and ESA space telescope (launched 1990)",
+   "the": true
   },
   {
    "id": "Q186447",
@@ -401,7 +400,8 @@
     "Next Generation Space Telescope"
    ],
    "category": "concept",
-   "description": "NASA/ESA/CSA space infrared telescope launched in 2021"
+   "description": "NASA/ESA/CSA space infrared telescope launched in 2021",
+   "the": true
   },
   {
    "id": "Q321",
@@ -414,7 +414,8 @@
     "Celestial River"
    ],
    "category": "concept",
-   "description": "Galaxy containing our Solar System"
+   "description": "Galaxy containing our Solar System",
+   "the": true
   },
   {
    "id": "Q23054",
@@ -433,28 +434,39 @@
     "Einstein Theory of Relativity"
    ],
    "category": "concept",
-   "description": "Two interrelated physics theories by Albert Einstein"
+   "description": "Two interrelated physics theories by Albert Einstein",
+   "the": true
   },
   {
-   "id": "Q96398751",
+   "id": "Q12190",
    "name": "Penicillin",
-   "aliases": [],
+   "aliases": [
+    "pen",
+    "penicillin antibiotic",
+    "penicillins",
+    "PCN"
+   ],
    "category": "concept",
-   "description": "IBA official Cocktail"
+   "description": "Group of antibiotics derived from Penicillium fungi"
   },
   {
-   "id": "Q223970",
+   "id": "Q7430",
    "name": "DNA",
-   "aliases": [],
+   "aliases": [
+    "deoxyribonucleic acid",
+    "DNA spiral",
+    "deoxyribose nucleic acid"
+   ],
    "category": "concept",
-   "description": "Wikimedia disambiguation page"
+   "description": "Molecule that encodes the genetic instructions used in the development and functioning of all known living organisms and many viruses"
   },
   {
    "id": "Q188770",
    "name": "Telephone",
    "aliases": [],
    "category": "concept",
-   "description": "2010 single by Lady Gaga ft. Beyoncé"
+   "description": "2010 single by Lady Gaga ft. Beyoncé",
+   "the": true
   },
   {
    "id": "Q47616",
@@ -467,7 +479,8 @@
     "electric lamp"
    ],
    "category": "concept",
-   "description": "Electric light bulb with a resistively heated wire filament"
+   "description": "Electric light bulb with a resistively heated wire filament",
+   "the": true
   },
   {
    "id": "Q43653",
@@ -511,7 +524,8 @@
    "name": "French Revolution",
    "aliases": [],
    "category": "event",
-   "description": "A period of political and societal change in France from 1789 to 1799"
+   "description": "A period of political and societal change in France from 1789 to 1799",
+   "the": true
   },
   {
    "id": "Q41520",
@@ -521,7 +535,8 @@
     "The Championships, Wimbledon"
    ],
    "category": "event",
-   "description": "Tennis tournament held in London"
+   "description": "Tennis tournament held in London",
+   "the": true
   },
   {
    "id": "Q1968",
@@ -545,7 +560,8 @@
     "Grammy"
    ],
    "category": "event",
-   "description": "American award for achievements in music"
+   "description": "American award for achievements in music",
+   "the": true
   },
   {
    "id": "Q276",
@@ -557,7 +573,8 @@
     "Eurosong"
    ],
    "category": "event",
-   "description": "Annual song competition held among the members of the European Broadcasting Union"
+   "description": "Annual song competition held among the members of the European Broadcasting Union",
+   "the": true
   },
   {
    "id": "Q19020",
@@ -567,7 +584,8 @@
     "Oscars"
    ],
    "category": "event",
-   "description": "Annual awards for cinematic achievements"
+   "description": "Annual awards for cinematic achievements",
+   "the": true
   },
   {
    "id": "Q7327",
@@ -1385,11 +1403,11 @@
    "description": "Founding Father and first U.S. president (1732–1799)"
   },
   {
-   "id": "Q235199",
+   "id": "Q120065877",
    "name": "Queen Victoria",
    "aliases": [],
    "category": "person",
-   "description": "Wikimedia disambiguation page"
+   "description": "Painting by Eliza Anne Leslie-Melville (1829–1919), The Royal United Services Institute for Defence and Security Studies"
   },
   {
    "id": "Q9682",
@@ -1529,7 +1547,8 @@
     "Hom. Il."
    ],
    "category": "creative_work",
-   "description": "Epic poem attributed to Homer"
+   "description": "Epic poem attributed to Homer",
+   "the": true
   },
   {
    "id": "Q35160",
@@ -1540,7 +1559,8 @@
     "Hom. Od."
    ],
    "category": "creative_work",
-   "description": "Epic poem attributed to Homer"
+   "description": "Epic poem attributed to Homer",
+   "the": true
   },
   {
    "id": "Q208460",
@@ -1621,7 +1641,8 @@
    "name": "Sistine Chapel ceiling",
    "aliases": [],
    "category": "creative_work",
-   "description": "Cycle of frescoes by Michelangelo"
+   "description": "Cycle of frescoes by Michelangelo",
+   "the": true
   },
   {
    "id": "Q25442668",
@@ -1910,7 +1931,8 @@
     "Rijksmuseum Amsterdam"
    ],
    "category": "organization",
-   "description": "Museum in Amsterdam, Netherlands"
+   "description": "Museum in Amsterdam, Netherlands",
+   "the": true
   },
   {
    "id": "Q188740",
@@ -1922,7 +1944,8 @@
     "Museum of Modern Art New York"
    ],
    "category": "organization",
-   "description": "Art museum in Manhattan in New York City, New York, United States"
+   "description": "Art museum in Manhattan in New York City, New York, United States",
+   "the": true
   },
   {
    "id": "Q2813",
@@ -2119,7 +2142,8 @@
     "The Great Wall of China"
    ],
    "category": "place",
-   "description": "Series of fortifications built along the historical border of China"
+   "description": "Series of fortifications built along the historical border of China",
+   "the": true
   },
   {
    "id": "Q668",
@@ -2142,7 +2166,8 @@
     "the Taj Mahal"
    ],
    "category": "place",
-   "description": "Marble mausoleum in Agra, India"
+   "description": "Marble mausoleum in Agra, India",
+   "the": true
   },
   {
    "id": "Q79",
@@ -2164,7 +2189,8 @@
     "Giza Pyramids"
    ],
    "category": "place",
-   "description": "Archaeological site on the Giza Plateau, Egypt"
+   "description": "Archaeological site on the Giza Plateau, Egypt",
+   "the": true
   },
   {
    "id": "Q41",
@@ -2245,7 +2271,8 @@
     "Opera House"
    ],
    "category": "place",
-   "description": "Multi-venue performing arts centre in Sydney, New South Wales, Australia"
+   "description": "Multi-venue performing arts centre in Sydney, New South Wales, Australia",
+   "the": true
   },
   {
    "id": "Q16",
@@ -2320,7 +2347,8 @@
     "Flavian Amphitheater"
    ],
    "category": "place",
-   "description": "Ancient Roman amphitheatre, a landmark of Rome, Italy"
+   "description": "Ancient Roman amphitheatre, a landmark of Rome, Italy",
+   "the": true
   },
   {
    "id": "Q237",
@@ -2356,7 +2384,8 @@
     "350 Fifth Avenue"
    ],
    "category": "place",
-   "description": "Skyscraper located in Midtown Manhattan, New York City, USA"
+   "description": "Skyscraper located in Midtown Manhattan, New York City, USA",
+   "the": true
   },
   {
    "id": "Q513",
@@ -2395,7 +2424,8 @@
     "NED"
    ],
    "category": "place",
-   "description": "One of the four autonomous countries of the Kingdom of the Netherlands; with territories in the Caribbean"
+   "description": "One of the four autonomous countries of the Kingdom of the Netherlands; with territories in the Caribbean",
+   "the": true
   },
   {
    "id": "Q727",
@@ -2523,7 +2553,8 @@
     "Roman period"
    ],
    "category": "place",
-   "description": "Period of Ancient Rome following the Republic"
+   "description": "Period of Ancient Rome following the Republic",
+   "the": true
   },
   {
    "id": "Q1297",
@@ -2552,49 +2583,57 @@
    "description": "City in and county seat of King County, State of Washington, United States"
   },
   {
-   "id": "Q3905956",
+   "id": "Q177",
    "name": "Pizza",
-   "aliases": [],
+   "aliases": [
+    "pie",
+    "pizza pie",
+    "🍕",
+    "Pie"
+   ],
    "category": "concept",
-   "description": "Italian disc jockey (born 1961)"
+   "description": "Italian universal popular dish with a flat dough-based base and toppings"
   },
   {
-   "id": "Q538058",
+   "id": "Q46383",
    "name": "Sushi",
    "aliases": [],
    "category": "concept",
-   "description": "Wikimedia disambiguation page"
+   "description": "Portioned prepared vinegared rice topped or rolled with other ingredients"
   },
   {
-   "id": "Q5103592",
+   "id": "Q195",
    "name": "Chocolate",
    "aliases": [],
    "category": "concept",
-   "description": "Song from The Time"
+   "description": "Nutritionally dense or sweet food product from the seed of Theobroma cacao - cocoa bean"
   },
   {
-   "id": "Q442470",
+   "id": "Q8486",
    "name": "Coffee",
    "aliases": [],
    "category": "concept",
-   "description": "Wikimedia disambiguation page"
+   "description": "Brewed beverage made from seeds of Coffea genus"
   },
   {
-   "id": "Q3243556",
+   "id": "Q6097",
    "name": "Tea",
-   "aliases": [
-    "Tea, South Dakota",
-    "Tea, SD"
-   ],
-   "category": "concept",
-   "description": "City in South Dakota, United States of America"
-  },
-  {
-   "id": "Q23013699",
-   "name": "Lion",
    "aliases": [],
    "category": "concept",
-   "description": "2016 film directed by Garth Davis"
+   "description": "Brewed drink made from tea leaves"
+  },
+  {
+   "id": "Q140",
+   "name": "Lion",
+   "aliases": [
+    "African lion",
+    "the lion",
+    "Asiatic lion",
+    "Panthera leo",
+    "q140"
+   ],
+   "category": "concept",
+   "description": "Species of big cat"
   },
   {
    "id": "Q33602",
@@ -2620,11 +2659,15 @@
    "description": "Species of bird of prey found in North America"
   },
   {
-   "id": "Q242156",
+   "id": "Q5070208",
    "name": "Kangaroo",
-   "aliases": [],
+   "aliases": [
+    "roo",
+    "Macropus",
+    "🦘"
+   ],
    "category": "concept",
-   "description": "Wikimedia disambiguation page"
+   "description": "Common name for some marsupials indigenous to Australia in the family Macropodidae"
   },
   {
    "id": "Q2766",
@@ -2675,7 +2718,90 @@
     "the Soviets"
    ],
    "category": "place",
-   "description": "Former country in Eurasia (1922–1991)"
+   "description": "Former country in Eurasia (1922–1991)",
+   "the": true
+  },
+  {
+   "id": "Q179876",
+   "name": "Kingdom of England",
+   "aliases": [
+    "England"
+   ],
+   "category": "place",
+   "description": "Historic kingdom on the British Isles (927–1649; 1660–1707)"
+  },
+  {
+   "id": "Q11768",
+   "name": "Ancient Egypt",
+   "aliases": [
+    "Ta-Kemet",
+    "Ta-Meri",
+    "Ta-Ui",
+    "Egypt, Ancient"
+   ],
+   "category": "place",
+   "description": "Egyptian civilization from the 4th millennium BC"
+  },
+  {
+   "id": "Q11772",
+   "name": "Ancient Greece",
+   "aliases": [
+    "Greek antiquity",
+    "Greece",
+    "Hellas",
+    "classical Greece"
+   ],
+   "category": "place",
+   "description": "Greek civilization from 1200 BC to 600 AD"
+  },
+  {
+   "id": "Q18287233",
+   "name": "Ancient Rome",
+   "aliases": [
+    "ancient Roma",
+    "Rome (ancient city)",
+    "ancient city of Rome",
+    "Roma",
+    "Roma (ancient city)"
+   ],
+   "category": "place",
+   "description": "Ancient city in the Apennine Peninsula; capital city of the Roman Kingdom and Roman Republic as well as at times the Roman Empire; origin of the Roman civilization"
+  },
+  {
+   "id": "Q12557",
+   "name": "Mongol Empire",
+   "aliases": [
+    "Mongolian Empire",
+    "Great Mongol Nation"
+   ],
+   "category": "place",
+   "description": "13th- and 14th-century empire originating in Mongolia",
+   "the": true
+  },
+  {
+   "id": "Q161885",
+   "name": "Kingdom of Great Britain",
+   "aliases": [
+    "United Kingdom of Great Britain",
+    "UKGB",
+    "UK",
+    "GB",
+    "Great Britain"
+   ],
+   "category": "place",
+   "description": "Constitutional monarchy in Western Europe (1707–1800)"
+  },
+  {
+   "id": "Q80702",
+   "name": "Spanish Empire",
+   "aliases": [
+    "Imperio español",
+    "Monarquía universal Española",
+    "Monarquía Hispánica"
+   ],
+   "category": "place",
+   "description": "Colonial empire governed by Spain between 1492 and 1976",
+   "the": true
   }
  ],
  "relationships": [
@@ -2706,11 +2832,11 @@
    "source": "Q10285",
    "target": "Q38",
    "type": "located_in",
-   "explanation": "Colosseum is in Italy.",
+   "explanation": "The Colosseum is in Italy.",
    "reference": "https://www.wikidata.org/wiki/Q10285#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Italy is home to Colosseum."
+   "reverseExplanation": "Italy is home to the Colosseum."
   },
   {
    "id": "wd-Q1035-P69-Q35794",
@@ -2728,11 +2854,11 @@
    "source": "Q103916",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Academy Award for Best Actor is in United States.",
+   "explanation": "The Academy Award for Best Actor is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q103916#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Academy Award for Best Actor."
+   "reverseExplanation": "The United States is home to the Academy Award for Best Actor."
   },
   {
    "id": "wd-Q1048-P451-Q635",
@@ -2750,11 +2876,11 @@
    "source": "Q10520",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "David Beckham is a citizen of United Kingdom.",
+   "explanation": "David Beckham is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q10520#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of David Beckham."
+   "reverseExplanation": "The United Kingdom is the home country of David Beckham."
   },
   {
    "id": "wd-Q10520-P54-Q18656",
@@ -2794,11 +2920,11 @@
    "source": "Q10993",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Tiger Woods is a citizen of United States.",
+   "explanation": "Tiger Woods is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q10993#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Tiger Woods."
+   "reverseExplanation": "The United States is the home country of Tiger Woods."
   },
   {
    "id": "wd-Q10993-P69-Q41506",
@@ -2816,11 +2942,11 @@
    "source": "Q11036",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "The Rolling Stones comes from United Kingdom.",
+   "explanation": "The Rolling Stones comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q11036#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where The Rolling Stones comes from."
+   "reverseExplanation": "The United Kingdom is where The Rolling Stones comes from."
   },
   {
    "id": "wd-Q111-P138-Q112",
@@ -2838,11 +2964,11 @@
    "source": "Q111",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Mars orbits Sun.",
+   "explanation": "Mars orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q111#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Mars."
+   "reverseExplanation": "The Sun is orbited by Mars."
   },
   {
    "id": "wd-Q112-P22-Q4649",
@@ -2871,22 +2997,22 @@
    "source": "Q1130849",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "Liverpool F.C. is in United Kingdom.",
+   "explanation": "Liverpool F.C. is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q1130849#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to Liverpool F.C.."
+   "reverseExplanation": "The United Kingdom is home to Liverpool F.C.."
   },
   {
    "id": "wd-Q11459-P27-Q30",
    "source": "Q11459",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Serena Williams is a citizen of United States.",
+   "explanation": "Serena Williams is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q11459#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Serena Williams."
+   "reverseExplanation": "The United States is the home country of Serena Williams."
   },
   {
    "id": "wd-Q1150-P22-Q4649",
@@ -2909,6 +3035,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "Portugal is the home country of Cristiano Ronaldo."
+  },
+  {
+   "id": "wd-Q11768-P17-Q79",
+   "source": "Q11768",
+   "target": "Q79",
+   "type": "located_in",
+   "explanation": "Ancient Egypt is in Egypt.",
+   "reference": "https://www.wikidata.org/wiki/Q11768#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Egypt is home to Ancient Egypt."
   },
   {
    "id": "wd-Q1189-P27-Q766",
@@ -2937,11 +3074,11 @@
    "source": "Q1203",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "John Lennon is a citizen of United Kingdom.",
+   "explanation": "John Lennon is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q1203#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of John Lennon."
+   "reverseExplanation": "The United Kingdom is the home country of John Lennon."
   },
   {
    "id": "wd-Q1203-P463-Q1299",
@@ -2970,11 +3107,22 @@
    "source": "Q121783",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Los Angeles Lakers is in United States.",
+   "explanation": "Los Angeles Lakers is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q121783#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Los Angeles Lakers."
+   "reverseExplanation": "The United States is home to Los Angeles Lakers."
+  },
+  {
+   "id": "wd-Q12190-P61-Q37064",
+   "source": "Q12190",
+   "target": "Q37064",
+   "type": "discovered_by",
+   "explanation": "Penicillin was discovered or invented by Alexander Fleming.",
+   "reference": "https://www.wikidata.org/wiki/Q12190#P61",
+   "bidirectional": true,
+   "reverseType": "discovered",
+   "reverseExplanation": "Alexander Fleming discovered or invented Penicillin."
   },
   {
    "id": "wd-Q122248-P22-Q34201",
@@ -2992,44 +3140,55 @@
    "source": "Q12418",
    "target": "Q90",
    "type": "located_in",
-   "explanation": "Mona Lisa is located in Paris.",
+   "explanation": "The Mona Lisa is located in Paris.",
    "reference": "https://www.wikidata.org/wiki/Q12418#P131",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Paris contains Mona Lisa."
+   "reverseExplanation": "Paris contains the Mona Lisa."
   },
   {
    "id": "wd-Q12418-P17-Q142",
    "source": "Q12418",
    "target": "Q142",
    "type": "located_in",
-   "explanation": "Mona Lisa is in France.",
+   "explanation": "The Mona Lisa is in France.",
    "reference": "https://www.wikidata.org/wiki/Q12418#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "France is home to Mona Lisa."
+   "reverseExplanation": "France is home to the Mona Lisa."
   },
   {
    "id": "wd-Q12501-P17-Q148",
    "source": "Q12501",
    "target": "Q148",
    "type": "located_in",
-   "explanation": "Great Wall of China is in China.",
+   "explanation": "The Great Wall of China is in China.",
    "reference": "https://www.wikidata.org/wiki/Q12501#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "China is home to Great Wall of China."
+   "reverseExplanation": "China is home to the Great Wall of China."
   },
   {
    "id": "wd-Q12508-P17-Q79",
    "source": "Q12508",
    "target": "Q79",
    "type": "located_in",
-   "explanation": "Giza pyramid complex is in Egypt.",
+   "explanation": "The Giza pyramid complex is in Egypt.",
    "reference": "https://www.wikidata.org/wiki/Q12508#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Egypt is home to Giza pyramid complex."
+   "reverseExplanation": "Egypt is home to the Giza pyramid complex."
+  },
+  {
+   "id": "wd-Q12508-P495-Q11768",
+   "source": "Q12508",
+   "target": "Q11768",
+   "type": "from_country",
+   "explanation": "The Giza pyramid complex comes from Ancient Egypt.",
+   "reference": "https://www.wikidata.org/wiki/Q12508#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "Ancient Egypt is where the Giza pyramid complex comes from."
   },
   {
    "id": "wd-Q128109-P159-Q1297",
@@ -3047,11 +3206,11 @@
    "source": "Q128109",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Chicago Bulls is in United States.",
+   "explanation": "Chicago Bulls is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q128109#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Chicago Bulls."
+   "reverseExplanation": "The United States is home to Chicago Bulls."
   },
   {
    "id": "wd-Q128910-P17-Q38",
@@ -3091,22 +3250,22 @@
    "source": "Q1297",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Chicago is in United States.",
+   "explanation": "Chicago is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q1297#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Chicago."
+   "reverseExplanation": "The United States is home to Chicago."
   },
   {
    "id": "wd-Q1299-P495-Q145",
    "source": "Q1299",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "The Beatles comes from United Kingdom.",
+   "explanation": "The Beatles comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q1299#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where The Beatles comes from."
+   "reverseExplanation": "The United Kingdom is where The Beatles comes from."
   },
   {
    "id": "wd-Q1299-P800-Q173643",
@@ -3146,33 +3305,33 @@
    "source": "Q13371",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Harvard University is in United States.",
+   "explanation": "Harvard University is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q13371#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Harvard University."
+   "reverseExplanation": "The United States is home to Harvard University."
   },
   {
    "id": "wd-Q13417189-P495-Q145",
    "source": "Q13417189",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Interstellar comes from United Kingdom.",
+   "explanation": "Interstellar comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q13417189#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Interstellar comes from."
+   "reverseExplanation": "The United Kingdom is where Interstellar comes from."
   },
   {
    "id": "wd-Q13417189-P495-Q30",
    "source": "Q13417189",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Interstellar comes from United States.",
+   "explanation": "Interstellar comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q13417189#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Interstellar comes from."
+   "reverseExplanation": "The United States is where Interstellar comes from."
   },
   {
    "id": "wd-Q13417189-P57-Q25191",
@@ -3212,22 +3371,22 @@
    "source": "Q134773",
    "target": "Q103916",
    "type": "won",
-   "explanation": "Forrest Gump received the Academy Award for Best Actor.",
+   "explanation": "Forrest Gump received the the Academy Award for Best Actor.",
    "reference": "https://www.wikidata.org/wiki/Q134773#P166",
    "bidirectional": true,
    "reverseType": "awarded_to",
-   "reverseExplanation": "Academy Award for Best Actor was awarded to Forrest Gump."
+   "reverseExplanation": "The Academy Award for Best Actor was awarded to Forrest Gump."
   },
   {
    "id": "wd-Q134773-P495-Q30",
    "source": "Q134773",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Forrest Gump comes from United States.",
+   "explanation": "Forrest Gump comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q134773#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Forrest Gump comes from."
+   "reverseExplanation": "The United States is where Forrest Gump comes from."
   },
   {
    "id": "wd-Q13909-P26-Q35332",
@@ -3245,11 +3404,11 @@
    "source": "Q13909",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Angelina Jolie is a citizen of United States.",
+   "explanation": "Angelina Jolie is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q13909#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Angelina Jolie."
+   "reverseExplanation": "The United States is the home country of Angelina Jolie."
   },
   {
    "id": "wd-Q1422-P17-Q38",
@@ -3289,11 +3448,11 @@
    "source": "Q142",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "France took part in International Space Station.",
+   "explanation": "France took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q142#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured France."
+   "reverseExplanation": "The International Space Station featured France."
   },
   {
    "id": "wd-Q142-P47-Q155",
@@ -3355,11 +3514,11 @@
    "source": "Q145",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "United Kingdom took part in International Space Station.",
+   "explanation": "The United Kingdom took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q145#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured United Kingdom."
+   "reverseExplanation": "The International Space Station featured the United Kingdom."
   },
   {
    "id": "wd-Q148-P47-Q159",
@@ -3371,6 +3530,17 @@
    "bidirectional": true,
    "reverseType": "borders",
    "reverseExplanation": "Russia shares a border with China."
+  },
+  {
+   "id": "wd-Q148-P47-Q17",
+   "source": "Q148",
+   "target": "Q17",
+   "type": "borders",
+   "explanation": "China shares a border with Japan.",
+   "reference": "https://www.wikidata.org/wiki/Q148#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Japan shares a border with China."
   },
   {
    "id": "wd-Q148-P47-Q668",
@@ -3432,66 +3602,66 @@
    "source": "Q15180",
    "target": "Q649",
    "type": "capital",
-   "explanation": "Moscow is the capital of Soviet Union.",
+   "explanation": "Moscow is the capital of the Soviet Union.",
    "reference": "https://www.wikidata.org/wiki/Q15180#P36",
    "bidirectional": true,
    "reverseType": "capital_of",
-   "reverseExplanation": "Moscow is the capital of Soviet Union."
+   "reverseExplanation": "Moscow is the capital of the Soviet Union."
   },
   {
    "id": "wd-Q15180-P47-Q148",
    "source": "Q15180",
    "target": "Q148",
    "type": "borders",
-   "explanation": "Soviet Union shares a border with China.",
+   "explanation": "The Soviet Union shares a border with China.",
    "reference": "https://www.wikidata.org/wiki/Q15180#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "China shares a border with Soviet Union."
+   "reverseExplanation": "China shares a border with the Soviet Union."
   },
   {
    "id": "wd-Q15180-P47-Q17",
    "source": "Q15180",
    "target": "Q17",
    "type": "borders",
-   "explanation": "Soviet Union shares a border with Japan.",
+   "explanation": "The Soviet Union shares a border with Japan.",
    "reference": "https://www.wikidata.org/wiki/Q15180#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "Japan shares a border with Soviet Union."
+   "reverseExplanation": "Japan shares a border with the Soviet Union."
   },
   {
    "id": "wd-Q15180-P47-Q30",
    "source": "Q15180",
    "target": "Q30",
    "type": "borders",
-   "explanation": "Soviet Union shares a border with United States.",
+   "explanation": "The Soviet Union shares a border with the United States.",
    "reference": "https://www.wikidata.org/wiki/Q15180#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "United States shares a border with Soviet Union."
+   "reverseExplanation": "The United States shares a border with the Soviet Union."
   },
   {
    "id": "wd-Q15180-P47-Q36",
    "source": "Q15180",
    "target": "Q36",
    "type": "borders",
-   "explanation": "Soviet Union shares a border with Poland.",
+   "explanation": "The Soviet Union shares a border with Poland.",
    "reference": "https://www.wikidata.org/wiki/Q15180#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "Poland shares a border with Soviet Union."
+   "reverseExplanation": "Poland shares a border with the Soviet Union."
   },
   {
    "id": "wd-Q15228-P495-Q145",
    "source": "Q15228",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "The Lord of the Rings comes from United Kingdom.",
+   "explanation": "The Lord of the Rings comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q15228#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where The Lord of the Rings comes from."
+   "reverseExplanation": "The United Kingdom is where The Lord of the Rings comes from."
   },
   {
    "id": "wd-Q1524-P138-Q37122",
@@ -3520,11 +3690,11 @@
    "source": "Q155",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Brazil took part in International Space Station.",
+   "explanation": "Brazil took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q155#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Brazil."
+   "reverseExplanation": "The International Space Station featured Brazil."
   },
   {
    "id": "wd-Q155-P47-Q414",
@@ -3542,22 +3712,22 @@
    "source": "Q15862",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Queen comes from United Kingdom.",
+   "explanation": "Queen comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q15862#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Queen comes from."
+   "reverseExplanation": "The United Kingdom is where Queen comes from."
   },
   {
    "id": "wd-Q15869-P27-Q145",
    "source": "Q15869",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Freddie Mercury is a citizen of United Kingdom.",
+   "explanation": "Freddie Mercury is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q15869#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Freddie Mercury."
+   "reverseExplanation": "The United Kingdom is the home country of Freddie Mercury."
   },
   {
    "id": "wd-Q15869-P463-Q15862",
@@ -3575,22 +3745,33 @@
    "source": "Q159",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Russia took part in International Space Station.",
+   "explanation": "Russia took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q159#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Russia."
+   "reverseExplanation": "The International Space Station featured Russia."
+  },
+  {
+   "id": "wd-Q159-P47-Q17",
+   "source": "Q159",
+   "target": "Q17",
+   "type": "borders",
+   "explanation": "Russia shares a border with Japan.",
+   "reference": "https://www.wikidata.org/wiki/Q159#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Japan shares a border with Russia."
   },
   {
    "id": "wd-Q159-P47-Q30",
    "source": "Q159",
    "target": "Q30",
    "type": "borders",
-   "explanation": "Russia shares a border with United States.",
+   "explanation": "Russia shares a border with the United States.",
    "reference": "https://www.wikidata.org/wiki/Q159#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "United States shares a border with Russia."
+   "reverseExplanation": "The United States shares a border with Russia."
   },
   {
    "id": "wd-Q159-P47-Q34",
@@ -3641,11 +3822,44 @@
    "source": "Q1615",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Neil Armstrong is a citizen of United States.",
+   "explanation": "Neil Armstrong is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q1615#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Neil Armstrong."
+   "reverseExplanation": "The United States is the home country of Neil Armstrong."
+  },
+  {
+   "id": "wd-Q161885-P36-Q84",
+   "source": "Q161885",
+   "target": "Q84",
+   "type": "capital",
+   "explanation": "London is the capital of Kingdom of Great Britain.",
+   "reference": "https://www.wikidata.org/wiki/Q161885#P36",
+   "bidirectional": true,
+   "reverseType": "capital_of",
+   "reverseExplanation": "London is the capital of Kingdom of Great Britain."
+  },
+  {
+   "id": "wd-Q162797-P22-Q41127",
+   "source": "Q162797",
+   "target": "Q41127",
+   "type": "child_of",
+   "explanation": "Poseidon is Pegasus's father.",
+   "reference": "https://www.wikidata.org/wiki/Q162797#P22",
+   "bidirectional": true,
+   "reverseType": "father_of",
+   "reverseExplanation": "Poseidon is Pegasus's father."
+  },
+  {
+   "id": "wd-Q162797-P25-Q160730",
+   "source": "Q162797",
+   "target": "Q160730",
+   "type": "child_of",
+   "explanation": "Medusa is Pegasus's mother.",
+   "reference": "https://www.wikidata.org/wiki/Q162797#P25",
+   "bidirectional": true,
+   "reverseType": "mother_of",
+   "reverseExplanation": "Medusa is Pegasus's mother."
   },
   {
    "id": "wd-Q163872-P161-Q45772",
@@ -3663,22 +3877,22 @@
    "source": "Q163872",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "The Dark Knight comes from United Kingdom.",
+   "explanation": "The Dark Knight comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q163872#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where The Dark Knight comes from."
+   "reverseExplanation": "The United Kingdom is where The Dark Knight comes from."
   },
   {
    "id": "wd-Q163872-P495-Q30",
    "source": "Q163872",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "The Dark Knight comes from United States.",
+   "explanation": "The Dark Knight comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q163872#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where The Dark Knight comes from."
+   "reverseExplanation": "The United States is where The Dark Knight comes from."
   },
   {
    "id": "wd-Q163872-P57-Q25191",
@@ -3696,22 +3910,22 @@
    "source": "Q165219",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Robert Downey Jr. is a citizen of United States.",
+   "explanation": "Robert Downey Jr. is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q165219#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Robert Downey Jr.."
+   "reverseExplanation": "The United States is the home country of Robert Downey Jr.."
   },
   {
    "id": "wd-Q167726-P495-Q30",
    "source": "Q167726",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Jurassic Park comes from United States.",
+   "explanation": "Jurassic Park comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q167726#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Jurassic Park comes from."
+   "reverseExplanation": "The United States is where Jurassic Park comes from."
   },
   {
    "id": "wd-Q167726-P57-Q8877",
@@ -3751,33 +3965,44 @@
    "source": "Q16",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Canada took part in International Space Station.",
+   "explanation": "Canada took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q16#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Canada."
+   "reverseExplanation": "The International Space Station featured Canada."
   },
   {
    "id": "wd-Q16-P47-Q30",
    "source": "Q16",
    "target": "Q30",
    "type": "borders",
-   "explanation": "Canada shares a border with United States.",
+   "explanation": "Canada shares a border with the United States.",
    "reference": "https://www.wikidata.org/wiki/Q16#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "United States shares a border with Canada."
+   "reverseExplanation": "The United States shares a border with Canada."
   },
   {
    "id": "wd-Q170583-P495-Q145",
    "source": "Q170583",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Pride and Prejudice comes from United Kingdom.",
+   "explanation": "Pride and Prejudice comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q170583#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Pride and Prejudice comes from."
+   "reverseExplanation": "The United Kingdom is where Pride and Prejudice comes from."
+  },
+  {
+   "id": "wd-Q170583-P495-Q161885",
+   "source": "Q170583",
+   "target": "Q161885",
+   "type": "from_country",
+   "explanation": "Pride and Prejudice comes from Kingdom of Great Britain.",
+   "reference": "https://www.wikidata.org/wiki/Q170583#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "Kingdom of Great Britain is where Pride and Prejudice comes from."
   },
   {
    "id": "wd-Q1726-P17-Q183",
@@ -3806,11 +4031,11 @@
    "source": "Q1744",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Madonna is a citizen of United States.",
+   "explanation": "Madonna is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q1744#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Madonna."
+   "reverseExplanation": "The United States is the home country of Madonna."
   },
   {
    "id": "wd-Q17515-P27-Q414",
@@ -3850,11 +4075,11 @@
    "source": "Q17714",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Stephen Hawking is a citizen of United Kingdom.",
+   "explanation": "Stephen Hawking is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q17714#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Stephen Hawking."
+   "reverseExplanation": "The United Kingdom is the home country of Stephen Hawking."
   },
   {
    "id": "wd-Q17714-P69-Q35794",
@@ -3868,48 +4093,48 @@
    "reverseExplanation": "University of Cambridge counts Stephen Hawking among its alumni."
   },
   {
+   "id": "wd-Q177-P495-Q38",
+   "source": "Q177",
+   "target": "Q38",
+   "type": "from_country",
+   "explanation": "Pizza comes from Italy.",
+   "reference": "https://www.wikidata.org/wiki/Q177#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "Italy is where Pizza comes from."
+  },
+  {
+   "id": "wd-Q179876-P36-Q84",
+   "source": "Q179876",
+   "target": "Q84",
+   "type": "capital",
+   "explanation": "London is the capital of Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q179876#P36",
+   "bidirectional": true,
+   "reverseType": "capital_of",
+   "reverseExplanation": "London is the capital of Kingdom of England."
+  },
+  {
    "id": "wd-Q17-P1344-Q25271",
    "source": "Q17",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Japan took part in International Space Station.",
+   "explanation": "Japan took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q17#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Japan."
-  },
-  {
-   "id": "wd-Q17-P47-Q148",
-   "source": "Q17",
-   "target": "Q148",
-   "type": "borders",
-   "explanation": "Japan shares a border with China.",
-   "reference": "https://www.wikidata.org/wiki/Q17#P47",
-   "bidirectional": true,
-   "reverseType": "borders",
-   "reverseExplanation": "China shares a border with Japan."
-  },
-  {
-   "id": "wd-Q17-P47-Q159",
-   "source": "Q17",
-   "target": "Q159",
-   "type": "borders",
-   "explanation": "Japan shares a border with Russia.",
-   "reference": "https://www.wikidata.org/wiki/Q17#P47",
-   "bidirectional": true,
-   "reverseType": "borders",
-   "reverseExplanation": "Russia shares a border with Japan."
+   "reverseExplanation": "The International Space Station featured Japan."
   },
   {
    "id": "wd-Q17-P47-Q30",
    "source": "Q17",
    "target": "Q30",
    "type": "borders",
-   "explanation": "Japan shares a border with United States.",
+   "explanation": "Japan shares a border with the United States.",
    "reference": "https://www.wikidata.org/wiki/Q17#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "United States shares a border with Japan."
+   "reverseExplanation": "The United States shares a border with Japan."
   },
   {
    "id": "wd-Q17-P47-Q884",
@@ -3927,11 +4152,11 @@
    "source": "Q18125",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "Manchester is in United Kingdom.",
+   "explanation": "Manchester is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q18125#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to Manchester."
+   "reverseExplanation": "The United Kingdom is home to Manchester."
   },
   {
    "id": "wd-Q18233-P495-Q34",
@@ -3943,6 +4168,17 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "Sweden is where ABBA comes from."
+  },
+  {
+   "id": "wd-Q18287233-P17-Q38",
+   "source": "Q18287233",
+   "target": "Q38",
+   "type": "located_in",
+   "explanation": "Ancient Rome is in Italy.",
+   "reference": "https://www.wikidata.org/wiki/Q18287233#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Italy is home to Ancient Rome."
   },
   {
    "id": "wd-Q1835-P27-Q142",
@@ -3982,22 +4218,22 @@
    "source": "Q183",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Germany took part in International Space Station.",
+   "explanation": "Germany took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q183#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Germany."
+   "reverseExplanation": "The International Space Station featured Germany."
   },
   {
    "id": "wd-Q183-P463-Q42262",
    "source": "Q183",
    "target": "Q42262",
    "type": "member_of",
-   "explanation": "Germany is a member of European Space Agency.",
+   "explanation": "Germany is a member of the European Space Agency.",
    "reference": "https://www.wikidata.org/wiki/Q183#P463",
    "bidirectional": true,
    "reverseType": "has_member",
-   "reverseExplanation": "European Space Agency counts Germany among its members."
+   "reverseExplanation": "The European Space Agency counts Germany among its members."
   },
   {
    "id": "wd-Q183-P47-Q36",
@@ -4037,22 +4273,22 @@
    "source": "Q183",
    "target": "Q55",
    "type": "borders",
-   "explanation": "Germany shares a border with Netherlands.",
+   "explanation": "Germany shares a border with the Netherlands.",
    "reference": "https://www.wikidata.org/wiki/Q183#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "Netherlands shares a border with Germany."
+   "reverseExplanation": "The Netherlands shares a border with Germany."
   },
   {
    "id": "wd-Q186447-P495-Q30",
    "source": "Q186447",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "James Webb Space Telescope comes from United States.",
+   "explanation": "The James Webb Space Telescope comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q186447#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where James Webb Space Telescope comes from."
+   "reverseExplanation": "The United States is where the James Webb Space Telescope comes from."
   },
   {
    "id": "wd-Q18656-P159-Q18125",
@@ -4070,22 +4306,22 @@
    "source": "Q18656",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "Manchester United F.C. is in United Kingdom.",
+   "explanation": "Manchester United F.C. is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q18656#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to Manchester United F.C.."
+   "reverseExplanation": "The United Kingdom is home to Manchester United F.C.."
   },
   {
    "id": "wd-Q186587-P144-Q8275",
    "source": "Q186587",
    "target": "Q8275",
    "type": "based_on",
-   "explanation": "Troy is based on Iliad.",
+   "explanation": "Troy is based on the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q186587#P144",
    "bidirectional": true,
    "reverseType": "inspired",
-   "reverseExplanation": "Iliad inspired Troy."
+   "reverseExplanation": "The Iliad inspired Troy."
   },
   {
    "id": "wd-Q186587-P161-Q35332",
@@ -4103,99 +4339,99 @@
    "source": "Q186587",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Troy comes from United Kingdom.",
+   "explanation": "Troy comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q186587#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Troy comes from."
+   "reverseExplanation": "The United Kingdom is where Troy comes from."
   },
   {
    "id": "wd-Q186587-P495-Q30",
    "source": "Q186587",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Troy comes from United States.",
+   "explanation": "Troy comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q186587#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Troy comes from."
+   "reverseExplanation": "The United States is where Troy comes from."
   },
   {
    "id": "wd-Q188740-P159-Q60",
    "source": "Q188740",
    "target": "Q60",
    "type": "headquartered_in",
-   "explanation": "Museum of Modern Art is headquartered in New York City.",
+   "explanation": "The Museum of Modern Art is headquartered in New York City.",
    "reference": "https://www.wikidata.org/wiki/Q188740#P159",
    "bidirectional": true,
    "reverseType": "headquarters_of",
-   "reverseExplanation": "New York City is home to Museum of Modern Art's headquarters."
+   "reverseExplanation": "New York City is home to the Museum of Modern Art's headquarters."
   },
   {
    "id": "wd-Q188740-P17-Q30",
    "source": "Q188740",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Museum of Modern Art is in United States.",
+   "explanation": "The Museum of Modern Art is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q188740#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Museum of Modern Art."
+   "reverseExplanation": "The United States is home to the Museum of Modern Art."
   },
   {
    "id": "wd-Q188770-P175-Q36153",
    "source": "Q188770",
    "target": "Q36153",
    "type": "performed_by",
-   "explanation": "Telephone was performed by Beyoncé.",
+   "explanation": "The Telephone was performed by Beyoncé.",
    "reference": "https://www.wikidata.org/wiki/Q188770#P175",
    "bidirectional": true,
    "reverseType": "performed",
-   "reverseExplanation": "Beyoncé performed Telephone."
+   "reverseExplanation": "Beyoncé performed the Telephone."
   },
   {
    "id": "wd-Q19020-P159-Q34006",
    "source": "Q19020",
    "target": "Q34006",
    "type": "headquartered_in",
-   "explanation": "Academy Awards is headquartered in Hollywood.",
+   "explanation": "The Academy Awards is headquartered in Hollywood.",
    "reference": "https://www.wikidata.org/wiki/Q19020#P159",
    "bidirectional": true,
    "reverseType": "headquarters_of",
-   "reverseExplanation": "Hollywood is home to Academy Awards's headquarters."
+   "reverseExplanation": "Hollywood is home to the Academy Awards's headquarters."
   },
   {
    "id": "wd-Q19020-P17-Q30",
    "source": "Q19020",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Academy Awards is in United States.",
+   "explanation": "The Academy Awards is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q19020#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Academy Awards."
+   "reverseExplanation": "The United States is home to the Academy Awards."
   },
   {
    "id": "wd-Q190804-P159-Q727",
    "source": "Q190804",
    "target": "Q727",
    "type": "headquartered_in",
-   "explanation": "Rijksmuseum is headquartered in Amsterdam.",
+   "explanation": "The Rijksmuseum is headquartered in Amsterdam.",
    "reference": "https://www.wikidata.org/wiki/Q190804#P159",
    "bidirectional": true,
    "reverseType": "headquarters_of",
-   "reverseExplanation": "Amsterdam is home to Rijksmuseum's headquarters."
+   "reverseExplanation": "Amsterdam is home to the Rijksmuseum's headquarters."
   },
   {
    "id": "wd-Q190804-P17-Q55",
    "source": "Q190804",
    "target": "Q55",
    "type": "located_in",
-   "explanation": "Rijksmuseum is in Netherlands.",
+   "explanation": "The Rijksmuseum is in the Netherlands.",
    "reference": "https://www.wikidata.org/wiki/Q190804#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Netherlands is home to Rijksmuseum."
+   "reverseExplanation": "The Netherlands is home to the Rijksmuseum."
   },
   {
    "id": "wd-Q192724-P161-Q165219",
@@ -4213,55 +4449,55 @@
    "source": "Q192724",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Iron Man comes from United States.",
+   "explanation": "Iron Man comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q192724#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Iron Man comes from."
+   "reverseExplanation": "The United States is where Iron Man comes from."
   },
   {
    "id": "wd-Q193701-P17-Q30",
    "source": "Q193701",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "SpaceX is in United States.",
+   "explanation": "SpaceX is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q193701#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to SpaceX."
+   "reverseExplanation": "The United States is home to SpaceX."
   },
   {
    "id": "wd-Q193-P397-Q525",
    "source": "Q193",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Saturn orbits Sun.",
+   "explanation": "Saturn orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q193#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Saturn."
+   "reverseExplanation": "The Sun is orbited by Saturn."
   },
   {
    "id": "wd-Q19675-P112-Q517",
    "source": "Q19675",
    "target": "Q517",
    "type": "founded_by",
-   "explanation": "Louvre was founded by Napoleon.",
+   "explanation": "The Louvre was founded by Napoleon.",
    "reference": "https://www.wikidata.org/wiki/Q19675#P112",
    "bidirectional": true,
    "reverseType": "founded",
-   "reverseExplanation": "Napoleon founded Louvre."
+   "reverseExplanation": "Napoleon founded the Louvre."
   },
   {
    "id": "wd-Q19675-P17-Q142",
    "source": "Q19675",
    "target": "Q142",
    "type": "located_in",
-   "explanation": "Louvre is in France.",
+   "explanation": "The Louvre is in France.",
    "reference": "https://www.wikidata.org/wiki/Q19675#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "France is home to Louvre."
+   "reverseExplanation": "France is home to the Louvre."
   },
   {
    "id": "wd-Q19837-P108-Q312",
@@ -4279,22 +4515,22 @@
    "source": "Q19837",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Steve Jobs is a citizen of United States.",
+   "explanation": "Steve Jobs is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q19837#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Steve Jobs."
+   "reverseExplanation": "The United States is the home country of Steve Jobs."
   },
   {
    "id": "wd-Q19837-P800-Q2766",
    "source": "Q19837",
    "target": "Q2766",
    "type": "notable_work",
-   "explanation": "iPhone is a notable work of Steve Jobs.",
+   "explanation": "IPhone is a notable work of Steve Jobs.",
    "reference": "https://www.wikidata.org/wiki/Q19837#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "iPhone is a notable work of Steve Jobs."
+   "reverseExplanation": "IPhone is a notable work of Steve Jobs."
   },
   {
    "id": "wd-Q20718-P17-Q884",
@@ -4312,11 +4548,11 @@
    "source": "Q208460",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Nineteen Eighty-Four comes from United Kingdom.",
+   "explanation": "Nineteen Eighty-Four comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q208460#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Nineteen Eighty-Four comes from."
+   "reverseExplanation": "The United Kingdom is where Nineteen Eighty-Four comes from."
   },
   {
    "id": "wd-Q21621995-P19-Q90",
@@ -4367,11 +4603,11 @@
    "source": "Q217020",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Thor comes from United States.",
+   "explanation": "Thor comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q217020#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Thor comes from."
+   "reverseExplanation": "The United States is where Thor comes from."
   },
   {
    "id": "wd-Q220-P17-Q38",
@@ -4400,33 +4636,33 @@
    "source": "Q2252",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Buzz Aldrin is a citizen of United States.",
+   "explanation": "Buzz Aldrin is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q2252#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Buzz Aldrin."
+   "reverseExplanation": "The United States is the home country of Buzz Aldrin."
   },
   {
    "id": "wd-Q2263-P166-Q103916",
    "source": "Q2263",
    "target": "Q103916",
    "type": "won",
-   "explanation": "Tom Hanks received the Academy Award for Best Actor.",
+   "explanation": "Tom Hanks received the the Academy Award for Best Actor.",
    "reference": "https://www.wikidata.org/wiki/Q2263#P166",
    "bidirectional": true,
    "reverseType": "awarded_to",
-   "reverseExplanation": "Academy Award for Best Actor was awarded to Tom Hanks."
+   "reverseExplanation": "The Academy Award for Best Actor was awarded to Tom Hanks."
   },
   {
    "id": "wd-Q2263-P27-Q30",
    "source": "Q2263",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Tom Hanks is a citizen of United States.",
+   "explanation": "Tom Hanks is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q2263#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Tom Hanks."
+   "reverseExplanation": "The United States is the home country of Tom Hanks."
   },
   {
    "id": "wd-Q2263-P27-Q41",
@@ -4440,15 +4676,26 @@
    "reverseExplanation": "Greece is the home country of Tom Hanks."
   },
   {
+   "id": "wd-Q2277-P36-Q18287233",
+   "source": "Q2277",
+   "target": "Q18287233",
+   "type": "capital",
+   "explanation": "Ancient Rome is the capital of the Roman Empire.",
+   "reference": "https://www.wikidata.org/wiki/Q2277#P36",
+   "bidirectional": true,
+   "reverseType": "capital_of",
+   "reverseExplanation": "Ancient Rome is the capital of the Roman Empire."
+  },
+  {
    "id": "wd-Q2277-P36-Q220",
    "source": "Q2277",
    "target": "Q220",
    "type": "capital",
-   "explanation": "Rome is the capital of Roman Empire.",
+   "explanation": "Rome is the capital of the Roman Empire.",
    "reference": "https://www.wikidata.org/wiki/Q2277#P36",
    "bidirectional": true,
    "reverseType": "capital_of",
-   "reverseExplanation": "Rome is the capital of Roman Empire."
+   "reverseExplanation": "Rome is the capital of the Roman Empire."
   },
   {
    "id": "wd-Q2283-P112-Q5284",
@@ -4466,55 +4713,22 @@
    "source": "Q2283",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Microsoft is in United States.",
+   "explanation": "Microsoft is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q2283#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Microsoft."
-  },
-  {
-   "id": "wd-Q23013699-P495-Q145",
-   "source": "Q23013699",
-   "target": "Q145",
-   "type": "from_country",
-   "explanation": "Lion comes from United Kingdom.",
-   "reference": "https://www.wikidata.org/wiki/Q23013699#P495",
-   "bidirectional": true,
-   "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Lion comes from."
-  },
-  {
-   "id": "wd-Q23013699-P495-Q30",
-   "source": "Q23013699",
-   "target": "Q30",
-   "type": "from_country",
-   "explanation": "Lion comes from United States.",
-   "reference": "https://www.wikidata.org/wiki/Q23013699#P495",
-   "bidirectional": true,
-   "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Lion comes from."
-  },
-  {
-   "id": "wd-Q23013699-P495-Q408",
-   "source": "Q23013699",
-   "target": "Q408",
-   "type": "from_country",
-   "explanation": "Lion comes from Australia.",
-   "reference": "https://www.wikidata.org/wiki/Q23013699#P495",
-   "bidirectional": true,
-   "reverseType": "origin_of",
-   "reverseExplanation": "Australia is where Lion comes from."
+   "reverseExplanation": "The United States is home to Microsoft."
   },
   {
    "id": "wd-Q23054-P397-Q525",
    "source": "Q23054",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Halley's Comet orbits Sun.",
+   "explanation": "Halley's Comet orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q23054#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Halley's Comet."
+   "reverseExplanation": "The Sun is orbited by Halley's Comet."
   },
   {
    "id": "wd-Q23215-P19-Q84",
@@ -4532,33 +4746,33 @@
    "source": "Q23215",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Adele is a citizen of United Kingdom.",
+   "explanation": "Adele is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q23215#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Adele."
+   "reverseExplanation": "The United Kingdom is the home country of Adele."
   },
   {
    "id": "wd-Q23548-P17-Q30",
    "source": "Q23548",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "NASA is in United States.",
+   "explanation": "NASA is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q23548#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to NASA."
+   "reverseExplanation": "The United States is home to NASA."
   },
   {
    "id": "wd-Q23572-P495-Q30",
    "source": "Q23572",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Game of Thrones comes from United States.",
+   "explanation": "Game of Thrones comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q23572#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Game of Thrones comes from."
+   "reverseExplanation": "The United States is where Game of Thrones comes from."
   },
   {
    "id": "wd-Q237-P47-Q38",
@@ -4572,48 +4786,59 @@
    "reverseExplanation": "Italy shares a border with Vatican City."
   },
   {
+   "id": "wd-Q23-P27-Q161885",
+   "source": "Q23",
+   "target": "Q161885",
+   "type": "citizen_of",
+   "explanation": "George Washington is a citizen of Kingdom of Great Britain.",
+   "reference": "https://www.wikidata.org/wiki/Q23#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Kingdom of Great Britain is the home country of George Washington."
+  },
+  {
    "id": "wd-Q23-P27-Q30",
    "source": "Q23",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "George Washington is a citizen of United States.",
+   "explanation": "George Washington is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q23#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of George Washington."
+   "reverseExplanation": "The United States is the home country of George Washington."
   },
   {
    "id": "wd-Q243-P17-Q142",
    "source": "Q243",
    "target": "Q142",
    "type": "located_in",
-   "explanation": "Eiffel Tower is in France.",
+   "explanation": "The Eiffel Tower is in France.",
    "reference": "https://www.wikidata.org/wiki/Q243#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "France is home to Eiffel Tower."
+   "reverseExplanation": "France is home to the Eiffel Tower."
   },
   {
    "id": "wd-Q24826-P17-Q145",
    "source": "Q24826",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "Liverpool is in United Kingdom.",
+   "explanation": "Liverpool is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q24826#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to Liverpool."
+   "reverseExplanation": "The United Kingdom is home to Liverpool."
   },
   {
    "id": "wd-Q24871-P495-Q30",
    "source": "Q24871",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Avatar comes from United States.",
+   "explanation": "Avatar comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q24871#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Avatar comes from."
+   "reverseExplanation": "The United States is where Avatar comes from."
   },
   {
    "id": "wd-Q24871-P57-Q42574",
@@ -4631,22 +4856,22 @@
    "source": "Q2513",
    "target": "Q2",
    "type": "orbits",
-   "explanation": "Hubble Space Telescope orbits Earth.",
+   "explanation": "The Hubble Space Telescope orbits Earth.",
    "reference": "https://www.wikidata.org/wiki/Q2513#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Earth is orbited by Hubble Space Telescope."
+   "reverseExplanation": "Earth is orbited by the Hubble Space Telescope."
   },
   {
    "id": "wd-Q2513-P495-Q30",
    "source": "Q2513",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Hubble Space Telescope comes from United States.",
+   "explanation": "The Hubble Space Telescope comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q2513#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Hubble Space Telescope comes from."
+   "reverseExplanation": "The United States is where the Hubble Space Telescope comes from."
   },
   {
    "id": "wd-Q25188-P161-Q38111",
@@ -4664,22 +4889,22 @@
    "source": "Q25188",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Inception comes from United Kingdom.",
+   "explanation": "Inception comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q25188#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Inception comes from."
+   "reverseExplanation": "The United Kingdom is where Inception comes from."
   },
   {
    "id": "wd-Q25188-P495-Q30",
    "source": "Q25188",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Inception comes from United States.",
+   "explanation": "Inception comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q25188#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Inception comes from."
+   "reverseExplanation": "The United States is where Inception comes from."
   },
   {
    "id": "wd-Q25188-P57-Q25191",
@@ -4697,44 +4922,44 @@
    "source": "Q25191",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Christopher Nolan is a citizen of United Kingdom.",
+   "explanation": "Christopher Nolan is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q25191#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Christopher Nolan."
+   "reverseExplanation": "The United Kingdom is the home country of Christopher Nolan."
   },
   {
    "id": "wd-Q25191-P27-Q30",
    "source": "Q25191",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Christopher Nolan is a citizen of United States.",
+   "explanation": "Christopher Nolan is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q25191#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Christopher Nolan."
+   "reverseExplanation": "The United States is the home country of Christopher Nolan."
   },
   {
    "id": "wd-Q25271-P397-Q2",
    "source": "Q25271",
    "target": "Q2",
    "type": "orbits",
-   "explanation": "International Space Station orbits Earth.",
+   "explanation": "The International Space Station orbits Earth.",
    "reference": "https://www.wikidata.org/wiki/Q25271#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Earth is orbited by International Space Station."
+   "reverseExplanation": "Earth is orbited by the International Space Station."
   },
   {
    "id": "wd-Q25442668-P27-Q30",
    "source": "Q25442668",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Batman is a citizen of United States.",
+   "explanation": "Batman is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q25442668#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Batman."
+   "reverseExplanation": "The United States is the home country of Batman."
   },
   {
    "id": "wd-Q254-P20-Q1741",
@@ -4763,22 +4988,22 @@
    "source": "Q2562640",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Indiana Jones comes from United States.",
+   "explanation": "Indiana Jones comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q2562640#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Indiana Jones comes from."
+   "reverseExplanation": "The United States is where Indiana Jones comes from."
   },
   {
    "id": "wd-Q2599-P166-Q41254",
    "source": "Q2599",
    "target": "Q41254",
    "type": "won",
-   "explanation": "Paul McCartney received the Grammy Award.",
+   "explanation": "Paul McCartney received the the Grammy Award.",
    "reference": "https://www.wikidata.org/wiki/Q2599#P166",
    "bidirectional": true,
    "reverseType": "awarded_to",
-   "reverseExplanation": "Grammy Award was awarded to Paul McCartney."
+   "reverseExplanation": "The Grammy Award was awarded to Paul McCartney."
   },
   {
    "id": "wd-Q2599-P19-Q24826",
@@ -4796,11 +5021,11 @@
    "source": "Q2599",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Paul McCartney is a citizen of United Kingdom.",
+   "explanation": "Paul McCartney is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q2599#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Paul McCartney."
+   "reverseExplanation": "The United Kingdom is the home country of Paul McCartney."
   },
   {
    "id": "wd-Q2599-P463-Q1299",
@@ -4829,22 +5054,22 @@
    "source": "Q265852",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Tim Cook is a citizen of United States.",
+   "explanation": "Tim Cook is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q265852#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Tim Cook."
+   "reverseExplanation": "The United States is the home country of Tim Cook."
   },
   {
    "id": "wd-Q26876-P27-Q30",
    "source": "Q26876",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Taylor Swift is a citizen of United States.",
+   "explanation": "Taylor Swift is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q26876#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Taylor Swift."
+   "reverseExplanation": "The United States is the home country of Taylor Swift."
   },
   {
    "id": "wd-Q27586-P17-Q38",
@@ -4873,22 +5098,22 @@
    "source": "Q2813",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Coca-Cola is in United States.",
+   "explanation": "Coca-Cola is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q2813#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Coca-Cola."
+   "reverseExplanation": "The United States is home to Coca-Cola."
   },
   {
    "id": "wd-Q2831-P27-Q30",
    "source": "Q2831",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Michael Jackson is a citizen of United States.",
+   "explanation": "Michael Jackson is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q2831#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Michael Jackson."
+   "reverseExplanation": "The United States is the home country of Michael Jackson."
   },
   {
    "id": "wd-Q2831-P800-Q44320",
@@ -4906,11 +5131,11 @@
    "source": "Q29",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Spain took part in International Space Station.",
+   "explanation": "Spain took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q29#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Spain."
+   "reverseExplanation": "The International Space Station featured Spain."
   },
   {
    "id": "wd-Q29-P47-Q45",
@@ -4928,33 +5153,33 @@
    "source": "Q2",
    "target": "Q321",
    "type": "located_in",
-   "explanation": "Earth is located at Milky Way.",
+   "explanation": "Earth is located at the Milky Way.",
    "reference": "https://www.wikidata.org/wiki/Q2#P276",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Milky Way is the location of Earth."
+   "reverseExplanation": "The Milky Way is the location of Earth."
   },
   {
    "id": "wd-Q2-P397-Q525",
    "source": "Q2",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Earth orbits Sun.",
+   "explanation": "Earth orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q2#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Earth."
+   "reverseExplanation": "The Sun is orbited by Earth."
   },
   {
    "id": "wd-Q303-P27-Q30",
    "source": "Q303",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Elvis Presley is a citizen of United States.",
+   "explanation": "Elvis Presley is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q303#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Elvis Presley."
+   "reverseExplanation": "The United States is the home country of Elvis Presley."
   },
   {
    "id": "wd-Q308-P138-Q1150",
@@ -4983,33 +5208,33 @@
    "source": "Q308",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Mercury orbits Sun.",
+   "explanation": "Mercury orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q308#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Mercury."
+   "reverseExplanation": "The Sun is orbited by Mercury."
   },
   {
    "id": "wd-Q30-P1344-Q25271",
    "source": "Q30",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "United States took part in International Space Station.",
+   "explanation": "The United States took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q30#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured United States."
+   "reverseExplanation": "The International Space Station featured the United States."
   },
   {
    "id": "wd-Q30-P47-Q96",
    "source": "Q30",
    "target": "Q96",
    "type": "borders",
-   "explanation": "United States shares a border with Mexico.",
+   "explanation": "The United States shares a border with Mexico.",
    "reference": "https://www.wikidata.org/wiki/Q30#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "Mexico shares a border with United States."
+   "reverseExplanation": "Mexico shares a border with the United States."
   },
   {
    "id": "wd-Q312556-P108-Q3884",
@@ -5027,11 +5252,11 @@
    "source": "Q312556",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Jeff Bezos is a citizen of United States.",
+   "explanation": "Jeff Bezos is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q312556#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Jeff Bezos."
+   "reverseExplanation": "The United States is the home country of Jeff Bezos."
   },
   {
    "id": "wd-Q312-P1056-Q2766",
@@ -5042,18 +5267,18 @@
    "reference": "https://www.wikidata.org/wiki/Q312#P1056",
    "bidirectional": true,
    "reverseType": "made_by",
-   "reverseExplanation": "iPhone is made by Apple Inc.."
+   "reverseExplanation": "IPhone is made by Apple Inc.."
   },
   {
    "id": "wd-Q312-P17-Q30",
    "source": "Q312",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Apple Inc. is in United States.",
+   "explanation": "Apple Inc. is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q312#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Apple Inc.."
+   "reverseExplanation": "The United States is home to Apple Inc.."
   },
   {
    "id": "wd-Q313-P138-Q47652",
@@ -5071,11 +5296,11 @@
    "source": "Q313",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Venus orbits Sun.",
+   "explanation": "Venus orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q313#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Venus."
+   "reverseExplanation": "The Sun is orbited by Venus."
   },
   {
    "id": "wd-Q317521-P108-Q193701",
@@ -5126,11 +5351,11 @@
    "source": "Q317521",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Elon Musk is a citizen of United States.",
+   "explanation": "Elon Musk is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q317521#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Elon Musk."
+   "reverseExplanation": "The United States is the home country of Elon Musk."
   },
   {
    "id": "wd-Q317521-P69-Q41506",
@@ -5159,22 +5384,11 @@
    "source": "Q319",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Jupiter orbits Sun.",
+   "explanation": "Jupiter orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q319#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Jupiter."
-  },
-  {
-   "id": "wd-Q3243556-P17-Q30",
-   "source": "Q3243556",
-   "target": "Q30",
-   "type": "located_in",
-   "explanation": "Tea is in United States.",
-   "reference": "https://www.wikidata.org/wiki/Q3243556#P17",
-   "bidirectional": true,
-   "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Tea."
+   "reverseExplanation": "The Sun is orbited by Jupiter."
   },
   {
    "id": "wd-Q332-P138-Q3954",
@@ -5192,11 +5406,11 @@
    "source": "Q332",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Neptune orbits Sun.",
+   "explanation": "Neptune orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q332#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Neptune."
+   "reverseExplanation": "The Sun is orbited by Neptune."
   },
   {
    "id": "wd-Q3335-P20-Q84",
@@ -5214,11 +5428,11 @@
    "source": "Q3335",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "George Orwell is a citizen of United Kingdom.",
+   "explanation": "George Orwell is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q3335#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of George Orwell."
+   "reverseExplanation": "The United Kingdom is the home country of George Orwell."
   },
   {
    "id": "wd-Q3335-P800-Q208460",
@@ -5236,11 +5450,11 @@
    "source": "Q339",
    "target": "Q525",
    "type": "orbits",
-   "explanation": "Pluto orbits Sun.",
+   "explanation": "Pluto orbits the Sun.",
    "reference": "https://www.wikidata.org/wiki/Q339#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Sun is orbited by Pluto."
+   "reverseExplanation": "The Sun is orbited by Pluto."
   },
   {
    "id": "wd-Q34006-P131-Q65",
@@ -5258,33 +5472,33 @@
    "source": "Q34006",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Hollywood is in United States.",
+   "explanation": "Hollywood is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q34006#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Hollywood."
+   "reverseExplanation": "The United States is home to Hollywood."
   },
   {
    "id": "wd-Q34201-P1441-Q35160",
    "source": "Q34201",
    "target": "Q35160",
    "type": "appears_in",
-   "explanation": "Zeus appears in Odyssey.",
+   "explanation": "Zeus appears in the Odyssey.",
    "reference": "https://www.wikidata.org/wiki/Q34201#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Odyssey features Zeus."
+   "reverseExplanation": "The Odyssey features Zeus."
   },
   {
    "id": "wd-Q34201-P1441-Q8275",
    "source": "Q34201",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Zeus appears in Iliad.",
+   "explanation": "Zeus appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q34201#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Zeus."
+   "reverseExplanation": "The Iliad features Zeus."
   },
   {
    "id": "wd-Q34201-P26-Q38012",
@@ -5335,33 +5549,33 @@
    "source": "Q34286",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Alexander Graham Bell is a citizen of United States.",
+   "explanation": "Alexander Graham Bell is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q34286#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Alexander Graham Bell."
+   "reverseExplanation": "The United States is the home country of Alexander Graham Bell."
   },
   {
    "id": "wd-Q34433-P17-Q145",
    "source": "Q34433",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "University of Oxford is in United Kingdom.",
+   "explanation": "University of Oxford is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q34433#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to University of Oxford."
+   "reverseExplanation": "The United Kingdom is home to University of Oxford."
   },
   {
    "id": "wd-Q34660-P27-Q145",
    "source": "Q34660",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "J. K. Rowling is a citizen of United Kingdom.",
+   "explanation": "J. K. Rowling is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q34660#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of J. K. Rowling."
+   "reverseExplanation": "The United Kingdom is the home country of J. K. Rowling."
   },
   {
    "id": "wd-Q34660-P800-Q8337",
@@ -5379,22 +5593,33 @@
    "source": "Q34",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Sweden took part in International Space Station.",
+   "explanation": "Sweden took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q34#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Sweden."
+   "reverseExplanation": "The International Space Station featured Sweden."
+  },
+  {
+   "id": "wd-Q35160-P495-Q11772",
+   "source": "Q35160",
+   "target": "Q11772",
+   "type": "from_country",
+   "explanation": "The Odyssey comes from Ancient Greece.",
+   "reference": "https://www.wikidata.org/wiki/Q35160#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "Ancient Greece is where the Odyssey comes from."
   },
   {
    "id": "wd-Q35332-P27-Q30",
    "source": "Q35332",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Brad Pitt is a citizen of United States.",
+   "explanation": "Brad Pitt is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q35332#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Brad Pitt."
+   "reverseExplanation": "The United States is the home country of Brad Pitt."
   },
   {
    "id": "wd-Q35500-P451-Q41127",
@@ -5434,66 +5659,66 @@
    "source": "Q355",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Facebook comes from United States.",
+   "explanation": "Facebook comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q355#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Facebook comes from."
+   "reverseExplanation": "The United States is where Facebook comes from."
   },
   {
    "id": "wd-Q35610-P27-Q145",
    "source": "Q35610",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Arthur Conan Doyle is a citizen of United Kingdom.",
+   "explanation": "Arthur Conan Doyle is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q35610#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Arthur Conan Doyle."
+   "reverseExplanation": "The United Kingdom is the home country of Arthur Conan Doyle."
   },
   {
    "id": "wd-Q35794-P17-Q145",
    "source": "Q35794",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "University of Cambridge is in United Kingdom.",
+   "explanation": "University of Cambridge is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q35794#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to University of Cambridge."
+   "reverseExplanation": "The United Kingdom is home to University of Cambridge."
   },
   {
    "id": "wd-Q36107-P27-Q30",
    "source": "Q36107",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Muhammad Ali is a citizen of United States.",
+   "explanation": "Muhammad Ali is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q36107#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Muhammad Ali."
+   "reverseExplanation": "The United States is the home country of Muhammad Ali."
   },
   {
    "id": "wd-Q36153-P27-Q30",
    "source": "Q36153",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Beyoncé is a citizen of United States.",
+   "explanation": "Beyoncé is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q36153#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Beyoncé."
+   "reverseExplanation": "The United States is the home country of Beyoncé."
   },
   {
    "id": "wd-Q36159-P27-Q30",
    "source": "Q36159",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "LeBron James is a citizen of United States.",
+   "explanation": "LeBron James is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q36159#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of LeBron James."
+   "reverseExplanation": "The United States is the home country of LeBron James."
   },
   {
    "id": "wd-Q36159-P54-Q121783",
@@ -5522,22 +5747,22 @@
    "source": "Q361",
    "target": "Q30",
    "type": "featured",
-   "explanation": "United States took part in World War I.",
+   "explanation": "The United States took part in World War I.",
    "reference": "https://www.wikidata.org/wiki/Q361#P710",
    "bidirectional": true,
    "reverseType": "participated_in",
-   "reverseExplanation": "United States took part in World War I."
+   "reverseExplanation": "The United States took part in World War I."
   },
   {
    "id": "wd-Q36215-P27-Q30",
    "source": "Q36215",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Mark Zuckerberg is a citizen of United States.",
+   "explanation": "Mark Zuckerberg is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q36215#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Mark Zuckerberg."
+   "reverseExplanation": "The United States is the home country of Mark Zuckerberg."
   },
   {
    "id": "wd-Q36215-P69-Q13371",
@@ -5577,22 +5802,22 @@
    "source": "Q362",
    "target": "Q145",
    "type": "featured",
-   "explanation": "United Kingdom took part in World War II.",
+   "explanation": "The United Kingdom took part in World War II.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
    "reverseType": "participated_in",
-   "reverseExplanation": "United Kingdom took part in World War II."
+   "reverseExplanation": "The United Kingdom took part in World War II."
   },
   {
    "id": "wd-Q362-P710-Q30",
    "source": "Q362",
    "target": "Q30",
    "type": "featured",
-   "explanation": "United States took part in World War II.",
+   "explanation": "The United States took part in World War II.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
    "reverseType": "participated_in",
-   "reverseExplanation": "United States took part in World War II."
+   "reverseExplanation": "The United States took part in World War II."
   },
   {
    "id": "wd-Q362-P710-Q79",
@@ -5632,22 +5857,22 @@
    "source": "Q367466",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Marvel Studios is in United States.",
+   "explanation": "Marvel Studios is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q367466#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Marvel Studios."
+   "reverseExplanation": "The United States is home to Marvel Studios."
   },
   {
    "id": "wd-Q36-P463-Q42262",
    "source": "Q36",
    "target": "Q42262",
    "type": "member_of",
-   "explanation": "Poland is a member of European Space Agency.",
+   "explanation": "Poland is a member of the European Space Agency.",
    "reference": "https://www.wikidata.org/wiki/Q36#P463",
    "bidirectional": true,
    "reverseType": "has_member",
-   "reverseExplanation": "European Space Agency counts Poland among its members."
+   "reverseExplanation": "The European Space Agency counts Poland among its members."
   },
   {
    "id": "wd-Q37064-P20-Q84",
@@ -5665,33 +5890,33 @@
    "source": "Q37064",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Alexander Fleming is a citizen of United Kingdom.",
+   "explanation": "Alexander Fleming is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q37064#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Alexander Fleming."
+   "reverseExplanation": "The United Kingdom is the home country of Alexander Fleming."
   },
   {
    "id": "wd-Q37122-P1441-Q35160",
    "source": "Q37122",
    "target": "Q35160",
    "type": "appears_in",
-   "explanation": "Athena appears in Odyssey.",
+   "explanation": "Athena appears in the Odyssey.",
    "reference": "https://www.wikidata.org/wiki/Q37122#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Odyssey features Athena."
+   "reverseExplanation": "The Odyssey features Athena."
   },
   {
    "id": "wd-Q37122-P1441-Q8275",
    "source": "Q37122",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Athena appears in Iliad.",
+   "explanation": "Athena appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q37122#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Athena."
+   "reverseExplanation": "The Iliad features Athena."
   },
   {
    "id": "wd-Q37122-P22-Q34201",
@@ -5709,11 +5934,11 @@
    "source": "Q37340",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Apollo appears in Iliad.",
+   "explanation": "Apollo appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q37340#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Apollo."
+   "reverseExplanation": "The Iliad features Apollo."
   },
   {
    "id": "wd-Q37340-P22-Q34201",
@@ -5731,11 +5956,11 @@
    "source": "Q38012",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Hera appears in Iliad.",
+   "explanation": "Hera appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q38012#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Hera."
+   "reverseExplanation": "The Iliad features Hera."
   },
   {
    "id": "wd-Q38012-P3373-Q41127",
@@ -5775,22 +6000,22 @@
    "source": "Q38076",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "McDonald's is in United States.",
+   "explanation": "McDonald's is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q38076#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to McDonald's."
+   "reverseExplanation": "The United States is home to McDonald's."
   },
   {
    "id": "wd-Q38111-P166-Q103916",
    "source": "Q38111",
    "target": "Q103916",
    "type": "won",
-   "explanation": "Leonardo DiCaprio received the Academy Award for Best Actor.",
+   "explanation": "Leonardo DiCaprio received the the Academy Award for Best Actor.",
    "reference": "https://www.wikidata.org/wiki/Q38111#P166",
    "bidirectional": true,
    "reverseType": "awarded_to",
-   "reverseExplanation": "Academy Award for Best Actor was awarded to Leonardo DiCaprio."
+   "reverseExplanation": "The Academy Award for Best Actor was awarded to Leonardo DiCaprio."
   },
   {
    "id": "wd-Q38111-P19-Q34006",
@@ -5808,22 +6033,22 @@
    "source": "Q38111",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Leonardo DiCaprio is a citizen of United States.",
+   "explanation": "Leonardo DiCaprio is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q38111#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Leonardo DiCaprio."
+   "reverseExplanation": "The United States is the home country of Leonardo DiCaprio."
   },
   {
    "id": "wd-Q38222-P27-Q30",
    "source": "Q38222",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "George Lucas is a citizen of United States.",
+   "explanation": "George Lucas is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q38222#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of George Lucas."
+   "reverseExplanation": "The United States is the home country of George Lucas."
   },
   {
    "id": "wd-Q38222-P800-Q462",
@@ -5852,22 +6077,22 @@
    "source": "Q3884",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Amazon is in United States.",
+   "explanation": "Amazon is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q3884#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Amazon."
+   "reverseExplanation": "The United States is home to Amazon."
   },
   {
    "id": "wd-Q38-P1344-Q25271",
    "source": "Q38",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Italy took part in International Space Station.",
+   "explanation": "Italy took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q38#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Italy."
+   "reverseExplanation": "The International Space Station featured Italy."
   },
   {
    "id": "wd-Q38-P463-Q42944",
@@ -5903,17 +6128,6 @@
    "reverseExplanation": "Austria shares a border with Italy."
   },
   {
-   "id": "wd-Q3905956-P27-Q38",
-   "source": "Q3905956",
-   "target": "Q38",
-   "type": "citizen_of",
-   "explanation": "Pizza is a citizen of Italy.",
-   "reference": "https://www.wikidata.org/wiki/Q3905956#P27",
-   "bidirectional": true,
-   "reverseType": "home_country_of",
-   "reverseExplanation": "Italy is the home country of Pizza."
-  },
-  {
    "id": "wd-Q3954-P3373-Q4649",
    "source": "Q3954",
    "target": "Q4649",
@@ -5929,11 +6143,11 @@
    "source": "Q39",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Switzerland took part in International Space Station.",
+   "explanation": "Switzerland took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q39#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Switzerland."
+   "reverseExplanation": "The International Space Station featured Switzerland."
   },
   {
    "id": "wd-Q39-P47-Q40",
@@ -5951,11 +6165,11 @@
    "source": "Q405",
    "target": "Q2",
    "type": "orbits",
-   "explanation": "Moon orbits Earth.",
+   "explanation": "The Moon orbits Earth.",
    "reference": "https://www.wikidata.org/wiki/Q405#P397",
    "bidirectional": true,
    "reverseType": "orbited_by",
-   "reverseExplanation": "Earth is orbited by Moon."
+   "reverseExplanation": "Earth is orbited by the Moon."
   },
   {
    "id": "wd-Q408-P1344-Q361",
@@ -5984,11 +6198,11 @@
    "source": "Q40901",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Ares appears in Iliad.",
+   "explanation": "Ares appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q40901#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Ares."
+   "reverseExplanation": "The Iliad features Ares."
   },
   {
    "id": "wd-Q40901-P22-Q34201",
@@ -6039,22 +6253,22 @@
    "source": "Q41127",
    "target": "Q35160",
    "type": "appears_in",
-   "explanation": "Poseidon appears in Odyssey.",
+   "explanation": "Poseidon appears in the Odyssey.",
    "reference": "https://www.wikidata.org/wiki/Q41127#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Odyssey features Poseidon."
+   "reverseExplanation": "The Odyssey features Poseidon."
   },
   {
    "id": "wd-Q41127-P1441-Q8275",
    "source": "Q41127",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Poseidon appears in Iliad.",
+   "explanation": "Poseidon appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q41127#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Poseidon."
+   "reverseExplanation": "The Iliad features Poseidon."
   },
   {
    "id": "wd-Q41127-P3373-Q41410",
@@ -6072,33 +6286,33 @@
    "source": "Q41254",
    "target": "Q65",
    "type": "located_in",
-   "explanation": "Grammy Award is located in Los Angeles.",
+   "explanation": "The Grammy Award is located in Los Angeles.",
    "reference": "https://www.wikidata.org/wiki/Q41254#P131",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Los Angeles contains Grammy Award."
+   "reverseExplanation": "Los Angeles contains the Grammy Award."
   },
   {
    "id": "wd-Q41254-P17-Q30",
    "source": "Q41254",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Grammy Award is in United States.",
+   "explanation": "The Grammy Award is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q41254#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Grammy Award."
+   "reverseExplanation": "The United States is home to the Grammy Award."
   },
   {
    "id": "wd-Q41421-P27-Q30",
    "source": "Q41421",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Michael Jordan is a citizen of United States.",
+   "explanation": "Michael Jordan is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q41421#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Michael Jordan."
+   "reverseExplanation": "The United States is the home country of Michael Jordan."
   },
   {
    "id": "wd-Q41421-P54-Q128109",
@@ -6116,22 +6330,22 @@
    "source": "Q41484",
    "target": "Q35160",
    "type": "appears_in",
-   "explanation": "Hermes appears in Odyssey.",
+   "explanation": "Hermes appears in the Odyssey.",
    "reference": "https://www.wikidata.org/wiki/Q41484#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Odyssey features Hermes."
+   "reverseExplanation": "The Odyssey features Hermes."
   },
   {
    "id": "wd-Q41484-P1441-Q8275",
    "source": "Q41484",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Hermes appears in Iliad.",
+   "explanation": "Hermes appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q41484#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Hermes."
+   "reverseExplanation": "The Iliad features Hermes."
   },
   {
    "id": "wd-Q41484-P22-Q34201",
@@ -6149,143 +6363,143 @@
    "source": "Q414",
    "target": "Q145",
    "type": "borders",
-   "explanation": "Argentina shares a border with United Kingdom.",
+   "explanation": "Argentina shares a border with the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q414#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "United Kingdom shares a border with Argentina."
+   "reverseExplanation": "The United Kingdom shares a border with Argentina."
   },
   {
    "id": "wd-Q41506-P17-Q30",
    "source": "Q41506",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Stanford University is in United States.",
+   "explanation": "Stanford University is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q41506#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Stanford University."
+   "reverseExplanation": "The United States is home to Stanford University."
   },
   {
    "id": "wd-Q41520-P17-Q145",
    "source": "Q41520",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "Wimbledon Championships is in United Kingdom.",
+   "explanation": "The Wimbledon Championships is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q41520#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to Wimbledon Championships."
+   "reverseExplanation": "The United Kingdom is home to the Wimbledon Championships."
   },
   {
    "id": "wd-Q41746-P1441-Q8275",
    "source": "Q41746",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Achilles appears in Iliad.",
+   "explanation": "Achilles appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q41746#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Achilles."
+   "reverseExplanation": "The Iliad features Achilles."
   },
   {
    "id": "wd-Q41-P463-Q42262",
    "source": "Q41",
    "target": "Q42262",
    "type": "member_of",
-   "explanation": "Greece is a member of European Space Agency.",
+   "explanation": "Greece is a member of the European Space Agency.",
    "reference": "https://www.wikidata.org/wiki/Q41#P463",
    "bidirectional": true,
    "reverseType": "has_member",
-   "reverseExplanation": "European Space Agency counts Greece among its members."
+   "reverseExplanation": "The European Space Agency counts Greece among its members."
   },
   {
    "id": "wd-Q42262-P112-Q145",
    "source": "Q42262",
    "target": "Q145",
    "type": "founded_by",
-   "explanation": "European Space Agency was founded by United Kingdom.",
+   "explanation": "The European Space Agency was founded by the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P112",
    "bidirectional": true,
    "reverseType": "founded",
-   "reverseExplanation": "United Kingdom founded European Space Agency."
+   "reverseExplanation": "The United Kingdom founded the European Space Agency."
   },
   {
    "id": "wd-Q42262-P112-Q29",
    "source": "Q42262",
    "target": "Q29",
    "type": "founded_by",
-   "explanation": "European Space Agency was founded by Spain.",
+   "explanation": "The European Space Agency was founded by Spain.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P112",
    "bidirectional": true,
    "reverseType": "founded",
-   "reverseExplanation": "Spain founded European Space Agency."
+   "reverseExplanation": "Spain founded the European Space Agency."
   },
   {
    "id": "wd-Q42262-P112-Q34",
    "source": "Q42262",
    "target": "Q34",
    "type": "founded_by",
-   "explanation": "European Space Agency was founded by Sweden.",
+   "explanation": "The European Space Agency was founded by Sweden.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P112",
    "bidirectional": true,
    "reverseType": "founded",
-   "reverseExplanation": "Sweden founded European Space Agency."
+   "reverseExplanation": "Sweden founded the European Space Agency."
   },
   {
    "id": "wd-Q42262-P112-Q38",
    "source": "Q42262",
    "target": "Q38",
    "type": "founded_by",
-   "explanation": "European Space Agency was founded by Italy.",
+   "explanation": "The European Space Agency was founded by Italy.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P112",
    "bidirectional": true,
    "reverseType": "founded",
-   "reverseExplanation": "Italy founded European Space Agency."
+   "reverseExplanation": "Italy founded the European Space Agency."
   },
   {
    "id": "wd-Q42262-P112-Q39",
    "source": "Q42262",
    "target": "Q39",
    "type": "founded_by",
-   "explanation": "European Space Agency was founded by Switzerland.",
+   "explanation": "The European Space Agency was founded by Switzerland.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P112",
    "bidirectional": true,
    "reverseType": "founded",
-   "reverseExplanation": "Switzerland founded European Space Agency."
+   "reverseExplanation": "Switzerland founded the European Space Agency."
   },
   {
    "id": "wd-Q42262-P112-Q55",
    "source": "Q42262",
    "target": "Q55",
    "type": "founded_by",
-   "explanation": "European Space Agency was founded by Netherlands.",
+   "explanation": "The European Space Agency was founded by the Netherlands.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P112",
    "bidirectional": true,
    "reverseType": "founded",
-   "reverseExplanation": "Netherlands founded European Space Agency."
+   "reverseExplanation": "The Netherlands founded the European Space Agency."
   },
   {
    "id": "wd-Q42262-P159-Q90",
    "source": "Q42262",
    "target": "Q90",
    "type": "headquartered_in",
-   "explanation": "European Space Agency is headquartered in Paris.",
+   "explanation": "The European Space Agency is headquartered in Paris.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P159",
    "bidirectional": true,
    "reverseType": "headquarters_of",
-   "reverseExplanation": "Paris is home to European Space Agency's headquarters."
+   "reverseExplanation": "Paris is home to the European Space Agency's headquarters."
   },
   {
    "id": "wd-Q42262-P17-Q142",
    "source": "Q42262",
    "target": "Q142",
    "type": "located_in",
-   "explanation": "European Space Agency is in France.",
+   "explanation": "The European Space Agency is in France.",
    "reference": "https://www.wikidata.org/wiki/Q42262#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "France is home to European Space Agency."
+   "reverseExplanation": "France is home to the European Space Agency."
   },
   {
    "id": "wd-Q42574-P27-Q16",
@@ -6347,11 +6561,11 @@
    "source": "Q43653",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Apollo 11 is in United States.",
+   "explanation": "Apollo 11 is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q43653#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Apollo 11."
+   "reverseExplanation": "The United States is home to Apollo 11."
   },
   {
    "id": "wd-Q44578-P161-Q38111",
@@ -6380,33 +6594,33 @@
    "source": "Q44578",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Titanic comes from United States.",
+   "explanation": "Titanic comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q44578#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Titanic comes from."
+   "reverseExplanation": "The United States is where Titanic comes from."
   },
   {
    "id": "wd-Q45178-P17-Q408",
    "source": "Q45178",
    "target": "Q408",
    "type": "located_in",
-   "explanation": "Sydney Opera House is in Australia.",
+   "explanation": "The Sydney Opera House is in Australia.",
    "reference": "https://www.wikidata.org/wiki/Q45178#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Australia is home to Sydney Opera House."
+   "reverseExplanation": "Australia is home to the Sydney Opera House."
   },
   {
    "id": "wd-Q45585-P276-Q188740",
    "source": "Q45585",
    "target": "Q188740",
    "type": "located_in",
-   "explanation": "The Starry Night is located at Museum of Modern Art.",
+   "explanation": "The Starry Night is located at the Museum of Modern Art.",
    "reference": "https://www.wikidata.org/wiki/Q45585#P276",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Museum of Modern Art is the location of The Starry Night."
+   "reverseExplanation": "The Museum of Modern Art is the location of The Starry Night."
   },
   {
    "id": "wd-Q45585-P495-Q142",
@@ -6424,33 +6638,33 @@
    "source": "Q45772",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Christian Bale is a citizen of United Kingdom.",
+   "explanation": "Christian Bale is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q45772#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Christian Bale."
+   "reverseExplanation": "The United Kingdom is the home country of Christian Bale."
   },
   {
    "id": "wd-Q45772-P27-Q30",
    "source": "Q45772",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Christian Bale is a citizen of United States.",
+   "explanation": "Christian Bale is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q45772#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Christian Bale."
+   "reverseExplanation": "The United States is the home country of Christian Bale."
   },
   {
    "id": "wd-Q45-P463-Q42262",
    "source": "Q45",
    "target": "Q42262",
    "type": "member_of",
-   "explanation": "Portugal is a member of European Space Agency.",
+   "explanation": "Portugal is a member of the European Space Agency.",
    "reference": "https://www.wikidata.org/wiki/Q45#P463",
    "bidirectional": true,
    "reverseType": "has_member",
-   "reverseExplanation": "European Space Agency counts Portugal among its members."
+   "reverseExplanation": "The European Space Agency counts Portugal among its members."
   },
   {
    "id": "wd-Q462-P127-Q7414",
@@ -6468,11 +6682,22 @@
    "source": "Q462",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Star Wars comes from United States.",
+   "explanation": "Star Wars comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q462#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Star Wars comes from."
+   "reverseExplanation": "The United States is where Star Wars comes from."
+  },
+  {
+   "id": "wd-Q46383-P495-Q17",
+   "source": "Q46383",
+   "target": "Q17",
+   "type": "from_country",
+   "explanation": "Sushi comes from Japan.",
+   "reference": "https://www.wikidata.org/wiki/Q46383#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "Japan is where Sushi comes from."
   },
   {
    "id": "wd-Q46491-P26-Q79876",
@@ -6512,33 +6737,33 @@
    "source": "Q47231",
    "target": "Q35160",
    "type": "appears_in",
-   "explanation": "Odysseus appears in Odyssey.",
+   "explanation": "Odysseus appears in the Odyssey.",
    "reference": "https://www.wikidata.org/wiki/Q47231#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Odyssey features Odysseus."
+   "reverseExplanation": "The Odyssey features Odysseus."
   },
   {
    "id": "wd-Q47231-P1441-Q8275",
    "source": "Q47231",
    "target": "Q8275",
    "type": "appears_in",
-   "explanation": "Odysseus appears in Iliad.",
+   "explanation": "Odysseus appears in the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q47231#P1441",
    "bidirectional": true,
    "reverseType": "features",
-   "reverseExplanation": "Iliad features Odysseus."
+   "reverseExplanation": "The Iliad features Odysseus."
   },
   {
    "id": "wd-Q47447-P27-Q145",
    "source": "Q47447",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Ed Sheeran is a citizen of United Kingdom.",
+   "explanation": "Ed Sheeran is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q47447#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Ed Sheeran."
+   "reverseExplanation": "The United Kingdom is the home country of Ed Sheeran."
   },
   {
    "id": "wd-Q47534-P22-Q46491",
@@ -6556,11 +6781,11 @@
    "source": "Q47616",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Incandescent light bulb comes from United States.",
+   "explanation": "The Incandescent light bulb comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q47616#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where Incandescent light bulb comes from."
+   "reverseExplanation": "The United States is where the Incandescent light bulb comes from."
   },
   {
    "id": "wd-Q478214-P138-Q9036",
@@ -6578,11 +6803,11 @@
    "source": "Q478214",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Tesla, Inc. is in United States.",
+   "explanation": "Tesla, Inc. is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q478214#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Tesla, Inc.."
+   "reverseExplanation": "The United States is home to Tesla, Inc.."
   },
   {
    "id": "wd-Q483020-P159-Q90",
@@ -6622,11 +6847,11 @@
    "source": "Q4934",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Larry Page is a citizen of United States.",
+   "explanation": "Larry Page is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q4934#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Larry Page."
+   "reverseExplanation": "The United States is the home country of Larry Page."
   },
   {
    "id": "wd-Q4934-P69-Q41506",
@@ -6644,11 +6869,11 @@
    "source": "Q5083",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Seattle is in United States.",
+   "explanation": "Seattle is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q5083#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Seattle."
+   "reverseExplanation": "The United States is home to Seattle."
   },
   {
    "id": "wd-Q513-P17-Q148",
@@ -6677,11 +6902,11 @@
    "source": "Q517",
    "target": "Q6534",
    "type": "participated_in",
-   "explanation": "Napoleon took part in French Revolution.",
+   "explanation": "Napoleon took part in the French Revolution.",
    "reference": "https://www.wikidata.org/wiki/Q517#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "French Revolution featured Napoleon."
+   "reverseExplanation": "The French Revolution featured Napoleon."
   },
   {
    "id": "wd-Q517-P27-Q142",
@@ -6710,11 +6935,11 @@
    "source": "Q5284",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Bill Gates is a citizen of United States.",
+   "explanation": "Bill Gates is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q5284#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Bill Gates."
+   "reverseExplanation": "The United States is the home country of Bill Gates."
   },
   {
    "id": "wd-Q54314-P27-Q408",
@@ -6765,11 +6990,11 @@
    "source": "Q5592",
    "target": "Q844675",
    "type": "notable_work",
-   "explanation": "Sistine Chapel ceiling is a notable work of Michelangelo.",
+   "explanation": "The Sistine Chapel ceiling is a notable work of Michelangelo.",
    "reference": "https://www.wikidata.org/wiki/Q5592#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "Sistine Chapel ceiling is a notable work of Michelangelo."
+   "reverseExplanation": "The Sistine Chapel ceiling is a notable work of Michelangelo."
   },
   {
    "id": "wd-Q5593-P27-Q29",
@@ -6798,22 +7023,22 @@
    "source": "Q55",
    "target": "Q25271",
    "type": "participated_in",
-   "explanation": "Netherlands took part in International Space Station.",
+   "explanation": "The Netherlands took part in the International Space Station.",
    "reference": "https://www.wikidata.org/wiki/Q55#P1344",
    "bidirectional": true,
    "reverseType": "featured",
-   "reverseExplanation": "International Space Station featured Netherlands."
+   "reverseExplanation": "The International Space Station featured the Netherlands."
   },
   {
    "id": "wd-Q55-P463-Q42944",
    "source": "Q55",
    "target": "Q42944",
    "type": "member_of",
-   "explanation": "Netherlands is a member of CERN.",
+   "explanation": "The Netherlands is a member of CERN.",
    "reference": "https://www.wikidata.org/wiki/Q55#P463",
    "bidirectional": true,
    "reverseType": "has_member",
-   "reverseExplanation": "CERN counts Netherlands among its members."
+   "reverseExplanation": "CERN counts the Netherlands among its members."
   },
   {
    "id": "wd-Q6014034-P17-Q17",
@@ -6831,11 +7056,11 @@
    "source": "Q60",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "New York City is in United States.",
+   "explanation": "New York City is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q60#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to New York City."
+   "reverseExplanation": "The United States is home to New York City."
   },
   {
    "id": "wd-Q615-P27-Q29",
@@ -6897,22 +7122,22 @@
    "source": "Q6534",
    "target": "Q142",
    "type": "located_in",
-   "explanation": "French Revolution is in France.",
+   "explanation": "The French Revolution is in France.",
    "reference": "https://www.wikidata.org/wiki/Q6534#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "France is home to French Revolution."
+   "reverseExplanation": "France is home to the French Revolution."
   },
   {
    "id": "wd-Q65-P17-Q30",
    "source": "Q65",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Los Angeles is in United States.",
+   "explanation": "Los Angeles is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q65#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Los Angeles."
+   "reverseExplanation": "The United States is home to Los Angeles."
   },
   {
    "id": "wd-Q668-P47-Q837",
@@ -6930,22 +7155,33 @@
    "source": "Q6691",
    "target": "Q35160",
    "type": "notable_work",
-   "explanation": "Odyssey is a notable work of Homer.",
+   "explanation": "The Odyssey is a notable work of Homer.",
    "reference": "https://www.wikidata.org/wiki/Q6691#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "Odyssey is a notable work of Homer."
+   "reverseExplanation": "The Odyssey is a notable work of Homer."
   },
   {
    "id": "wd-Q6691-P800-Q8275",
    "source": "Q6691",
    "target": "Q8275",
    "type": "notable_work",
-   "explanation": "Iliad is a notable work of Homer.",
+   "explanation": "The Iliad is a notable work of Homer.",
    "reference": "https://www.wikidata.org/wiki/Q6691#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "Iliad is a notable work of Homer."
+   "reverseExplanation": "The Iliad is a notable work of Homer."
+  },
+  {
+   "id": "wd-Q692-P27-Q179876",
+   "source": "Q692",
+   "target": "Q179876",
+   "type": "citizen_of",
+   "explanation": "William Shakespeare is a citizen of Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q692#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Kingdom of England is the home country of William Shakespeare."
   },
   {
    "id": "wd-Q692-P800-Q41567",
@@ -7007,22 +7243,22 @@
    "source": "Q7191",
    "target": "Q34",
    "type": "located_in",
-   "explanation": "Nobel Prize is in Sweden.",
+   "explanation": "The Nobel Prize is in Sweden.",
    "reference": "https://www.wikidata.org/wiki/Q7191#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Sweden is home to Nobel Prize."
+   "reverseExplanation": "Sweden is home to the Nobel Prize."
   },
   {
    "id": "wd-Q7191-P276-Q1754",
    "source": "Q7191",
    "target": "Q1754",
    "type": "located_in",
-   "explanation": "Nobel Prize is located at Stockholm.",
+   "explanation": "The Nobel Prize is located at Stockholm.",
    "reference": "https://www.wikidata.org/wiki/Q7191#P276",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Stockholm is the location of Nobel Prize."
+   "reverseExplanation": "Stockholm is the location of the Nobel Prize."
   },
   {
    "id": "wd-Q71-P17-Q39",
@@ -7036,15 +7272,26 @@
    "reverseExplanation": "Switzerland is home to Geneva."
   },
   {
+   "id": "wd-Q720-P27-Q12557",
+   "source": "Q720",
+   "target": "Q12557",
+   "type": "citizen_of",
+   "explanation": "Genghis Khan is a citizen of the Mongol Empire.",
+   "reference": "https://www.wikidata.org/wiki/Q720#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "The Mongol Empire is the home country of Genghis Khan."
+  },
+  {
    "id": "wd-Q7245-P27-Q30",
    "source": "Q7245",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Mark Twain is a citizen of United States.",
+   "explanation": "Mark Twain is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q7245#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Mark Twain."
+   "reverseExplanation": "The United States is the home country of Mark Twain."
   },
   {
    "id": "wd-Q7251-P108-Q35794",
@@ -7062,33 +7309,33 @@
    "source": "Q7251",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Alan Turing is a citizen of United Kingdom.",
+   "explanation": "Alan Turing is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q7251#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Alan Turing."
+   "reverseExplanation": "The United Kingdom is the home country of Alan Turing."
   },
   {
    "id": "wd-Q727-P17-Q55",
    "source": "Q727",
    "target": "Q55",
    "type": "located_in",
-   "explanation": "Amsterdam is in Netherlands.",
+   "explanation": "Amsterdam is in the Netherlands.",
    "reference": "https://www.wikidata.org/wiki/Q727#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Netherlands is home to Amsterdam."
+   "reverseExplanation": "The Netherlands is home to Amsterdam."
   },
   {
    "id": "wd-Q7327-P27-Q15180",
    "source": "Q7327",
    "target": "Q15180",
    "type": "citizen_of",
-   "explanation": "Yuri Gagarin is a citizen of Soviet Union.",
+   "explanation": "Yuri Gagarin is a citizen of the Soviet Union.",
    "reference": "https://www.wikidata.org/wiki/Q7327#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "Soviet Union is the home country of Yuri Gagarin."
+   "reverseExplanation": "The Soviet Union is the home country of Yuri Gagarin."
   },
   {
    "id": "wd-Q7414-P112-Q8704",
@@ -7106,33 +7353,33 @@
    "source": "Q7414",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "The Walt Disney Company is in United States.",
+   "explanation": "The Walt Disney Company is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q7414#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to The Walt Disney Company."
+   "reverseExplanation": "The United States is home to The Walt Disney Company."
   },
   {
    "id": "wd-Q74287-P495-Q145",
    "source": "Q74287",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "The Hobbit comes from United Kingdom.",
+   "explanation": "The Hobbit comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q74287#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where The Hobbit comes from."
+   "reverseExplanation": "The United Kingdom is where The Hobbit comes from."
   },
   {
    "id": "wd-Q762-P800-Q12418",
    "source": "Q762",
    "target": "Q12418",
    "type": "notable_work",
-   "explanation": "Mona Lisa is a notable work of Leonardo da Vinci.",
+   "explanation": "The Mona Lisa is a notable work of Leonardo da Vinci.",
    "reference": "https://www.wikidata.org/wiki/Q762#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "Mona Lisa is a notable work of Leonardo da Vinci."
+   "reverseExplanation": "The Mona Lisa is a notable work of Leonardo da Vinci."
   },
   {
    "id": "wd-Q762-P800-Q128910",
@@ -7150,22 +7397,22 @@
    "source": "Q766",
    "target": "Q145",
    "type": "borders",
-   "explanation": "Jamaica shares a border with United Kingdom.",
+   "explanation": "Jamaica shares a border with the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q766#P47",
    "bidirectional": true,
    "reverseType": "borders",
-   "reverseExplanation": "United Kingdom shares a border with Jamaica."
+   "reverseExplanation": "The United Kingdom shares a border with Jamaica."
   },
   {
    "id": "wd-Q76-P27-Q30",
    "source": "Q76",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Barack Obama is a citizen of United States.",
+   "explanation": "Barack Obama is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q76#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Barack Obama."
+   "reverseExplanation": "The United States is the home country of Barack Obama."
   },
   {
    "id": "wd-Q76-P69-Q13371",
@@ -7205,11 +7452,11 @@
    "source": "Q8016",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Winston Churchill is a citizen of United Kingdom.",
+   "explanation": "Winston Churchill is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q8016#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Winston Churchill."
+   "reverseExplanation": "The United Kingdom is the home country of Winston Churchill."
   },
   {
    "id": "wd-Q8023-P27-Q258",
@@ -7227,11 +7474,11 @@
    "source": "Q8027",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Martin Luther King Jr. is a citizen of United States.",
+   "explanation": "Martin Luther King Jr. is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q8027#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Martin Luther King Jr.."
+   "reverseExplanation": "The United States is the home country of Martin Luther King Jr.."
   },
   {
    "id": "wd-Q80344-P17-Q41",
@@ -7243,6 +7490,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "Greece is home to Mount Olympus."
+  },
+  {
+   "id": "wd-Q80702-P17-Q29",
+   "source": "Q80702",
+   "target": "Q29",
+   "type": "located_in",
+   "explanation": "The Spanish Empire is in Spain.",
+   "reference": "https://www.wikidata.org/wiki/Q80702#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Spain is home to the Spanish Empire."
   },
   {
    "id": "wd-Q8093-P17-Q17",
@@ -7271,44 +7529,66 @@
    "source": "Q81328",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Harrison Ford is a citizen of United States.",
+   "explanation": "Harrison Ford is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q81328#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Harrison Ford."
+   "reverseExplanation": "The United States is the home country of Harrison Ford."
+  },
+  {
+   "id": "wd-Q8275-P495-Q11772",
+   "source": "Q8275",
+   "target": "Q11772",
+   "type": "from_country",
+   "explanation": "The Iliad comes from Ancient Greece.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "Ancient Greece is where the Iliad comes from."
+  },
+  {
+   "id": "wd-Q83186-P495-Q179876",
+   "source": "Q83186",
+   "target": "Q179876",
+   "type": "from_country",
+   "explanation": "Romeo and Juliet comes from Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q83186#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "Kingdom of England is where Romeo and Juliet comes from."
   },
   {
    "id": "wd-Q8337-P495-Q145",
    "source": "Q8337",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Harry Potter comes from United Kingdom.",
+   "explanation": "Harry Potter comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q8337#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United Kingdom is where Harry Potter comes from."
+   "reverseExplanation": "The United Kingdom is where Harry Potter comes from."
   },
   {
    "id": "wd-Q844675-P17-Q237",
    "source": "Q844675",
    "target": "Q237",
    "type": "located_in",
-   "explanation": "Sistine Chapel ceiling is in Vatican City.",
+   "explanation": "The Sistine Chapel ceiling is in Vatican City.",
    "reference": "https://www.wikidata.org/wiki/Q844675#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Vatican City is home to Sistine Chapel ceiling."
+   "reverseExplanation": "Vatican City is home to the Sistine Chapel ceiling."
   },
   {
    "id": "wd-Q84-P17-Q145",
    "source": "Q84",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "London is in United Kingdom.",
+   "explanation": "London is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q84#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to London."
+   "reverseExplanation": "The United Kingdom is home to London."
   },
   {
    "id": "wd-Q8678-P17-Q155",
@@ -7359,33 +7639,33 @@
    "source": "Q8704",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Walt Disney is a citizen of United States.",
+   "explanation": "Walt Disney is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q8704#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Walt Disney."
+   "reverseExplanation": "The United States is the home country of Walt Disney."
   },
   {
    "id": "wd-Q8743-P27-Q30",
    "source": "Q8743",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Thomas Edison is a citizen of United States.",
+   "explanation": "Thomas Edison is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q8743#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Thomas Edison."
+   "reverseExplanation": "The United States is the home country of Thomas Edison."
   },
   {
    "id": "wd-Q8743-P800-Q47616",
    "source": "Q8743",
    "target": "Q47616",
    "type": "notable_work",
-   "explanation": "Incandescent light bulb is a notable work of Thomas Edison.",
+   "explanation": "The Incandescent light bulb is a notable work of Thomas Edison.",
    "reference": "https://www.wikidata.org/wiki/Q8743#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "Incandescent light bulb is a notable work of Thomas Edison."
+   "reverseExplanation": "The Incandescent light bulb is a notable work of Thomas Edison."
   },
   {
    "id": "wd-Q885836-P112-Q312556",
@@ -7403,55 +7683,55 @@
    "source": "Q885836",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Blue Origin is in United States.",
+   "explanation": "Blue Origin is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q885836#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Blue Origin."
+   "reverseExplanation": "The United States is home to Blue Origin."
   },
   {
    "id": "wd-Q886-P495-Q30",
    "source": "Q886",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "The Simpsons comes from United States.",
+   "explanation": "The Simpsons comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q886#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where The Simpsons comes from."
+   "reverseExplanation": "The United States is where The Simpsons comes from."
   },
   {
    "id": "wd-Q8877-P166-Q41254",
    "source": "Q8877",
    "target": "Q41254",
    "type": "won",
-   "explanation": "Steven Spielberg received the Grammy Award.",
+   "explanation": "Steven Spielberg received the the Grammy Award.",
    "reference": "https://www.wikidata.org/wiki/Q8877#P166",
    "bidirectional": true,
    "reverseType": "awarded_to",
-   "reverseExplanation": "Grammy Award was awarded to Steven Spielberg."
+   "reverseExplanation": "The Grammy Award was awarded to Steven Spielberg."
   },
   {
    "id": "wd-Q8877-P27-Q30",
    "source": "Q8877",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Steven Spielberg is a citizen of United States.",
+   "explanation": "Steven Spielberg is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q8877#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Steven Spielberg."
+   "reverseExplanation": "The United States is the home country of Steven Spielberg."
   },
   {
    "id": "wd-Q892-P27-Q145",
    "source": "Q892",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "J. R. R. Tolkien is a citizen of United Kingdom.",
+   "explanation": "J. R. R. Tolkien is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q892#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of J. R. R. Tolkien."
+   "reverseExplanation": "The United Kingdom is the home country of J. R. R. Tolkien."
   },
   {
    "id": "wd-Q892-P69-Q34433",
@@ -7491,22 +7771,22 @@
    "source": "Q9036",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Nikola Tesla is a citizen of United States.",
+   "explanation": "Nikola Tesla is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q9036#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Nikola Tesla."
+   "reverseExplanation": "The United States is the home country of Nikola Tesla."
   },
   {
    "id": "wd-Q907311-P17-Q30",
    "source": "Q907311",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Netflix is in United States.",
+   "explanation": "Netflix is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q907311#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Netflix."
+   "reverseExplanation": "The United States is home to Netflix."
   },
   {
    "id": "wd-Q90-P17-Q142",
@@ -7524,55 +7804,55 @@
    "source": "Q9141",
    "target": "Q668",
    "type": "located_in",
-   "explanation": "Taj Mahal is in India.",
+   "explanation": "The Taj Mahal is in India.",
    "reference": "https://www.wikidata.org/wiki/Q9141#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "India is home to Taj Mahal."
+   "reverseExplanation": "India is home to the Taj Mahal."
   },
   {
    "id": "wd-Q9188-P17-Q30",
    "source": "Q9188",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Empire State Building is in United States.",
+   "explanation": "The Empire State Building is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q9188#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Empire State Building."
+   "reverseExplanation": "The United States is home to the Empire State Building."
   },
   {
    "id": "wd-Q91-P27-Q30",
    "source": "Q91",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Abraham Lincoln is a citizen of United States.",
+   "explanation": "Abraham Lincoln is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q91#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Abraham Lincoln."
+   "reverseExplanation": "The United States is the home country of Abraham Lincoln."
   },
   {
    "id": "wd-Q9202-P131-Q60",
    "source": "Q9202",
    "target": "Q60",
    "type": "located_in",
-   "explanation": "Statue of Liberty is located in New York City.",
+   "explanation": "The Statue of Liberty is located in New York City.",
    "reference": "https://www.wikidata.org/wiki/Q9202#P131",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "New York City contains Statue of Liberty."
+   "reverseExplanation": "New York City contains the Statue of Liberty."
   },
   {
    "id": "wd-Q9202-P17-Q30",
    "source": "Q9202",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Statue of Liberty is in United States.",
+   "explanation": "The Statue of Liberty is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q9202#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Statue of Liberty."
+   "reverseExplanation": "The United States is home to the Statue of Liberty."
   },
   {
    "id": "wd-Q92764-P19-Q649",
@@ -7590,11 +7870,11 @@
    "source": "Q92764",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Sergey Brin is a citizen of United States.",
+   "explanation": "Sergey Brin is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q92764#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Sergey Brin."
+   "reverseExplanation": "The United States is the home country of Sergey Brin."
   },
   {
    "id": "wd-Q92764-P69-Q41506",
@@ -7617,6 +7897,28 @@
    "bidirectional": true,
    "reverseType": "deathplace_of",
    "reverseExplanation": "London is where Isaac Newton died."
+  },
+  {
+   "id": "wd-Q935-P27-Q161885",
+   "source": "Q935",
+   "target": "Q161885",
+   "type": "citizen_of",
+   "explanation": "Isaac Newton is a citizen of Kingdom of Great Britain.",
+   "reference": "https://www.wikidata.org/wiki/Q935#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Kingdom of Great Britain is the home country of Isaac Newton."
+  },
+  {
+   "id": "wd-Q935-P27-Q179876",
+   "source": "Q935",
+   "target": "Q179876",
+   "type": "citizen_of",
+   "explanation": "Isaac Newton is a citizen of Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q935#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Kingdom of England is the home country of Isaac Newton."
   },
   {
    "id": "wd-Q935-P69-Q35794",
@@ -7645,11 +7947,11 @@
    "source": "Q937",
    "target": "Q30",
    "type": "citizen_of",
-   "explanation": "Albert Einstein is a citizen of United States.",
+   "explanation": "Albert Einstein is a citizen of the United States.",
    "reference": "https://www.wikidata.org/wiki/Q937#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United States is the home country of Albert Einstein."
+   "reverseExplanation": "The United States is the home country of Albert Einstein."
   },
   {
    "id": "wd-Q937-P27-Q39",
@@ -7667,11 +7969,11 @@
    "source": "Q937",
    "target": "Q43514",
    "type": "notable_work",
-   "explanation": "Theory of relativity is a notable work of Albert Einstein.",
+   "explanation": "The Theory of relativity is a notable work of Albert Einstein.",
    "reference": "https://www.wikidata.org/wiki/Q937#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "Theory of relativity is a notable work of Albert Einstein."
+   "reverseExplanation": "The Theory of relativity is a notable work of Albert Einstein."
   },
   {
    "id": "wd-Q95-P112-Q92764",
@@ -7689,11 +7991,11 @@
    "source": "Q95",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Google is in United States.",
+   "explanation": "Google is in the United States.",
    "reference": "https://www.wikidata.org/wiki/Q95#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Google."
+   "reverseExplanation": "The United States is home to Google."
   },
   {
    "id": "wd-Q9616-P159-Q84",
@@ -7711,11 +8013,11 @@
    "source": "Q9616",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "Chelsea F.C. is in United Kingdom.",
+   "explanation": "Chelsea F.C. is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q9616#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to Chelsea F.C.."
+   "reverseExplanation": "The United Kingdom is home to Chelsea F.C.."
   },
   {
    "id": "wd-Q9617-P159-Q84",
@@ -7733,11 +8035,11 @@
    "source": "Q9617",
    "target": "Q145",
    "type": "located_in",
-   "explanation": "Arsenal F.C. is in United Kingdom.",
+   "explanation": "Arsenal F.C. is in the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q9617#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United Kingdom is home to Arsenal F.C.."
+   "reverseExplanation": "The United Kingdom is home to Arsenal F.C.."
   },
   {
    "id": "wd-Q9671-P27-Q183",
@@ -7766,11 +8068,11 @@
    "source": "Q9673",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Lewis Hamilton is a citizen of United Kingdom.",
+   "explanation": "Lewis Hamilton is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q9673#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Lewis Hamilton."
+   "reverseExplanation": "The United Kingdom is the home country of Lewis Hamilton."
   },
   {
    "id": "wd-Q9673-P54-Q169898",
@@ -7799,11 +8101,11 @@
    "source": "Q9682",
    "target": "Q145",
    "type": "citizen_of",
-   "explanation": "Elizabeth II is a citizen of United Kingdom.",
+   "explanation": "Elizabeth II is a citizen of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q9682#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "United Kingdom is the home country of Elizabeth II."
+   "reverseExplanation": "The United Kingdom is the home country of Elizabeth II."
   },
   {
    "id": "wd-Q96-P463-Q23548",
