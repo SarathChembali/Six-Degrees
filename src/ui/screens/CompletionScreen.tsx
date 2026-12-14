@@ -1,4 +1,6 @@
+import { motion } from 'motion/react';
 import { useMemo } from 'react';
+import type { EntityDirectory } from '../../core/directory';
 import { shortestPath } from '../../core/bfs';
 import { elapsedMs, stepsUsed, type GameState } from '../../core/game';
 import type { Graph } from '../../core/graph';
@@ -9,13 +11,14 @@ import { formatTime } from '../format';
 
 interface Props {
   graph: Graph;
+  directory: EntityDirectory;
   state: GameState;
   /** Endless mode: offer "Play another". Daily mode: only "Back to menu". */
   onPlayAnother?: () => void;
   onMenu: () => void;
 }
 
-export function CompletionScreen({ graph, state, onPlayAnother, onMenu }: Props) {
+export function CompletionScreen({ graph, directory, state, onPlayAnother, onMenu }: Props) {
   const won = state.status === 'completed';
   const { puzzle } = state;
   const timeMs = elapsedMs(state, state.finishedAt ?? 0);
@@ -39,20 +42,30 @@ export function CompletionScreen({ graph, state, onPlayAnother, onMenu }: Props)
 
   return (
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-6">
-      <div className="animate-pop text-center">
+      <motion.div
+        initial={{ opacity: 0, scale: 0.9, y: 8 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        transition={{ type: 'spring', stiffness: 260, damping: 18 }}
+        className="text-center"
+      >
         <div className={`text-3xl font-semibold sm:text-4xl ${won ? 'text-white' : 'text-white/70'}`}>{headline}</div>
         <div className="mt-2 text-white/50">
-          {graph.getEntity(puzzle.startId)?.name} → {graph.getEntity(puzzle.endId)?.name}
+          {directory.name(puzzle.startId)} → {directory.name(puzzle.endId)}
         </div>
-      </div>
+      </motion.div>
 
       {score && (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <motion.div
+          initial="hidden"
+          animate="shown"
+          variants={{ shown: { transition: { staggerChildren: 0.07, delayChildren: 0.15 } } }}
+          className="grid grid-cols-2 gap-3 sm:grid-cols-4"
+        >
           <Stat label="Score" value={String(score.total)} accent />
           <Stat label="Connections" value={`${stepsUsed(state)}`} sub={`par ${puzzle.par}`} />
           <Stat label="Time" value={formatTime(timeMs)} />
-          <Stat label="Strikes" value={String(state.strikes)} />
-        </div>
+          <Stat label="Strikes · hints" value={`${state.strikes} · ${state.hintsUsed}`} />
+        </motion.div>
       )}
 
       {score && (
@@ -73,11 +86,11 @@ export function CompletionScreen({ graph, state, onPlayAnother, onMenu }: Props)
       <div className="grid gap-4 sm:grid-cols-2">
         <section className="rounded-2xl border border-white/5 bg-white/[0.02] p-4">
           <h2 className="mb-4 text-center text-xs uppercase tracking-widest text-white/40">Your chain</h2>
-          <PathChain graph={graph} path={state.path} edges={state.edges} endId={won ? puzzle.endId : state.path[state.path.length - 1]!} />
+          <PathChain directory={directory} path={state.path} edges={state.edges} />
         </section>
         <section className="rounded-2xl border border-white/5 bg-white/[0.02] p-4 opacity-80">
           <h2 className="mb-4 text-center text-xs uppercase tracking-widest text-white/40">Par path ({puzzle.par})</h2>
-          <PathChain graph={graph} path={parPath} edges={parEdges} endId={puzzle.endId} />
+          <PathChain directory={directory} path={parPath} edges={parEdges} />
         </section>
       </div>
 
@@ -107,10 +120,13 @@ export function CompletionScreen({ graph, state, onPlayAnother, onMenu }: Props)
 
 function Stat({ label, value, sub, accent }: { label: string; value: string; sub?: string; accent?: boolean }) {
   return (
-    <div className="rounded-xl border border-white/5 bg-white/[0.03] p-3 text-center">
+    <motion.div
+      variants={{ hidden: { opacity: 0, y: 10 }, shown: { opacity: 1, y: 0 } }}
+      className="rounded-xl border border-white/5 bg-white/[0.03] p-3 text-center"
+    >
       <div className="text-[11px] uppercase tracking-widest text-white/40">{label}</div>
       <div className={`mt-1 text-2xl font-semibold tabular-nums ${accent ? 'text-violet-300' : 'text-white'}`}>{value}</div>
       {sub && <div className="text-xs text-white/40">{sub}</div>}
-    </div>
+    </motion.div>
   );
 }

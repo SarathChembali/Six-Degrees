@@ -1,6 +1,9 @@
+import type { EntityDirectory } from '../core/directory';
 import type { Graph } from '../core/graph';
 import type { EntityId } from '../core/types';
 import type { LinkChecker, LinkResult } from '../core/validation';
+import { explain } from '../core/wikidataRules';
+import { WikidataUnavailableError, type WikidataClient } from './wikidataClient';
 
 /** Phase 1: instant lookup in the curated graph. */
 export class CuratedChecker implements LinkChecker {
@@ -15,7 +18,7 @@ export class CuratedChecker implements LinkChecker {
 /**
  * Tries checkers in order; the first success wins. If none succeed, reports the most
  * "forgiving" failure, so a network problem is never turned into a strike.
- * Phase 2 will use: new ChainedChecker([curated, wikidata]).
+ * The game uses: new ChainedChecker([curated, wikidata]).
  */
 export class ChainedChecker implements LinkChecker {
   constructor(private readonly checkers: readonly LinkChecker[]) {}
@@ -28,5 +31,47 @@ export class ChainedChecker implements LinkChecker {
       if (result.reason !== 'NO_RELATIONSHIP') failure = result;
     }
     return failure;
+  }
+}
+
+/**
+ * Phase 2: asks Wikidata whether an approved fact links the two items, in either direction.
+ * Network trouble → UNAVAILABLE (never a strike). Over-generic items → TOO_BROAD (never a strike).
+ */
+export class WikidataChecker implements LinkChecker {
+  constructor(
+    private readonly client: WikidataClient,
+    private readonly graph: Graph,
+    private readonly directory: EntityDirectory,
+  ) {}
+
+  async check(from: EntityId, to: EntityId): Promise<LinkResult> {
+    if (this.graph.isBlocked(to)) return { ok: false, reason: 'TOO_BROAD' };
+    let links;
+    try {
+      links = await this.client.findLinks(from, to);
+    } catch (e) {
+      if (e instanceof WikidataUnavailableError) return { ok: false, reason: 'UNAVAILABLE' };
+      throw e;
+    }
+    const best = links[0];
+    if (!best) return { ok: false, reason: 'NO_RELATIONSHIP' };
+
+    // The Wikidata statement's subject and object, which may run opposite to the player's move.
+    const [subject, object] = best.direction === 'forward' ? [from, to] : [to, from];
+    const text = explain(best.property, best.direction, this.directory.name(subject), this.directory.name(object))!;
+    return {
+      ok: true,
+      edge: {
+        id: `wd:${subject}:${best.property}:${object}`,
+        from,
+        to,
+        type: text.type,
+        explanation: text.explanation,
+        reference: `https://www.wikidata.org/wiki/${subject}#${best.property}`,
+        source: 'wikidata',
+        wikidataProperty: best.property,
+      },
+    };
   }
 }

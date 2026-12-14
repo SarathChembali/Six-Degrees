@@ -9,18 +9,28 @@ function readJson<T>(file: string): T | null {
   return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as T) : null;
 }
 
-/** Merges every data source: imported (Wikidata, Phase 2) + manual, minus rejected relationships. */
+const pairKey = (a: string, b: string) => [a, b].sort().join('|');
+
+/**
+ * Merges every data source:
+ *   data/imported/dataset.json  (generated from Wikidata by import-wikidata.ts)
+ *   data/manual.json            (hand-written; wins over imported for the same entity or pair)
+ * minus relationships listed in data/rejected.json, plus data/blocked.json.
+ */
 export function loadDataset(): DatasetInput {
-  const sources = [readJson<DatasetInput>('imported/dataset.json'), readJson<DatasetInput>('manual.json')].filter(
-    (d): d is DatasetInput => d !== null,
-  );
+  const imported = readJson<DatasetInput>('imported/dataset.json') ?? { entities: [], relationships: [] };
+  const manual = readJson<DatasetInput>('manual.json') ?? { entities: [], relationships: [] };
   const rejected = new Set(readJson<string[]>('rejected.json') ?? []);
+  const blocked = Object.keys(readJson<{ items: Record<string, string> }>('blocked.json')?.items ?? {});
 
   const entities = new Map<string, DatasetInput['entities'][number]>();
-  for (const s of sources) for (const e of s.entities) entities.set(e.id, { ...entities.get(e.id), ...e });
+  for (const e of [...imported.entities, ...manual.entities]) entities.set(e.id, { ...entities.get(e.id), ...e });
 
-  return {
-    entities: [...entities.values()],
-    relationships: sources.flatMap((s) => s.relationships).filter((r) => !rejected.has(r.id)),
-  };
+  const manualPairs = new Set(manual.relationships.map((r) => pairKey(r.source, r.target)));
+  const relationships = [
+    ...imported.relationships.filter((r) => !manualPairs.has(pairKey(r.source, r.target))),
+    ...manual.relationships,
+  ].filter((r) => !rejected.has(r.id));
+
+  return { entities: [...entities.values()], relationships, blocked };
 }

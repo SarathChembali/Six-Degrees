@@ -64,6 +64,7 @@ export interface EntityInput {
 export interface DatasetInput {
   entities: EntityInput[];
   relationships: RelationshipInput[];
+  blocked?: EntityId[];
 }
 
 /** The compact file shipped to the browser (public/graph.json). */
@@ -71,6 +72,8 @@ export interface GraphData {
   dataVersion: string;
   entities: Entity[];
   edges: Edge[];
+  /** Wikidata items too generic to use as a step (data/blocked.json). */
+  blocked?: EntityId[];
 }
 
 export type Difficulty = 'easy' | 'medium' | 'hard';

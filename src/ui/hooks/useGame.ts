@@ -28,6 +28,7 @@ export function useGame(puzzle: Puzzle, checker: LinkChecker, maxStrikes: number
   const undo = useCallback(() => dispatch({ type: 'UNDO' }), []);
   const giveUp = useCallback(() => dispatch({ type: 'GIVE_UP', now: Date.now() }), []);
   const start = useCallback(() => dispatch({ type: 'START', now: Date.now() }), []);
+  const hint = useCallback(() => dispatch({ type: 'HINT' }), []);
 
-  return { state, guess, undo, giveUp, start };
+  return { state, guess, undo, giveUp, start, hint };
 }

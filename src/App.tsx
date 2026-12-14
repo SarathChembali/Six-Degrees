@@ -1,9 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { EntityDirectory } from './core/directory';
 import type { Graph } from './core/graph';
 import { dailyPuzzle, randomPuzzle, utcDateString } from './core/puzzles';
-import type { Difficulty, Puzzle } from './core/types';
+import type { Difficulty, Entity, Puzzle } from './core/types';
 import { loadGraph } from './services/dataLoader';
-import { CuratedChecker } from './services/linkCheckers';
+import { ChainedChecker, CuratedChecker, WikidataChecker } from './services/linkCheckers';
+import { WikidataClient } from './services/wikidataClient';
 import { GameScreen } from './ui/screens/GameScreen';
 
 const DAILY_MAX_STRIKES = 5;
@@ -20,7 +22,28 @@ export default function App() {
     loadGraph().then(setGraph, (e: unknown) => setError(String(e)));
   }, []);
 
-  const checker = useMemo(() => (graph ? new CuratedChecker(graph) : null), [graph]);
+  const wikidata = useMemo(() => new WikidataClient(), []);
+  const directory = useMemo(() => (graph ? new EntityDirectory(graph) : null), [graph]);
+  // Curated graph first (instant), then a live Wikidata check for anything else (design §9.2).
+  const checker = useMemo(
+    () =>
+      graph && directory
+        ? new ChainedChecker([new CuratedChecker(graph), new WikidataChecker(wikidata, graph, directory)])
+        : null,
+    [graph, directory, wikidata],
+  );
+  const searchRemote = useCallback(
+    async (query: string): Promise<Entity[]> =>
+      (await wikidata.search(query)).map((r) => ({
+        id: r.id,
+        name: r.label,
+        aliases: [],
+        category: 'other',
+        description: r.description,
+        hub: false,
+      })),
+    [wikidata],
+  );
 
   const playDaily = () => {
     const puzzle = graph && dailyPuzzle(graph, utcDateString(Date.now()));
@@ -49,15 +72,17 @@ export default function App() {
         {error && <p className="text-center text-rose-300">Couldn't load the game data: {error}</p>}
         {!graph && !error && <p className="text-center text-white/40">Loading…</p>}
 
-        {graph && checker && mode.kind === 'home' && (
+        {graph && checker && directory && mode.kind === 'home' && (
           <Home difficulty={difficulty} setDifficulty={setDifficulty} onDaily={playDaily} onEndless={() => playEndless()} />
         )}
 
-        {graph && checker && mode.kind !== 'home' && (
+        {graph && checker && directory && mode.kind !== 'home' && (
           <GameScreen
             key={mode.puzzle.id}
             graph={graph}
+            directory={directory}
             checker={checker}
+            searchRemote={searchRemote}
             puzzle={mode.puzzle}
             maxStrikes={mode.kind === 'daily' ? DAILY_MAX_STRIKES : Infinity}
             modeLabel={mode.kind === 'daily' ? `Daily · ${mode.puzzle.id.replace('daily-', '')}` : `Endless · ${mode.puzzle.difficulty}`}
@@ -121,7 +146,7 @@ function Home({
       </div>
 
       <p className="text-xs text-white/30">
-        Daily puzzle: 5 wrong guesses and it's over. Endless: no limit, but each strike costs points.
+        Any real connection counts: if it isn't in our data, we check Wikidata. Daily puzzle: 5 wrong guesses and it's over. Endless: no limit, but each strike costs points.
       </p>
     </div>
   );

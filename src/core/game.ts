@@ -1,3 +1,4 @@
+import { MAX_HINT_LEVEL } from './hints';
 import { isStrike, preCheck, type StepResult } from './validation';
 import type { Edge, EntityId, Puzzle } from './types';
 
@@ -10,7 +11,8 @@ export interface GameState {
   edges: Edge[]; // edges.length === path.length - 1
   strikes: number;
   maxStrikes: number; // 5 for daily, Infinity for endless
-  hintsUsed: number;
+  hintsUsed: number; // total hint levels revealed (each costs points)
+  hintLevel: number; // 0–3 for the current position; resets when the path changes
   startedAt: number | null;
   finishedAt: number | null;
   pendingGuess: EntityId | null;
@@ -34,6 +36,7 @@ export function createGame(puzzle: Puzzle, maxStrikes = Infinity): GameState {
     strikes: 0,
     maxStrikes,
     hintsUsed: 0,
+    hintLevel: 0,
     startedAt: null,
     finishedAt: null,
     pendingGuess: null,
@@ -100,6 +103,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         ...base,
         path,
         edges,
+        hintLevel: 0,
         lastFeedback: feedback,
         status: done ? 'completed' : 'playing',
         finishedAt: done ? action.now : null,
@@ -111,12 +115,18 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         return { ...state, status: 'playing', pendingGuess: null, lastFeedback: null };
       }
       if (state.status !== 'playing' || state.path.length <= 1) return state;
-      return { ...state, path: state.path.slice(0, -1), edges: state.edges.slice(0, -1), lastFeedback: null };
+      return {
+        ...state,
+        path: state.path.slice(0, -1),
+        edges: state.edges.slice(0, -1),
+        hintLevel: 0,
+        lastFeedback: null,
+      };
     }
 
     case 'HINT':
-      if (state.status !== 'playing') return state;
-      return { ...state, hintsUsed: state.hintsUsed + 1 };
+      if (state.status !== 'playing' || state.hintLevel >= MAX_HINT_LEVEL) return state;
+      return { ...state, hintsUsed: state.hintsUsed + 1, hintLevel: state.hintLevel + 1 };
 
     case 'GIVE_UP':
       if (state.status === 'ready') return state;

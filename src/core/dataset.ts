@@ -72,9 +72,13 @@ export function buildGraphData(input: DatasetInput): BuildResult {
     }
   }
 
+  for (const id of input.blocked ?? []) {
+    if (ids.has(id)) errors.push(`Blocked item ${id} is also a curated entity`);
+  }
+
   if (errors.length > 0) return { data: null, errors, warnings };
 
-  const body = { entities, edges };
+  const body = { entities, edges, blocked: [...(input.blocked ?? [])].sort() };
   const data: GraphData = { dataVersion: hashString(JSON.stringify(body)).toString(16).padStart(8, '0'), ...body };
   warnings.push(...connectivityWarnings(new Graph(data)));
   return { data, errors, warnings };

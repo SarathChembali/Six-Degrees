@@ -1,0 +1,17 @@
+{
+  "_comment": "Wikidata items too generic to count as a connection. Picking one shows 'too broad' (no strike). Add more as playtesting finds them.",
+  "items": {
+    "Q5": "human",
+    "Q215627": "person",
+    "Q6581097": "male",
+    "Q6581072": "female",
+    "Q1860": "English",
+    "Q46": "Europe",
+    "Q48": "Asia",
+    "Q15": "Africa",
+    "Q49": "North America",
+    "Q18": "South America",
+    "Q51": "Antarctica",
+    "Q12138": "Gregorian calendar"
+  }
+}

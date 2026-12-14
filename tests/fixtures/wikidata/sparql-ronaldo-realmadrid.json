@@ -1,0 +1,11 @@
+{
+  "head": { "vars": ["p", "dir"] },
+  "results": {
+    "bindings": [
+      {
+        "p": { "type": "uri", "value": "http://www.wikidata.org/prop/direct/P54" },
+        "dir": { "type": "literal", "value": "reverse" }
+      }
+    ]
+  }
+}

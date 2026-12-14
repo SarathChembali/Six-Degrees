@@ -1,0 +1,162 @@
+import { describe, expect, it, vi } from 'vitest';
+import { EntityDirectory } from '../../src/core/directory';
+import { buildGraphData } from '../../src/core/dataset';
+import { Graph } from '../../src/core/graph';
+import { ALLOWED_PROPERTY_IDS, explain } from '../../src/core/wikidataRules';
+import { WikidataChecker } from '../../src/services/linkCheckers';
+import { WikidataClient, linkQuery, parseLinks } from '../../src/services/wikidataClient';
+import multiple from '../fixtures/wikidata/sparql-multiple.json';
+import empty from '../fixtures/wikidata/sparql-empty.json';
+import ronaldoRealMadrid from '../fixtures/wikidata/sparql-ronaldo-realmadrid.json';
+import searchTachycardia from '../fixtures/wikidata/search-tachycardia.json';
+
+const RONALDO = 'Q11571';
+const REAL_MADRID = 'Q8682';
+const HUMAN = 'Q5';
+
+const jsonResponse = (body: unknown, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
+
+function fakeFetch(body: unknown, status = 200) {
+  return vi.fn<typeof fetch>(async () => jsonResponse(body, status));
+}
+
+function setup(fetchFn: typeof fetch) {
+  const { data } = buildGraphData({
+    entities: [
+      { id: RONALDO, name: 'Cristiano Ronaldo', category: 'person', description: '' },
+      { id: REAL_MADRID, name: 'Real Madrid CF', category: 'sports_team', description: '' },
+    ],
+    relationships: [],
+    blocked: [HUMAN],
+  });
+  const graph = new Graph(data!);
+  const directory = new EntityDirectory(graph);
+  const client = new WikidataClient({ fetch: fetchFn, timeoutMs: 50 });
+  return { graph, directory, client, checker: new WikidataChecker(client, graph, directory) };
+}
+
+describe('wikidataRules', () => {
+  it('excludes over-broad properties', () => {
+    for (const p of ['P31', 'P279', 'P21', 'P106', 'P1412', 'P641', 'P30']) expect(ALLOWED_PROPERTY_IDS).not.toContain(p);
+  });
+
+  it('explains a statement read in either direction', () => {
+    expect(explain('P54', 'forward', 'Cristiano Ronaldo', 'Real Madrid CF')!.explanation).toBe(
+      'Cristiano Ronaldo played for Real Madrid CF.',
+    );
+    expect(explain('P54', 'reverse', 'Cristiano Ronaldo', 'Real Madrid CF')!.explanation).toBe(
+      "Real Madrid CF's players have included Cristiano Ronaldo.",
+    );
+    expect(explain('P31', 'forward', 'a', 'b')).toBeNull();
+  });
+});
+
+describe('linkQuery / parseLinks', () => {
+  it('builds a query that checks both directions for approved properties only', () => {
+    const q = linkQuery(RONALDO, REAL_MADRID);
+    expect(q).toContain(`wd:${RONALDO} ?p wd:${REAL_MADRID}`);
+    expect(q).toContain(`wd:${REAL_MADRID} ?p wd:${RONALDO}`);
+    expect(q).toContain('wdt:P54');
+    expect(q).not.toContain('wdt:P31 ');
+  });
+
+  it('rejects anything that is not a Wikidata ID (no query injection)', () => {
+    expect(() => linkQuery('Q1 } DELETE', 'Q2')).toThrow();
+  });
+
+  it('drops unapproved properties and orders by rule priority, forward first', () => {
+    expect(parseLinks(multiple)).toEqual([
+      { property: 'P27', direction: 'forward' },
+      { property: 'P19', direction: 'reverse' },
+    ]);
+  });
+});
+
+describe('WikidataClient', () => {
+  it('caches link lookups', async () => {
+    const f = fakeFetch(ronaldoRealMadrid);
+    const { client } = setup(f);
+    await client.findLinks(REAL_MADRID, RONALDO);
+    await client.findLinks(REAL_MADRID, RONALDO);
+    expect(f).toHaveBeenCalledTimes(1);
+  });
+
+  it('does not cache failures', async () => {
+    const f = fakeFetch({}, 429);
+    const { client } = setup(f);
+    await expect(client.findLinks(RONALDO, REAL_MADRID)).rejects.toThrow();
+    await expect(client.findLinks(RONALDO, REAL_MADRID)).rejects.toThrow();
+    expect(f).toHaveBeenCalledTimes(2);
+  });
+
+  it('maps search results', async () => {
+    const f = fakeFetch(searchTachycardia);
+    const { client } = setup(f);
+    expect(await client.search('tachycardia')).toEqual([
+      { id: 'Q207166', label: 'tachycardia', description: 'heart rate that exceeds the normal resting rate' },
+    ]);
+    const url = String(f.mock.calls[0]![0]);
+    expect(url).toContain('action=wbsearchentities');
+    expect(url).toContain('origin=*');
+  });
+
+  it('skips the network for one-character queries', async () => {
+    const f = fakeFetch(searchTachycardia);
+    const { client } = setup(f);
+    expect(await client.search('t')).toEqual([]);
+    expect(f).not.toHaveBeenCalled();
+  });
+});
+
+describe('WikidataChecker', () => {
+  it('accepts a reverse-direction fact with reverse wording', async () => {
+    const { checker } = setup(fakeFetch(ronaldoRealMadrid));
+    const r = await checker.check(REAL_MADRID, RONALDO);
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    expect(r.edge).toMatchObject({
+      from: REAL_MADRID,
+      to: RONALDO,
+      source: 'wikidata',
+      wikidataProperty: 'P54',
+      type: 'player',
+      explanation: "Real Madrid CF's players have included Cristiano Ronaldo.",
+    });
+    expect(r.edge.reference).toBe(`https://www.wikidata.org/wiki/${RONALDO}#P54`);
+  });
+
+  it('uses names of live entities picked from search', async () => {
+    const { checker, directory } = setup(fakeFetch(ronaldoRealMadrid));
+    directory.add({ id: 'Q999', name: 'Tachycardia', aliases: [], category: 'other', description: '', hub: false });
+    expect(directory.name('Q999')).toBe('Tachycardia');
+    const r = await checker.check('Q999', RONALDO);
+    expect(r.ok && r.edge.explanation).toContain('Tachycardia');
+  });
+
+  it('returns NO_RELATIONSHIP when Wikidata has no approved fact', async () => {
+    const { checker } = setup(fakeFetch(empty));
+    expect(await checker.check(RONALDO, 'Q405')).toEqual({ ok: false, reason: 'NO_RELATIONSHIP' });
+  });
+
+  it('returns TOO_BROAD for blocked items without calling Wikidata', async () => {
+    const f = fakeFetch(ronaldoRealMadrid);
+    const { checker } = setup(f);
+    expect(await checker.check(RONALDO, HUMAN)).toEqual({ ok: false, reason: 'TOO_BROAD' });
+    expect(f).not.toHaveBeenCalled();
+  });
+
+  it('returns UNAVAILABLE on HTTP errors and timeouts (never a strike)', async () => {
+    expect(await setup(fakeFetch({}, 429)).checker.check(RONALDO, REAL_MADRID)).toEqual({ ok: false, reason: 'UNAVAILABLE' });
+
+    const hanging: typeof fetch = (_url, init) =>
+      new Promise((_resolve, reject) => init?.signal?.addEventListener('abort', () => reject(new Error('aborted'))));
+    expect(await setup(hanging).checker.check(RONALDO, REAL_MADRID)).toEqual({ ok: false, reason: 'UNAVAILABLE' });
+  });
+
+  it('curated entities keep their curated data over live entries', () => {
+    const { directory } = setup(fakeFetch(empty));
+    directory.add({ id: RONALDO, name: 'Somebody else', aliases: [], category: 'other', description: '', hub: false });
+    expect(directory.name(RONALDO)).toBe('Cristiano Ronaldo');
+  });
+});

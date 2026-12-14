@@ -1,0 +1,10 @@
+{
+  "head": { "vars": ["p", "dir"] },
+  "results": {
+    "bindings": [
+      { "p": { "type": "uri", "value": "http://www.wikidata.org/prop/direct/P31" }, "dir": { "type": "literal", "value": "forward" } },
+      { "p": { "type": "uri", "value": "http://www.wikidata.org/prop/direct/P19" }, "dir": { "type": "literal", "value": "reverse" } },
+      { "p": { "type": "uri", "value": "http://www.wikidata.org/prop/direct/P27" }, "dir": { "type": "literal", "value": "forward" } }
+    ]
+  }
+}

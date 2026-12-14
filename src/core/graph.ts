@@ -5,9 +5,11 @@ export class Graph {
   readonly dataVersion: string;
   private readonly entities = new Map<EntityId, Entity>();
   private readonly out = new Map<EntityId, Map<EntityId, Edge>>();
+  private readonly blocked: ReadonlySet<EntityId>;
 
   constructor(data: GraphData) {
     this.dataVersion = data.dataVersion;
+    this.blocked = new Set(data.blocked ?? []);
     for (const e of data.entities) this.entities.set(e.id, e);
     for (const edge of data.edges) {
       let targets = this.out.get(edge.from);
@@ -35,6 +37,11 @@ export class Graph {
   neighbours(id: EntityId): EntityId[] {
     const targets = this.out.get(id);
     return targets ? [...targets.keys()].sort() : [];
+  }
+
+  /** Too generic to count as a connection ("human", "Europe", ...). */
+  isBlocked(id: EntityId): boolean {
+    return this.blocked.has(id);
   }
 
   allEntities(): Entity[] {

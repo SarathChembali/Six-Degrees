@@ -1,0 +1,19 @@
+{
+  "searchinfo": { "search": "tachycardia" },
+  "search": [
+    {
+      "id": "Q207166",
+      "title": "Q207166",
+      "pageid": 200683,
+      "display": { "label": { "value": "tachycardia", "language": "en" }, "description": { "value": "heart rate that exceeds the normal resting rate", "language": "en" } },
+      "repository": "wikidata",
+      "url": "//www.wikidata.org/wiki/Q207166",
+      "concepturi": "http://www.wikidata.org/entity/Q207166",
+      "label": "tachycardia",
+      "description": "heart rate that exceeds the normal resting rate",
+      "match": { "type": "label", "language": "en", "text": "tachycardia" }
+    }
+  ],
+  "search-continue": 1,
+  "success": 1
+}
