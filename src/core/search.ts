@@ -19,15 +19,35 @@ function matchScore(candidate: string, query: string): number {
   return 0;
 }
 
-/** Tiny fuzzy search over names and aliases. Ties break alphabetically for stable results. */
+/**
+ * Ranking: exact name > exact alias > name prefix > alias prefix > word start > substring.
+ * The entity's own name always beats an alias of the same strength, so "United States" finds
+ * the United States before Mexico ("United States of Mexico" is one of Mexico's aliases).
+ */
+function entityScore(entity: Entity, q: string): number {
+  const name = normalize(entity.name);
+  if (name === q) return 10;
+  const aliases = entity.aliases.map(normalize);
+  if (aliases.includes(q)) return 9;
+  const nameScore = matchScore(name, q);
+  const aliasScore = Math.max(0, ...aliases.map((a) => matchScore(a, q)));
+  return Math.max(nameScore * 2, aliasScore * 2 - 1);
+}
+
+/** Tiny fuzzy search over names and aliases. Ties break by shorter name, then alphabetically. */
 export function searchEntities(entities: readonly Entity[], query: string, limit = 8): Entity[] {
   const q = normalize(query);
   if (!q) return [];
   const scored: { entity: Entity; score: number }[] = [];
   for (const entity of entities) {
-    const best = Math.max(...[entity.name, ...entity.aliases].map((n) => matchScore(normalize(n), q)));
-    if (best > 0) scored.push({ entity, score: best });
+    const score = entityScore(entity, q);
+    if (score > 0) scored.push({ entity, score });
   }
-  scored.sort((a, b) => b.score - a.score || a.entity.name.localeCompare(b.entity.name));
+  scored.sort(
+    (a, b) =>
+      b.score - a.score ||
+      a.entity.name.length - b.entity.name.length ||
+      a.entity.name.localeCompare(b.entity.name),
+  );
   return scored.slice(0, limit).map((s) => s.entity);
 }

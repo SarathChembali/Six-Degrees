@@ -2115,6 +2115,28 @@
       "bidirectional": true,
       "reverseType": "home_of",
       "reverseExplanation": "Kangaroos are native to Australia and appear on its coat of arms."
+    },
+    {
+      "id": "rel-0156",
+      "source": "Q9439",
+      "target": "Q145",
+      "type": "reigned_over",
+      "explanation": "Queen Victoria reigned over the United Kingdom from 1837 to 1901.",
+      "reference": "https://www.wikidata.org/wiki/Q9439",
+      "bidirectional": true,
+      "reverseType": "reigned_by",
+      "reverseExplanation": "Queen Victoria reigned over the United Kingdom from 1837 to 1901."
+    },
+    {
+      "id": "rel-0157",
+      "source": "Q9439",
+      "target": "Q668",
+      "type": "empress_of",
+      "explanation": "Queen Victoria was proclaimed Empress of India in 1876.",
+      "reference": "https://www.wikidata.org/wiki/Q9439",
+      "bidirectional": true,
+      "reverseType": "ruled_by",
+      "reverseExplanation": "Queen Victoria was proclaimed Empress of India in 1876."
     }
   ]
 }
