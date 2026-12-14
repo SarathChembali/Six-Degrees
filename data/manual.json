@@ -1,0 +1,1512 @@
+{
+  "entities": [
+    {
+      "id": "Q11571",
+      "name": "Cristiano Ronaldo",
+      "aliases": [
+        "CR7",
+        "Ronaldo"
+      ],
+      "category": "person",
+      "description": "Portuguese footballer"
+    },
+    {
+      "id": "Q615",
+      "name": "Lionel Messi",
+      "aliases": [
+        "Messi",
+        "Leo Messi"
+      ],
+      "category": "person",
+      "description": "Argentine footballer"
+    },
+    {
+      "id": "Q10520",
+      "name": "David Beckham",
+      "aliases": [
+        "Beckham"
+      ],
+      "category": "person",
+      "description": "English footballer"
+    },
+    {
+      "id": "Q1835",
+      "name": "Zinedine Zidane",
+      "aliases": [
+        "Zidane",
+        "Zizou"
+      ],
+      "category": "person",
+      "description": "French footballer and coach"
+    },
+    {
+      "id": "Q1189",
+      "name": "Usain Bolt",
+      "aliases": [
+        "Bolt"
+      ],
+      "category": "person",
+      "description": "Jamaican sprinter"
+    },
+    {
+      "id": "Q8682",
+      "name": "Real Madrid CF",
+      "aliases": [
+        "Real Madrid"
+      ],
+      "category": "sports_team",
+      "description": "Spanish football club"
+    },
+    {
+      "id": "Q7156",
+      "name": "FC Barcelona",
+      "aliases": [
+        "Barca",
+        "Barça"
+      ],
+      "category": "sports_team",
+      "description": "Spanish football club"
+    },
+    {
+      "id": "Q18656",
+      "name": "Manchester United F.C.",
+      "aliases": [
+        "Man Utd",
+        "Manchester United"
+      ],
+      "category": "sports_team",
+      "description": "English football club"
+    },
+    {
+      "id": "Q19317",
+      "name": "FIFA World Cup",
+      "aliases": [
+        "World Cup"
+      ],
+      "category": "event",
+      "description": "International football tournament"
+    },
+    {
+      "id": "Q5389",
+      "name": "Olympic Games",
+      "aliases": [
+        "Olympics"
+      ],
+      "category": "event",
+      "description": "International multi-sport event"
+    },
+    {
+      "id": "Q45",
+      "name": "Portugal",
+      "aliases": [],
+      "category": "place",
+      "description": "Country in southern Europe"
+    },
+    {
+      "id": "Q29",
+      "name": "Spain",
+      "aliases": [],
+      "category": "place",
+      "description": "Country in southern Europe"
+    },
+    {
+      "id": "Q142",
+      "name": "France",
+      "aliases": [],
+      "category": "place",
+      "description": "Country in western Europe"
+    },
+    {
+      "id": "Q183",
+      "name": "Germany",
+      "aliases": [],
+      "category": "place",
+      "description": "Country in central Europe"
+    },
+    {
+      "id": "Q38",
+      "name": "Italy",
+      "aliases": [],
+      "category": "place",
+      "description": "Country in southern Europe"
+    },
+    {
+      "id": "Q36",
+      "name": "Poland",
+      "aliases": [],
+      "category": "place",
+      "description": "Country in central Europe"
+    },
+    {
+      "id": "Q414",
+      "name": "Argentina",
+      "aliases": [],
+      "category": "place",
+      "description": "Country in South America"
+    },
+    {
+      "id": "Q766",
+      "name": "Jamaica",
+      "aliases": [],
+      "category": "place",
+      "description": "Island country in the Caribbean"
+    },
+    {
+      "id": "Q145",
+      "name": "United Kingdom",
+      "aliases": [
+        "UK",
+        "Britain"
+      ],
+      "category": "place",
+      "description": "Country in north-western Europe",
+      "hub": true
+    },
+    {
+      "id": "Q30",
+      "name": "United States",
+      "aliases": [
+        "USA",
+        "US",
+        "America"
+      ],
+      "category": "place",
+      "description": "Country in North America",
+      "hub": true
+    },
+    {
+      "id": "Q2807",
+      "name": "Madrid",
+      "aliases": [],
+      "category": "place",
+      "description": "Capital of Spain"
+    },
+    {
+      "id": "Q1492",
+      "name": "Barcelona",
+      "aliases": [],
+      "category": "place",
+      "description": "City in Spain"
+    },
+    {
+      "id": "Q18125",
+      "name": "Manchester",
+      "aliases": [],
+      "category": "place",
+      "description": "City in England"
+    },
+    {
+      "id": "Q24826",
+      "name": "Liverpool",
+      "aliases": [],
+      "category": "place",
+      "description": "City in England"
+    },
+    {
+      "id": "Q84",
+      "name": "London",
+      "aliases": [],
+      "category": "place",
+      "description": "Capital of the United Kingdom"
+    },
+    {
+      "id": "Q90",
+      "name": "Paris",
+      "aliases": [],
+      "category": "place",
+      "description": "Capital of France"
+    },
+    {
+      "id": "Q65",
+      "name": "Los Angeles",
+      "aliases": [
+        "LA"
+      ],
+      "category": "place",
+      "description": "City in California"
+    },
+    {
+      "id": "Q243",
+      "name": "Eiffel Tower",
+      "aliases": [],
+      "category": "place",
+      "description": "Iron tower in Paris"
+    },
+    {
+      "id": "Q9202",
+      "name": "Statue of Liberty",
+      "aliases": [],
+      "category": "place",
+      "description": "Monument in New York Harbor"
+    },
+    {
+      "id": "Q19675",
+      "name": "Louvre",
+      "aliases": [
+        "Louvre Museum"
+      ],
+      "category": "organization",
+      "description": "Art museum in Paris"
+    },
+    {
+      "id": "Q12418",
+      "name": "Mona Lisa",
+      "aliases": [
+        "La Gioconda"
+      ],
+      "category": "creative_work",
+      "description": "Painting by Leonardo da Vinci"
+    },
+    {
+      "id": "Q762",
+      "name": "Leonardo da Vinci",
+      "aliases": [
+        "Da Vinci"
+      ],
+      "category": "person",
+      "description": "Italian Renaissance artist"
+    },
+    {
+      "id": "Q517",
+      "name": "Napoleon",
+      "aliases": [
+        "Napoleon Bonaparte",
+        "Napoleon I"
+      ],
+      "category": "person",
+      "description": "French emperor"
+    },
+    {
+      "id": "Q405",
+      "name": "Moon",
+      "aliases": [
+        "The Moon"
+      ],
+      "category": "concept",
+      "description": "Earth's natural satellite"
+    },
+    {
+      "id": "Q2",
+      "name": "Earth",
+      "aliases": [],
+      "category": "concept",
+      "description": "Third planet from the Sun",
+      "hub": true
+    },
+    {
+      "id": "Q525",
+      "name": "Sun",
+      "aliases": [],
+      "category": "concept",
+      "description": "Star at the centre of the Solar System"
+    },
+    {
+      "id": "Q111",
+      "name": "Mars",
+      "aliases": [],
+      "category": "concept",
+      "description": "Fourth planet from the Sun"
+    },
+    {
+      "id": "Q23548",
+      "name": "NASA",
+      "aliases": [],
+      "category": "organization",
+      "description": "United States space agency"
+    },
+    {
+      "id": "Q42262",
+      "name": "European Space Agency",
+      "aliases": [
+        "ESA"
+      ],
+      "category": "organization",
+      "description": "Intergovernmental space agency of Europe"
+    },
+    {
+      "id": "Q1615",
+      "name": "Neil Armstrong",
+      "aliases": [
+        "Armstrong"
+      ],
+      "category": "person",
+      "description": "American astronaut"
+    },
+    {
+      "id": "Q193701",
+      "name": "SpaceX",
+      "aliases": [],
+      "category": "organization",
+      "description": "American spaceflight company"
+    },
+    {
+      "id": "Q317521",
+      "name": "Elon Musk",
+      "aliases": [
+        "Musk"
+      ],
+      "category": "person",
+      "description": "Businessman, CEO of Tesla and SpaceX"
+    },
+    {
+      "id": "Q478214",
+      "name": "Tesla, Inc.",
+      "aliases": [
+        "Tesla"
+      ],
+      "category": "organization",
+      "description": "American electric car company"
+    },
+    {
+      "id": "Q312",
+      "name": "Apple Inc.",
+      "aliases": [
+        "Apple"
+      ],
+      "category": "organization",
+      "description": "American technology company"
+    },
+    {
+      "id": "Q19837",
+      "name": "Steve Jobs",
+      "aliases": [
+        "Jobs"
+      ],
+      "category": "person",
+      "description": "Co-founder of Apple"
+    },
+    {
+      "id": "Q2283",
+      "name": "Microsoft",
+      "aliases": [],
+      "category": "organization",
+      "description": "American technology company"
+    },
+    {
+      "id": "Q5284",
+      "name": "Bill Gates",
+      "aliases": [
+        "Gates"
+      ],
+      "category": "person",
+      "description": "Co-founder of Microsoft"
+    },
+    {
+      "id": "Q36215",
+      "name": "Mark Zuckerberg",
+      "aliases": [
+        "Zuckerberg"
+      ],
+      "category": "person",
+      "description": "Co-founder of Facebook"
+    },
+    {
+      "id": "Q355",
+      "name": "Facebook",
+      "aliases": [],
+      "category": "organization",
+      "description": "Social network"
+    },
+    {
+      "id": "Q13371",
+      "name": "Harvard University",
+      "aliases": [
+        "Harvard"
+      ],
+      "category": "organization",
+      "description": "University in Massachusetts"
+    },
+    {
+      "id": "Q937",
+      "name": "Albert Einstein",
+      "aliases": [
+        "Einstein"
+      ],
+      "category": "person",
+      "description": "Theoretical physicist"
+    },
+    {
+      "id": "Q7186",
+      "name": "Marie Curie",
+      "aliases": [
+        "Curie",
+        "Marie Sklodowska-Curie"
+      ],
+      "category": "person",
+      "description": "Physicist and chemist"
+    },
+    {
+      "id": "Q7191",
+      "name": "Nobel Prize",
+      "aliases": [
+        "Nobel"
+      ],
+      "category": "event",
+      "description": "International awards for science, literature and peace"
+    },
+    {
+      "id": "Q8016",
+      "name": "Winston Churchill",
+      "aliases": [
+        "Churchill"
+      ],
+      "category": "person",
+      "description": "British prime minister"
+    },
+    {
+      "id": "Q76",
+      "name": "Barack Obama",
+      "aliases": [
+        "Obama"
+      ],
+      "category": "person",
+      "description": "44th President of the United States"
+    },
+    {
+      "id": "Q38111",
+      "name": "Leonardo DiCaprio",
+      "aliases": [
+        "DiCaprio"
+      ],
+      "category": "person",
+      "description": "American actor"
+    },
+    {
+      "id": "Q25191",
+      "name": "Christopher Nolan",
+      "aliases": [
+        "Nolan"
+      ],
+      "category": "person",
+      "description": "British-American film director"
+    },
+    {
+      "id": "Q25188",
+      "name": "Inception",
+      "aliases": [],
+      "category": "screen",
+      "description": "2010 film by Christopher Nolan"
+    },
+    {
+      "id": "Q103916",
+      "name": "Academy Award for Best Actor",
+      "aliases": [
+        "Oscar for Best Actor",
+        "Best Actor Oscar"
+      ],
+      "category": "event",
+      "description": "Film award"
+    },
+    {
+      "id": "Q2831",
+      "name": "Michael Jackson",
+      "aliases": [
+        "MJ",
+        "King of Pop"
+      ],
+      "category": "person",
+      "description": "American singer, the 'King of Pop'"
+    },
+    {
+      "id": "Q1299",
+      "name": "The Beatles",
+      "aliases": [
+        "Beatles"
+      ],
+      "category": "organization",
+      "description": "English rock band"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-0001",
+      "source": "Q11571",
+      "target": "Q45",
+      "type": "citizen_of",
+      "explanation": "Cristiano Ronaldo is Portuguese and has captained Portugal's national team.",
+      "reference": "https://www.wikidata.org/wiki/Q11571",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0002",
+      "source": "Q11571",
+      "target": "Q8682",
+      "type": "played_for",
+      "explanation": "Ronaldo played for Real Madrid from 2009 to 2018 and is the club's all-time top scorer.",
+      "reference": "https://www.wikidata.org/wiki/Q11571",
+      "bidirectional": true,
+      "reverseType": "player"
+    },
+    {
+      "id": "rel-0003",
+      "source": "Q11571",
+      "target": "Q18656",
+      "type": "played_for",
+      "explanation": "Ronaldo played for Manchester United from 2003 to 2009, and again from 2021 to 2022.",
+      "reference": "https://www.wikidata.org/wiki/Q11571",
+      "bidirectional": true,
+      "reverseType": "player"
+    },
+    {
+      "id": "rel-0004",
+      "source": "Q11571",
+      "target": "Q19317",
+      "type": "participated_in",
+      "explanation": "Ronaldo has played at five FIFA World Cups, from 2006 to 2022.",
+      "reference": "https://www.wikidata.org/wiki/Q11571",
+      "bidirectional": true,
+      "reverseType": "featured"
+    },
+    {
+      "id": "rel-0005",
+      "source": "Q615",
+      "target": "Q414",
+      "type": "citizen_of",
+      "explanation": "Lionel Messi is Argentine and captains Argentina's national team.",
+      "reference": "https://www.wikidata.org/wiki/Q615",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0006",
+      "source": "Q615",
+      "target": "Q7156",
+      "type": "played_for",
+      "explanation": "Messi played for FC Barcelona from 2004 to 2021.",
+      "reference": "https://www.wikidata.org/wiki/Q615",
+      "bidirectional": true,
+      "reverseType": "player"
+    },
+    {
+      "id": "rel-0007",
+      "source": "Q615",
+      "target": "Q19317",
+      "type": "won",
+      "explanation": "Messi won the FIFA World Cup with Argentina in 2022.",
+      "reference": "https://www.wikidata.org/wiki/Q615",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0008",
+      "source": "Q414",
+      "target": "Q19317",
+      "type": "won",
+      "explanation": "Argentina has won the FIFA World Cup three times: 1978, 1986 and 2022.",
+      "reference": "https://www.wikidata.org/wiki/Q414",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0009",
+      "source": "Q10520",
+      "target": "Q18656",
+      "type": "played_for",
+      "explanation": "David Beckham came through Manchester United's academy and played for the club until 2003.",
+      "reference": "https://www.wikidata.org/wiki/Q10520",
+      "bidirectional": true,
+      "reverseType": "player"
+    },
+    {
+      "id": "rel-0010",
+      "source": "Q10520",
+      "target": "Q8682",
+      "type": "played_for",
+      "explanation": "Beckham played for Real Madrid from 2003 to 2007.",
+      "reference": "https://www.wikidata.org/wiki/Q10520",
+      "bidirectional": true,
+      "reverseType": "player"
+    },
+    {
+      "id": "rel-0011",
+      "source": "Q10520",
+      "target": "Q145",
+      "type": "citizen_of",
+      "explanation": "David Beckham is English and captained the England national team.",
+      "reference": "https://www.wikidata.org/wiki/Q10520",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0012",
+      "source": "Q1835",
+      "target": "Q8682",
+      "type": "played_for",
+      "explanation": "Zidane played for Real Madrid from 2001 to 2006 and later coached them to three Champions League titles.",
+      "reference": "https://www.wikidata.org/wiki/Q1835",
+      "bidirectional": true,
+      "reverseType": "player"
+    },
+    {
+      "id": "rel-0013",
+      "source": "Q1835",
+      "target": "Q142",
+      "type": "citizen_of",
+      "explanation": "Zinedine Zidane is French and starred for the French national team.",
+      "reference": "https://www.wikidata.org/wiki/Q1835",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0014",
+      "source": "Q1835",
+      "target": "Q19317",
+      "type": "won",
+      "explanation": "Zidane scored twice in the 1998 World Cup final as France won the trophy.",
+      "reference": "https://www.wikidata.org/wiki/Q1835",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0015",
+      "source": "Q183",
+      "target": "Q19317",
+      "type": "hosted",
+      "explanation": "Germany hosted the FIFA World Cup in 1974 and 2006.",
+      "reference": "https://www.wikidata.org/wiki/Q183",
+      "bidirectional": true,
+      "reverseType": "hosted_by"
+    },
+    {
+      "id": "rel-0016",
+      "source": "Q38",
+      "target": "Q19317",
+      "type": "hosted",
+      "explanation": "Italy hosted the FIFA World Cup in 1934 and 1990.",
+      "reference": "https://www.wikidata.org/wiki/Q38",
+      "bidirectional": true,
+      "reverseType": "hosted_by"
+    },
+    {
+      "id": "rel-0017",
+      "source": "Q8682",
+      "target": "Q2807",
+      "type": "located_in",
+      "explanation": "Real Madrid is based in Madrid and plays at the Santiago Bernabéu.",
+      "reference": "https://www.wikidata.org/wiki/Q8682",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0018",
+      "source": "Q7156",
+      "target": "Q1492",
+      "type": "located_in",
+      "explanation": "FC Barcelona is based in Barcelona and plays at Camp Nou.",
+      "reference": "https://www.wikidata.org/wiki/Q7156",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0019",
+      "source": "Q18656",
+      "target": "Q18125",
+      "type": "located_in",
+      "explanation": "Manchester United is based in Greater Manchester and plays at Old Trafford.",
+      "reference": "https://www.wikidata.org/wiki/Q18656",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0020",
+      "source": "Q2807",
+      "target": "Q29",
+      "type": "located_in",
+      "explanation": "Madrid is the capital of Spain.",
+      "reference": "https://www.wikidata.org/wiki/Q2807",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0021",
+      "source": "Q1492",
+      "target": "Q29",
+      "type": "located_in",
+      "explanation": "Barcelona is Spain's second-largest city.",
+      "reference": "https://www.wikidata.org/wiki/Q1492",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0022",
+      "source": "Q18125",
+      "target": "Q145",
+      "type": "located_in",
+      "explanation": "Manchester is a city in north-west England, United Kingdom.",
+      "reference": "https://www.wikidata.org/wiki/Q18125",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0023",
+      "source": "Q24826",
+      "target": "Q145",
+      "type": "located_in",
+      "explanation": "Liverpool is a port city in north-west England, United Kingdom.",
+      "reference": "https://www.wikidata.org/wiki/Q24826",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0024",
+      "source": "Q84",
+      "target": "Q145",
+      "type": "located_in",
+      "explanation": "London is the capital of the United Kingdom.",
+      "reference": "https://www.wikidata.org/wiki/Q84",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0025",
+      "source": "Q90",
+      "target": "Q142",
+      "type": "located_in",
+      "explanation": "Paris is the capital of France.",
+      "reference": "https://www.wikidata.org/wiki/Q90",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0026",
+      "source": "Q65",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "Los Angeles is the largest city in California, United States.",
+      "reference": "https://www.wikidata.org/wiki/Q65",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0027",
+      "source": "Q243",
+      "target": "Q90",
+      "type": "located_in",
+      "explanation": "The Eiffel Tower stands on the Champ de Mars in Paris.",
+      "reference": "https://www.wikidata.org/wiki/Q243",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0028",
+      "source": "Q19675",
+      "target": "Q90",
+      "type": "located_in",
+      "explanation": "The Louvre is a museum in the centre of Paris.",
+      "reference": "https://www.wikidata.org/wiki/Q19675",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0029",
+      "source": "Q12418",
+      "target": "Q19675",
+      "type": "located_in",
+      "explanation": "The Mona Lisa has been in the Louvre's collection since 1797.",
+      "reference": "https://www.wikidata.org/wiki/Q12418",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0030",
+      "source": "Q762",
+      "target": "Q12418",
+      "type": "created",
+      "explanation": "Leonardo da Vinci painted the Mona Lisa in the early 1500s.",
+      "reference": "https://www.wikidata.org/wiki/Q762",
+      "bidirectional": true,
+      "reverseType": "created_by"
+    },
+    {
+      "id": "rel-0031",
+      "source": "Q762",
+      "target": "Q38",
+      "type": "born_in",
+      "explanation": "Leonardo da Vinci was born in 1452 in Vinci, in today's Italy.",
+      "reference": "https://www.wikidata.org/wiki/Q762",
+      "bidirectional": true,
+      "reverseType": "birthplace_of"
+    },
+    {
+      "id": "rel-0032",
+      "source": "Q762",
+      "target": "Q142",
+      "type": "died_in",
+      "explanation": "Leonardo da Vinci spent his final years in France and died at Amboise in 1519.",
+      "reference": "https://www.wikidata.org/wiki/Q762",
+      "bidirectional": true,
+      "reverseType": "deathplace_of"
+    },
+    {
+      "id": "rel-0033",
+      "source": "Q517",
+      "target": "Q142",
+      "type": "ruled",
+      "explanation": "Napoleon Bonaparte was Emperor of the French from 1804 to 1814, and again in 1815.",
+      "reference": "https://www.wikidata.org/wiki/Q517",
+      "bidirectional": true,
+      "reverseType": "ruled_by"
+    },
+    {
+      "id": "rel-0034",
+      "source": "Q19675",
+      "target": "Q517",
+      "type": "named_after",
+      "explanation": "In 1803 the Louvre was renamed the Musée Napoléon in Napoleon's honour.",
+      "reference": "https://www.wikidata.org/wiki/Q19675",
+      "bidirectional": true,
+      "reverseType": "namesake_of"
+    },
+    {
+      "id": "rel-0035",
+      "source": "Q9202",
+      "target": "Q142",
+      "type": "gift_from",
+      "explanation": "The Statue of Liberty was a gift from the people of France to the United States in 1886.",
+      "reference": "https://www.wikidata.org/wiki/Q9202",
+      "bidirectional": true,
+      "reverseType": "gave"
+    },
+    {
+      "id": "rel-0036",
+      "source": "Q9202",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "The Statue of Liberty stands on Liberty Island in New York Harbor, United States.",
+      "reference": "https://www.wikidata.org/wiki/Q9202",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0037",
+      "source": "Q9202",
+      "target": "Q243",
+      "type": "engineered_by",
+      "explanation": "Gustave Eiffel, who built the Eiffel Tower, also engineered the Statue of Liberty's internal iron frame.",
+      "reference": "https://www.wikidata.org/wiki/Q9202",
+      "bidirectional": true,
+      "reverseType": "engineered"
+    },
+    {
+      "id": "rel-0038",
+      "source": "Q1615",
+      "target": "Q405",
+      "type": "walked_on",
+      "explanation": "Neil Armstrong was the first person to walk on the Moon, on 20 July 1969.",
+      "reference": "https://www.wikidata.org/wiki/Q1615",
+      "bidirectional": true,
+      "reverseType": "walked_on_by"
+    },
+    {
+      "id": "rel-0039",
+      "source": "Q1615",
+      "target": "Q23548",
+      "type": "worked_for",
+      "explanation": "Neil Armstrong was a NASA astronaut and commanded Apollo 11.",
+      "reference": "https://www.wikidata.org/wiki/Q1615",
+      "bidirectional": true,
+      "reverseType": "employed"
+    },
+    {
+      "id": "rel-0040",
+      "source": "Q1615",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Neil Armstrong was an American astronaut.",
+      "reference": "https://www.wikidata.org/wiki/Q1615",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0041",
+      "source": "Q23548",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "NASA is the space agency of the United States.",
+      "reference": "https://www.wikidata.org/wiki/Q23548",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0042",
+      "source": "Q23548",
+      "target": "Q405",
+      "type": "explored",
+      "explanation": "NASA's Apollo program landed 12 astronauts on the Moon between 1969 and 1972.",
+      "reference": "https://www.wikidata.org/wiki/Q23548",
+      "bidirectional": true,
+      "reverseType": "explored_by"
+    },
+    {
+      "id": "rel-0043",
+      "source": "Q23548",
+      "target": "Q111",
+      "type": "explored",
+      "explanation": "NASA has landed several rovers on Mars, including Curiosity and Perseverance.",
+      "reference": "https://www.wikidata.org/wiki/Q23548",
+      "bidirectional": true,
+      "reverseType": "explored_by"
+    },
+    {
+      "id": "rel-0044",
+      "source": "Q42262",
+      "target": "Q405",
+      "type": "explored",
+      "explanation": "ESA's SMART-1 probe orbited the Moon from 2004 to 2006.",
+      "reference": "https://www.wikidata.org/wiki/Q42262",
+      "bidirectional": true,
+      "reverseType": "explored_by"
+    },
+    {
+      "id": "rel-0045",
+      "source": "Q42262",
+      "target": "Q111",
+      "type": "explored",
+      "explanation": "ESA's Mars Express spacecraft has orbited Mars since 2003.",
+      "reference": "https://www.wikidata.org/wiki/Q42262",
+      "bidirectional": true,
+      "reverseType": "explored_by"
+    },
+    {
+      "id": "rel-0046",
+      "source": "Q42262",
+      "target": "Q90",
+      "type": "headquartered_in",
+      "explanation": "The European Space Agency is headquartered in Paris.",
+      "reference": "https://www.wikidata.org/wiki/Q42262",
+      "bidirectional": true,
+      "reverseType": "headquarters_of"
+    },
+    {
+      "id": "rel-0047",
+      "source": "Q45",
+      "target": "Q42262",
+      "type": "member_of",
+      "explanation": "Portugal has been a member of the European Space Agency since 2000.",
+      "reference": "https://www.wikidata.org/wiki/Q45",
+      "bidirectional": true,
+      "reverseType": "has_member"
+    },
+    {
+      "id": "rel-0048",
+      "source": "Q29",
+      "target": "Q42262",
+      "type": "member_of",
+      "explanation": "Spain is a founding member of the European Space Agency (1975).",
+      "reference": "https://www.wikidata.org/wiki/Q29",
+      "bidirectional": true,
+      "reverseType": "has_member"
+    },
+    {
+      "id": "rel-0049",
+      "source": "Q142",
+      "target": "Q42262",
+      "type": "member_of",
+      "explanation": "France is a founding member of the European Space Agency (1975).",
+      "reference": "https://www.wikidata.org/wiki/Q142",
+      "bidirectional": true,
+      "reverseType": "has_member"
+    },
+    {
+      "id": "rel-0050",
+      "source": "Q183",
+      "target": "Q42262",
+      "type": "member_of",
+      "explanation": "Germany is a founding member of the European Space Agency (1975).",
+      "reference": "https://www.wikidata.org/wiki/Q183",
+      "bidirectional": true,
+      "reverseType": "has_member"
+    },
+    {
+      "id": "rel-0051",
+      "source": "Q38",
+      "target": "Q42262",
+      "type": "member_of",
+      "explanation": "Italy is a founding member of the European Space Agency (1975).",
+      "reference": "https://www.wikidata.org/wiki/Q38",
+      "bidirectional": true,
+      "reverseType": "has_member"
+    },
+    {
+      "id": "rel-0052",
+      "source": "Q145",
+      "target": "Q42262",
+      "type": "member_of",
+      "explanation": "The United Kingdom is a founding member of the European Space Agency (1975).",
+      "reference": "https://www.wikidata.org/wiki/Q145",
+      "bidirectional": true,
+      "reverseType": "has_member"
+    },
+    {
+      "id": "rel-0053",
+      "source": "Q36",
+      "target": "Q42262",
+      "type": "member_of",
+      "explanation": "Poland joined the European Space Agency in 2012.",
+      "reference": "https://www.wikidata.org/wiki/Q36",
+      "bidirectional": true,
+      "reverseType": "has_member"
+    },
+    {
+      "id": "rel-0054",
+      "source": "Q405",
+      "target": "Q2",
+      "type": "orbits",
+      "explanation": "The Moon is Earth's only natural satellite.",
+      "reference": "https://www.wikidata.org/wiki/Q405",
+      "bidirectional": true,
+      "reverseType": "orbited_by"
+    },
+    {
+      "id": "rel-0055",
+      "source": "Q2",
+      "target": "Q525",
+      "type": "orbits",
+      "explanation": "Earth orbits the Sun once a year.",
+      "reference": "https://www.wikidata.org/wiki/Q2",
+      "bidirectional": true,
+      "reverseType": "orbited_by"
+    },
+    {
+      "id": "rel-0056",
+      "source": "Q111",
+      "target": "Q525",
+      "type": "orbits",
+      "explanation": "Mars is the fourth planet from the Sun.",
+      "reference": "https://www.wikidata.org/wiki/Q111",
+      "bidirectional": true,
+      "reverseType": "orbited_by"
+    },
+    {
+      "id": "rel-0057",
+      "source": "Q193701",
+      "target": "Q317521",
+      "type": "founded_by",
+      "explanation": "Elon Musk founded SpaceX in 2002.",
+      "reference": "https://www.wikidata.org/wiki/Q193701",
+      "bidirectional": true,
+      "reverseType": "founded"
+    },
+    {
+      "id": "rel-0058",
+      "source": "Q478214",
+      "target": "Q317521",
+      "type": "led_by",
+      "explanation": "Elon Musk was Tesla's early lead investor and has been its CEO since 2008.",
+      "reference": "https://www.wikidata.org/wiki/Q478214",
+      "bidirectional": true,
+      "reverseType": "leads"
+    },
+    {
+      "id": "rel-0059",
+      "source": "Q193701",
+      "target": "Q23548",
+      "type": "contractor_for",
+      "explanation": "SpaceX's Crew Dragon flies NASA astronauts to the International Space Station.",
+      "reference": "https://www.wikidata.org/wiki/Q193701",
+      "bidirectional": true,
+      "reverseType": "contracts"
+    },
+    {
+      "id": "rel-0060",
+      "source": "Q193701",
+      "target": "Q111",
+      "type": "targets",
+      "explanation": "SpaceX is developing its Starship rocket with the goal of carrying people to Mars.",
+      "reference": "https://www.wikidata.org/wiki/Q193701",
+      "bidirectional": true,
+      "reverseType": "targeted_by"
+    },
+    {
+      "id": "rel-0061",
+      "source": "Q193701",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "SpaceX is an American company based in Texas.",
+      "reference": "https://www.wikidata.org/wiki/Q193701",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0062",
+      "source": "Q317521",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Elon Musk, born in South Africa, became a US citizen in 2002.",
+      "reference": "https://www.wikidata.org/wiki/Q317521",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0063",
+      "source": "Q478214",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "Tesla is an American company headquartered in Austin, Texas.",
+      "reference": "https://www.wikidata.org/wiki/Q478214",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0064",
+      "source": "Q312",
+      "target": "Q19837",
+      "type": "founded_by",
+      "explanation": "Steve Jobs co-founded Apple in 1976 with Steve Wozniak.",
+      "reference": "https://www.wikidata.org/wiki/Q312",
+      "bidirectional": true,
+      "reverseType": "founded"
+    },
+    {
+      "id": "rel-0065",
+      "source": "Q312",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "Apple is headquartered in Cupertino, California.",
+      "reference": "https://www.wikidata.org/wiki/Q312",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0066",
+      "source": "Q19837",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Steve Jobs was an American entrepreneur, born in San Francisco.",
+      "reference": "https://www.wikidata.org/wiki/Q19837",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0067",
+      "source": "Q2283",
+      "target": "Q5284",
+      "type": "founded_by",
+      "explanation": "Bill Gates co-founded Microsoft with Paul Allen in 1975.",
+      "reference": "https://www.wikidata.org/wiki/Q2283",
+      "bidirectional": true,
+      "reverseType": "founded"
+    },
+    {
+      "id": "rel-0068",
+      "source": "Q2283",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "Microsoft is headquartered in Redmond, Washington.",
+      "reference": "https://www.wikidata.org/wiki/Q2283",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0069",
+      "source": "Q5284",
+      "target": "Q13371",
+      "type": "studied_at",
+      "explanation": "Bill Gates studied at Harvard before leaving to start Microsoft.",
+      "reference": "https://www.wikidata.org/wiki/Q5284",
+      "bidirectional": true,
+      "reverseType": "alumni_include"
+    },
+    {
+      "id": "rel-0070",
+      "source": "Q36215",
+      "target": "Q13371",
+      "type": "studied_at",
+      "explanation": "Mark Zuckerberg was a Harvard student when he launched Facebook in 2004.",
+      "reference": "https://www.wikidata.org/wiki/Q36215",
+      "bidirectional": true,
+      "reverseType": "alumni_include"
+    },
+    {
+      "id": "rel-0071",
+      "source": "Q355",
+      "target": "Q36215",
+      "type": "founded_by",
+      "explanation": "Mark Zuckerberg co-founded Facebook in 2004.",
+      "reference": "https://www.wikidata.org/wiki/Q355",
+      "bidirectional": true,
+      "reverseType": "founded"
+    },
+    {
+      "id": "rel-0072",
+      "source": "Q355",
+      "target": "Q13371",
+      "type": "started_at",
+      "explanation": "Facebook began in 2004 as a website for Harvard students.",
+      "reference": "https://www.wikidata.org/wiki/Q355",
+      "bidirectional": true,
+      "reverseType": "launch_place_of"
+    },
+    {
+      "id": "rel-0073",
+      "source": "Q76",
+      "target": "Q13371",
+      "type": "studied_at",
+      "explanation": "Barack Obama graduated from Harvard Law School in 1991.",
+      "reference": "https://www.wikidata.org/wiki/Q76",
+      "bidirectional": true,
+      "reverseType": "alumni_include"
+    },
+    {
+      "id": "rel-0074",
+      "source": "Q76",
+      "target": "Q30",
+      "type": "led",
+      "explanation": "Barack Obama was the 44th President of the United States (2009–2017).",
+      "reference": "https://www.wikidata.org/wiki/Q76",
+      "bidirectional": true,
+      "reverseType": "led_by"
+    },
+    {
+      "id": "rel-0075",
+      "source": "Q76",
+      "target": "Q7191",
+      "type": "won",
+      "explanation": "Barack Obama was awarded the Nobel Peace Prize in 2009.",
+      "reference": "https://www.wikidata.org/wiki/Q76",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0076",
+      "source": "Q13371",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "Harvard University is in Cambridge, Massachusetts.",
+      "reference": "https://www.wikidata.org/wiki/Q13371",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0077",
+      "source": "Q937",
+      "target": "Q7191",
+      "type": "won",
+      "explanation": "Albert Einstein won the 1921 Nobel Prize in Physics.",
+      "reference": "https://www.wikidata.org/wiki/Q937",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0078",
+      "source": "Q937",
+      "target": "Q183",
+      "type": "born_in",
+      "explanation": "Albert Einstein was born in Ulm, Germany, in 1879.",
+      "reference": "https://www.wikidata.org/wiki/Q937",
+      "bidirectional": true,
+      "reverseType": "birthplace_of"
+    },
+    {
+      "id": "rel-0079",
+      "source": "Q937",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Albert Einstein became a US citizen in 1940.",
+      "reference": "https://www.wikidata.org/wiki/Q937",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0080",
+      "source": "Q7186",
+      "target": "Q7191",
+      "type": "won",
+      "explanation": "Marie Curie won Nobel Prizes in both Physics (1903) and Chemistry (1911).",
+      "reference": "https://www.wikidata.org/wiki/Q7186",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0081",
+      "source": "Q7186",
+      "target": "Q36",
+      "type": "born_in",
+      "explanation": "Marie Curie was born in Warsaw, in today's Poland, in 1867.",
+      "reference": "https://www.wikidata.org/wiki/Q7186",
+      "bidirectional": true,
+      "reverseType": "birthplace_of"
+    },
+    {
+      "id": "rel-0082",
+      "source": "Q7186",
+      "target": "Q90",
+      "type": "worked_in",
+      "explanation": "Marie Curie did her Nobel-winning research in Paris.",
+      "reference": "https://www.wikidata.org/wiki/Q7186",
+      "bidirectional": true,
+      "reverseType": "workplace_of"
+    },
+    {
+      "id": "rel-0083",
+      "source": "Q8016",
+      "target": "Q7191",
+      "type": "won",
+      "explanation": "Winston Churchill won the 1953 Nobel Prize in Literature.",
+      "reference": "https://www.wikidata.org/wiki/Q8016",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0084",
+      "source": "Q8016",
+      "target": "Q145",
+      "type": "led",
+      "explanation": "Winston Churchill was Prime Minister of the United Kingdom during the Second World War.",
+      "reference": "https://www.wikidata.org/wiki/Q8016",
+      "bidirectional": true,
+      "reverseType": "led_by"
+    },
+    {
+      "id": "rel-0085",
+      "source": "Q38111",
+      "target": "Q25188",
+      "type": "acted_in",
+      "explanation": "Leonardo DiCaprio played Dom Cobb in Inception (2010).",
+      "reference": "https://www.wikidata.org/wiki/Q38111",
+      "bidirectional": true,
+      "reverseType": "features_actor"
+    },
+    {
+      "id": "rel-0086",
+      "source": "Q25188",
+      "target": "Q25191",
+      "type": "directed_by",
+      "explanation": "Inception was written and directed by Christopher Nolan.",
+      "reference": "https://www.wikidata.org/wiki/Q25188",
+      "bidirectional": true,
+      "reverseType": "directed"
+    },
+    {
+      "id": "rel-0087",
+      "source": "Q25191",
+      "target": "Q84",
+      "type": "born_in",
+      "explanation": "Christopher Nolan was born in London in 1970.",
+      "reference": "https://www.wikidata.org/wiki/Q25191",
+      "bidirectional": true,
+      "reverseType": "birthplace_of"
+    },
+    {
+      "id": "rel-0088",
+      "source": "Q38111",
+      "target": "Q103916",
+      "type": "won",
+      "explanation": "Leonardo DiCaprio won the Academy Award for Best Actor for The Revenant.",
+      "reference": "https://www.wikidata.org/wiki/Q38111",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0089",
+      "source": "Q38111",
+      "target": "Q65",
+      "type": "born_in",
+      "explanation": "Leonardo DiCaprio was born in Los Angeles in 1974.",
+      "reference": "https://www.wikidata.org/wiki/Q38111",
+      "bidirectional": true,
+      "reverseType": "birthplace_of"
+    },
+    {
+      "id": "rel-0090",
+      "source": "Q103916",
+      "target": "Q65",
+      "type": "held_in",
+      "explanation": "The Academy Awards ceremony is held every year in Los Angeles.",
+      "reference": "https://www.wikidata.org/wiki/Q103916",
+      "bidirectional": true,
+      "reverseType": "hosts"
+    },
+    {
+      "id": "rel-0091",
+      "source": "Q2831",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Michael Jackson, the 'King of Pop', was an American singer.",
+      "reference": "https://www.wikidata.org/wiki/Q2831",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0092",
+      "source": "Q2831",
+      "target": "Q1299",
+      "type": "owned_rights_to",
+      "explanation": "In 1985 Michael Jackson bought the publishing rights to most of the Beatles' songs.",
+      "reference": "https://www.wikidata.org/wiki/Q2831",
+      "bidirectional": true,
+      "reverseType": "rights_owned_by"
+    },
+    {
+      "id": "rel-0093",
+      "source": "Q1299",
+      "target": "Q24826",
+      "type": "formed_in",
+      "explanation": "The Beatles formed in Liverpool in 1960.",
+      "reference": "https://www.wikidata.org/wiki/Q1299",
+      "bidirectional": true,
+      "reverseType": "hometown_of_band"
+    },
+    {
+      "id": "rel-0094",
+      "source": "Q84",
+      "target": "Q5389",
+      "type": "hosted",
+      "explanation": "London hosted the Summer Olympics in 1908, 1948 and 2012.",
+      "reference": "https://www.wikidata.org/wiki/Q84",
+      "bidirectional": true,
+      "reverseType": "hosted_by"
+    },
+    {
+      "id": "rel-0095",
+      "source": "Q90",
+      "target": "Q5389",
+      "type": "hosted",
+      "explanation": "Paris hosted the Summer Olympics in 1900, 1924 and 2024.",
+      "reference": "https://www.wikidata.org/wiki/Q90",
+      "bidirectional": true,
+      "reverseType": "hosted_by"
+    },
+    {
+      "id": "rel-0096",
+      "source": "Q65",
+      "target": "Q5389",
+      "type": "hosted",
+      "explanation": "Los Angeles hosted the Summer Olympics in 1932 and 1984.",
+      "reference": "https://www.wikidata.org/wiki/Q65",
+      "bidirectional": true,
+      "reverseType": "hosted_by"
+    },
+    {
+      "id": "rel-0097",
+      "source": "Q1189",
+      "target": "Q5389",
+      "type": "won",
+      "explanation": "Usain Bolt won eight Olympic gold medals in sprinting.",
+      "reference": "https://www.wikidata.org/wiki/Q1189",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0098",
+      "source": "Q1189",
+      "target": "Q766",
+      "type": "citizen_of",
+      "explanation": "Usain Bolt is a Jamaican sprinter.",
+      "reference": "https://www.wikidata.org/wiki/Q1189",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0099",
+      "source": "Q766",
+      "target": "Q145",
+      "type": "linked_to",
+      "explanation": "Jamaica is a Commonwealth realm that shares its monarch with the United Kingdom.",
+      "reference": "https://www.wikidata.org/wiki/Q766",
+      "bidirectional": true,
+      "reverseType": "linked_to"
+    }
+  ]
+}

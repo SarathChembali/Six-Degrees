@@ -1,0 +1,100 @@
+import { useMemo } from 'react';
+import { shortestPath } from '../../core/bfs';
+import { elapsedMs, stepsUsed, type GameState } from '../../core/game';
+import type { Graph } from '../../core/graph';
+import { computeScore } from '../../core/scoring';
+import type { Edge } from '../../core/types';
+import { PathChain } from '../components/PathChain';
+import { formatTime } from '../format';
+
+interface Props {
+  graph: Graph;
+  state: GameState;
+  onNext: () => void;
+}
+
+export function CompletionScreen({ graph, state, onNext }: Props) {
+  const won = state.status === 'completed';
+  const { puzzle } = state;
+  const timeMs = elapsedMs(state, state.finishedAt ?? 0);
+  const score = won
+    ? computeScore({ steps: stepsUsed(state), par: puzzle.par, hintsUsed: state.hintsUsed, strikes: state.strikes, timeMs })
+    : null;
+
+  const parPath = useMemo(() => shortestPath(graph, puzzle.startId, puzzle.endId) ?? [], [graph, puzzle]);
+  const parEdges = useMemo(
+    () => parPath.slice(1).map((id, i) => graph.getEdge(parPath[i]!, id)).filter((e): e is Edge => !!e),
+    [graph, parPath],
+  );
+
+  const headline = !won
+    ? 'Out of moves'
+    : score!.rating === 'shortcut'
+      ? 'Shortcut found! 🚀'
+      : score!.rating === 'par'
+        ? 'Perfect: you hit par! ⭐'
+        : 'Connected!';
+
+  return (
+    <div className="mx-auto flex w-full max-w-3xl flex-col gap-6">
+      <div className="animate-pop text-center">
+        <div className={`text-3xl font-semibold sm:text-4xl ${won ? 'text-white' : 'text-white/70'}`}>{headline}</div>
+        <div className="mt-2 text-white/50">
+          {graph.getEntity(puzzle.startId)?.name} → {graph.getEntity(puzzle.endId)?.name}
+        </div>
+      </div>
+
+      {score && (
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <Stat label="Score" value={String(score.total)} accent />
+          <Stat label="Connections" value={`${stepsUsed(state)}`} sub={`par ${puzzle.par}`} />
+          <Stat label="Time" value={formatTime(timeMs)} />
+          <Stat label="Strikes" value={String(state.strikes)} />
+        </div>
+      )}
+
+      {score && (
+        <details className="rounded-xl border border-white/5 bg-white/[0.02] px-4 py-3 text-sm text-white/60">
+          <summary className="cursor-pointer text-white/70">Score breakdown</summary>
+          <dl className="mt-3 grid grid-cols-2 gap-y-1 tabular-nums">
+            <dt>Base</dt><dd className="text-right">{score.base}</dd>
+            <dt>Extra steps over par</dt><dd className="text-right">−{score.stepPenalty}</dd>
+            <dt>Long path (over 6)</dt><dd className="text-right">−{score.lengthPenalty}</dd>
+            <dt>Strikes</dt><dd className="text-right">−{score.strikePenalty}</dd>
+            <dt>Hints</dt><dd className="text-right">−{score.hintPenalty}</dd>
+            <dt>Speed bonus</dt><dd className="text-right">+{score.timeBonus}</dd>
+            <dt>Shortcut bonus</dt><dd className="text-right">+{score.shortcutBonus}</dd>
+          </dl>
+        </details>
+      )}
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <section className="rounded-2xl border border-white/5 bg-white/[0.02] p-4">
+          <h2 className="mb-4 text-center text-xs uppercase tracking-widest text-white/40">Your chain</h2>
+          <PathChain graph={graph} path={state.path} edges={state.edges} endId={won ? puzzle.endId : state.path[state.path.length - 1]!} />
+        </section>
+        <section className="rounded-2xl border border-white/5 bg-white/[0.02] p-4 opacity-80">
+          <h2 className="mb-4 text-center text-xs uppercase tracking-widest text-white/40">Par path ({puzzle.par})</h2>
+          <PathChain graph={graph} path={parPath} edges={parEdges} endId={puzzle.endId} />
+        </section>
+      </div>
+
+      <button
+        onClick={onNext}
+        className="mx-auto rounded-xl bg-violet-500 px-6 py-3 font-medium text-white shadow-lg shadow-violet-500/30 transition hover:bg-violet-400"
+      >
+        Play another
+      </button>
+    </div>
+  );
+}
+
+function Stat({ label, value, sub, accent }: { label: string; value: string; sub?: string; accent?: boolean }) {
+  return (
+    <div className="rounded-xl border border-white/5 bg-white/[0.03] p-3 text-center">
+      <div className="text-[11px] uppercase tracking-widest text-white/40">{label}</div>
+      <div className={`mt-1 text-2xl font-semibold tabular-nums ${accent ? 'text-violet-300' : 'text-white'}`}>{value}</div>
+      {sub && <div className="text-xs text-white/40">{sub}</div>}
+    </div>
+  );
+}
