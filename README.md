@@ -42,7 +42,7 @@ To try the production build instead: `npm run build && npm run preview`, then op
 1. Pick **Play today's puzzle** or an **Endless** difficulty.
 2. You get a **Start** and a **Destination**. Type the name of something *directly* related to where you are now, then press **Enter** (or click it).
 3. A valid link is added to your chain with a sentence explaining why it's valid. A wrong one costs a **strike** (5 strikes ends the daily puzzle).
-4. Keep going until you reach the destination. Fewer links than or equal to **par** and a quick time mean a higher score.
+4. Keep going until you reach the destination. Reaching it in **par** links or fewer, and quickly, gives the highest score.
 
 Use **Undo** to remove your last link, and **Give up** to see the par path.
 
