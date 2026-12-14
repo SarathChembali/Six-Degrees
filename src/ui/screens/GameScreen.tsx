@@ -17,10 +17,11 @@ interface Props {
   puzzle: Puzzle;
   maxStrikes: number;
   modeLabel: string;
-  onNext: () => void;
+  onPlayAnother?: () => void;
+  onMenu: () => void;
 }
 
-export function GameScreen({ graph, checker, puzzle, maxStrikes, modeLabel, onNext }: Props) {
+export function GameScreen({ graph, checker, puzzle, maxStrikes, modeLabel, onPlayAnother, onMenu }: Props) {
   const { state, guess, undo, giveUp, start } = useGame(puzzle, checker, maxStrikes);
   const now = useNow(state.status === 'playing' || state.status === 'checking');
   useEffect(start, [start]);
@@ -29,7 +30,7 @@ export function GameScreen({ graph, checker, puzzle, maxStrikes, modeLabel, onNe
   const end = graph.getEntity(puzzle.endId)!;
 
   if (state.status === 'completed' || state.status === 'failed') {
-    return <CompletionScreen graph={graph} state={state} onNext={onNext} />;
+    return <CompletionScreen graph={graph} state={state} onPlayAnother={onPlayAnother} onMenu={onMenu} />;
   }
 
   const feedback = state.lastFeedback;

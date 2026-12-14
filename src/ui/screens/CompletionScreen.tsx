@@ -10,10 +10,12 @@ import { formatTime } from '../format';
 interface Props {
   graph: Graph;
   state: GameState;
-  onNext: () => void;
+  /** Endless mode: offer "Play another". Daily mode: only "Back to menu". */
+  onPlayAnother?: () => void;
+  onMenu: () => void;
 }
 
-export function CompletionScreen({ graph, state, onNext }: Props) {
+export function CompletionScreen({ graph, state, onPlayAnother, onMenu }: Props) {
   const won = state.status === 'completed';
   const { puzzle } = state;
   const timeMs = elapsedMs(state, state.finishedAt ?? 0);
@@ -79,12 +81,26 @@ export function CompletionScreen({ graph, state, onNext }: Props) {
         </section>
       </div>
 
-      <button
-        onClick={onNext}
-        className="mx-auto rounded-xl bg-violet-500 px-6 py-3 font-medium text-white shadow-lg shadow-violet-500/30 transition hover:bg-violet-400"
-      >
-        Play another
-      </button>
+      <div className="flex justify-center gap-3">
+        {onPlayAnother && (
+          <button
+            onClick={onPlayAnother}
+            className="rounded-xl bg-violet-500 px-6 py-3 font-medium text-white shadow-lg shadow-violet-500/30 transition hover:bg-violet-400"
+          >
+            Play another
+          </button>
+        )}
+        <button
+          onClick={onMenu}
+          className={
+            onPlayAnother
+              ? 'rounded-xl border border-white/10 px-6 py-3 font-medium text-white/80 transition hover:bg-white/5'
+              : 'rounded-xl bg-violet-500 px-6 py-3 font-medium text-white shadow-lg shadow-violet-500/30 transition hover:bg-violet-400'
+          }
+        >
+          Back to menu
+        </button>
+      </div>
     </div>
   );
 }

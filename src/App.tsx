@@ -61,7 +61,8 @@ export default function App() {
             puzzle={mode.puzzle}
             maxStrikes={mode.kind === 'daily' ? DAILY_MAX_STRIKES : Infinity}
             modeLabel={mode.kind === 'daily' ? `Daily · ${mode.puzzle.id.replace('daily-', '')}` : `Endless · ${mode.puzzle.difficulty}`}
-            onNext={() => playEndless()}
+            onPlayAnother={mode.kind === 'endless' ? () => playEndless() : undefined}
+            onMenu={() => setMode({ kind: 'home' })}
           />
         )}
       </main>
