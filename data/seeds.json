@@ -118,31 +118,31 @@
    "qid": "Q79876"
   },
   {
-   "name": "Jupiter",
+   "name": "Jupiter (god)",
    "category": "mythology",
    "hint": "Roman god",
    "qid": "Q4649"
   },
   {
-   "name": "Mars",
+   "name": "Mars (god)",
    "category": "mythology",
    "hint": "Roman god",
    "qid": "Q112"
   },
   {
-   "name": "Venus",
+   "name": "Venus (goddess)",
    "category": "mythology",
    "hint": "Roman goddess",
    "qid": "Q47652"
   },
   {
-   "name": "Neptune",
+   "name": "Neptune (god)",
    "category": "mythology",
    "hint": "Roman god",
    "qid": "Q3954"
   },
   {
-   "name": "Mercury",
+   "name": "Mercury (god)",
    "category": "mythology",
    "hint": "Roman god",
    "qid": "Q1150"
@@ -666,7 +666,7 @@
    "name": "Queen Victoria",
    "category": "person",
    "hint": "Queen of the United Kingdom",
-   "qid": "Q120065877"
+   "qid": "Q9439"
   },
   {
    "name": "Elizabeth II",
@@ -838,19 +838,19 @@
    "qid": "Q462"
   },
   {
-   "name": "Iron Man",
+   "name": "Iron Man (film)",
    "category": "screen",
    "hint": "2008 film",
    "qid": "Q192724"
   },
   {
-   "name": "Thor",
+   "name": "Thor (film)",
    "category": "screen",
    "hint": "2011 film",
    "qid": "Q217020"
   },
   {
-   "name": "Troy",
+   "name": "Troy (film)",
    "category": "screen",
    "hint": "2004 film",
    "qid": "Q186587"
@@ -1323,7 +1323,7 @@
    "name": "Ancient Rome",
    "category": "place",
    "hint": "civilization",
-   "qid": "Q18287233"
+   "qid": "Q1747689"
   },
   {
    "name": "Mongol Empire",
