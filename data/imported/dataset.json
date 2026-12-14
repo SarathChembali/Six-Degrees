@@ -212,21 +212,22 @@
   },
   {
    "id": "Q4649",
-   "name": "Jupiter",
+   "name": "Jupiter (god)",
    "aliases": [
+    "Jupiter",
     "Jove",
     "Diespiter",
     "Jupiter (mythology)",
-    "Ioue",
-    "Juppiter"
+    "Ioue"
    ],
    "category": "mythology",
    "description": "Chief deity of Roman state religion"
   },
   {
    "id": "Q112",
-   "name": "Mars",
+   "name": "Mars (god)",
    "aliases": [
+    "Mars",
     "god Mars",
     "Roman god Mars",
     "Mars (mythology)"
@@ -236,9 +237,9 @@
   },
   {
    "id": "Q47652",
-   "name": "Venus",
+   "name": "Venus (goddess)",
    "aliases": [
-    "Venus (goddess)",
+    "Venus",
     "Venus (mythology)"
    ],
    "category": "mythology",
@@ -246,8 +247,9 @@
   },
   {
    "id": "Q3954",
-   "name": "Neptune",
+   "name": "Neptune (god)",
    "aliases": [
+    "Neptune",
     "Neptunus",
     "Poseidon"
    ],
@@ -256,8 +258,9 @@
   },
   {
    "id": "Q1150",
-   "name": "Mercury",
+   "name": "Mercury (god)",
    "aliases": [
+    "Mercury",
     "Mercurius",
     "Mercury (mythology)"
    ],
@@ -1403,11 +1406,17 @@
    "description": "Founding Father and first U.S. president (1732–1799)"
   },
   {
-   "id": "Q120065877",
+   "id": "Q9439",
    "name": "Queen Victoria",
-   "aliases": [],
+   "aliases": [
+    "Victoria",
+    "Victoria, Queen of Great Britain",
+    "Alexandrina Victoria von Hannover",
+    "Princess Victoria of Kent",
+    "Queen of Great Britain Victoria"
+   ],
    "category": "person",
-   "description": "Painting by Eliza Anne Leslie-Melville (1829–1919), The Royal United Services Institute for Defence and Security Studies"
+   "description": "Queen of the United Kingdom from 1837 to 1901 (1819–1901)"
   },
   {
    "id": "Q9682",
@@ -1719,22 +1728,28 @@
   },
   {
    "id": "Q192724",
-   "name": "Iron Man",
-   "aliases": [],
+   "name": "Iron Man (film)",
+   "aliases": [
+    "Iron Man"
+   ],
    "category": "screen",
    "description": "2008 film directed by Jon Favreau"
   },
   {
    "id": "Q217020",
-   "name": "Thor",
-   "aliases": [],
+   "name": "Thor (film)",
+   "aliases": [
+    "Thor"
+   ],
    "category": "screen",
    "description": "2011 film directed by Kenneth Branagh"
   },
   {
    "id": "Q186587",
-   "name": "Troy",
-   "aliases": [],
+   "name": "Troy (film)",
+   "aliases": [
+    "Troy"
+   ],
    "category": "screen",
    "description": "2004 film by Wolfgang Petersen"
   },
@@ -2755,17 +2770,17 @@
    "description": "Greek civilization from 1200 BC to 600 AD"
   },
   {
-   "id": "Q18287233",
+   "id": "Q1747689",
    "name": "Ancient Rome",
    "aliases": [
-    "ancient Roma",
-    "Rome (ancient city)",
-    "ancient city of Rome",
-    "Roma",
-    "Roma (ancient city)"
+    "Roman antiquity",
+    "Roman civilization",
+    "Roman culture",
+    "ancient Roman civilization",
+    "ancient Roman culture"
    ],
    "category": "place",
-   "description": "Ancient city in the Apennine Peninsula; capital city of the Roman Kingdom and Roman Republic as well as at times the Roman Empire; origin of the Roman civilization"
+   "description": "Country that began growing on the Italian Peninsula from the 8th century BC"
   },
   {
    "id": "Q12557",
@@ -2861,6 +2876,17 @@
    "reverseExplanation": "The United States is home to the Academy Award for Best Actor."
   },
   {
+   "id": "wd-Q1048-P27-Q1747689",
+   "source": "Q1048",
+   "target": "Q1747689",
+   "type": "citizen_of",
+   "explanation": "Julius Caesar is a citizen of Ancient Rome.",
+   "reference": "https://www.wikidata.org/wiki/Q1048#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Ancient Rome is the home country of Julius Caesar."
+  },
+  {
    "id": "wd-Q1048-P451-Q635",
    "source": "Q1048",
    "target": "Q635",
@@ -2953,11 +2979,11 @@
    "source": "Q111",
    "target": "Q112",
    "type": "named_after",
-   "explanation": "Mars is named after Mars.",
+   "explanation": "Mars is named after Mars (god).",
    "reference": "https://www.wikidata.org/wiki/Q111#P138",
    "bidirectional": true,
    "reverseType": "namesake_of",
-   "reverseExplanation": "Mars is the namesake of Mars."
+   "reverseExplanation": "Mars (god) is the namesake of Mars."
   },
   {
    "id": "wd-Q111-P397-Q525",
@@ -2975,11 +3001,11 @@
    "source": "Q112",
    "target": "Q4649",
    "type": "child_of",
-   "explanation": "Jupiter is Mars's father.",
+   "explanation": "Jupiter (god) is Mars (god)'s father.",
    "reference": "https://www.wikidata.org/wiki/Q112#P22",
    "bidirectional": true,
    "reverseType": "father_of",
-   "reverseExplanation": "Jupiter is Mars's father."
+   "reverseExplanation": "Jupiter (god) is Mars (god)'s father."
   },
   {
    "id": "wd-Q1130849-P159-Q24826",
@@ -3019,11 +3045,11 @@
    "source": "Q1150",
    "target": "Q4649",
    "type": "child_of",
-   "explanation": "Jupiter is Mercury's father.",
+   "explanation": "Jupiter (god) is Mercury (god)'s father.",
    "reference": "https://www.wikidata.org/wiki/Q1150#P22",
    "bidirectional": true,
    "reverseType": "father_of",
-   "reverseExplanation": "Jupiter is Mercury's father."
+   "reverseExplanation": "Jupiter (god) is Mercury (god)'s father."
   },
   {
    "id": "wd-Q11571-P27-Q45",
@@ -4170,17 +4196,6 @@
    "reverseExplanation": "Sweden is where ABBA comes from."
   },
   {
-   "id": "wd-Q18287233-P17-Q38",
-   "source": "Q18287233",
-   "target": "Q38",
-   "type": "located_in",
-   "explanation": "Ancient Rome is in Italy.",
-   "reference": "https://www.wikidata.org/wiki/Q18287233#P17",
-   "bidirectional": true,
-   "reverseType": "location_of",
-   "reverseExplanation": "Italy is home to Ancient Rome."
-  },
-  {
    "id": "wd-Q1835-P27-Q142",
    "source": "Q1835",
    "target": "Q142",
@@ -4317,44 +4332,44 @@
    "source": "Q186587",
    "target": "Q8275",
    "type": "based_on",
-   "explanation": "Troy is based on the Iliad.",
+   "explanation": "Troy (film) is based on the Iliad.",
    "reference": "https://www.wikidata.org/wiki/Q186587#P144",
    "bidirectional": true,
    "reverseType": "inspired",
-   "reverseExplanation": "The Iliad inspired Troy."
+   "reverseExplanation": "The Iliad inspired Troy (film)."
   },
   {
    "id": "wd-Q186587-P161-Q35332",
    "source": "Q186587",
    "target": "Q35332",
    "type": "features_actor",
-   "explanation": "Troy stars Brad Pitt.",
+   "explanation": "Troy (film) stars Brad Pitt.",
    "reference": "https://www.wikidata.org/wiki/Q186587#P161",
    "bidirectional": true,
    "reverseType": "acted_in",
-   "reverseExplanation": "Brad Pitt acted in Troy."
+   "reverseExplanation": "Brad Pitt acted in Troy (film)."
   },
   {
    "id": "wd-Q186587-P495-Q145",
    "source": "Q186587",
    "target": "Q145",
    "type": "from_country",
-   "explanation": "Troy comes from the United Kingdom.",
+   "explanation": "Troy (film) comes from the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q186587#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "The United Kingdom is where Troy comes from."
+   "reverseExplanation": "The United Kingdom is where Troy (film) comes from."
   },
   {
    "id": "wd-Q186587-P495-Q30",
    "source": "Q186587",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Troy comes from the United States.",
+   "explanation": "Troy (film) comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q186587#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "The United States is where Troy comes from."
+   "reverseExplanation": "The United States is where Troy (film) comes from."
   },
   {
    "id": "wd-Q188740-P159-Q60",
@@ -4438,22 +4453,22 @@
    "source": "Q192724",
    "target": "Q165219",
    "type": "features_actor",
-   "explanation": "Iron Man stars Robert Downey Jr..",
+   "explanation": "Iron Man (film) stars Robert Downey Jr..",
    "reference": "https://www.wikidata.org/wiki/Q192724#P161",
    "bidirectional": true,
    "reverseType": "acted_in",
-   "reverseExplanation": "Robert Downey Jr. acted in Iron Man."
+   "reverseExplanation": "Robert Downey Jr. acted in Iron Man (film)."
   },
   {
    "id": "wd-Q192724-P495-Q30",
    "source": "Q192724",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Iron Man comes from the United States.",
+   "explanation": "Iron Man (film) comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q192724#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "The United States is where Iron Man comes from."
+   "reverseExplanation": "The United States is where Iron Man (film) comes from."
   },
   {
    "id": "wd-Q193701-P17-Q30",
@@ -4592,22 +4607,22 @@
    "source": "Q217020",
    "target": "Q54314",
    "type": "features_actor",
-   "explanation": "Thor stars Chris Hemsworth.",
+   "explanation": "Thor (film) stars Chris Hemsworth.",
    "reference": "https://www.wikidata.org/wiki/Q217020#P161",
    "bidirectional": true,
    "reverseType": "acted_in",
-   "reverseExplanation": "Chris Hemsworth acted in Thor."
+   "reverseExplanation": "Chris Hemsworth acted in Thor (film)."
   },
   {
    "id": "wd-Q217020-P495-Q30",
    "source": "Q217020",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "Thor comes from the United States.",
+   "explanation": "Thor (film) comes from the United States.",
    "reference": "https://www.wikidata.org/wiki/Q217020#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "The United States is where Thor comes from."
+   "reverseExplanation": "The United States is where Thor (film) comes from."
   },
   {
    "id": "wd-Q220-P17-Q38",
@@ -4676,15 +4691,15 @@
    "reverseExplanation": "Greece is the home country of Tom Hanks."
   },
   {
-   "id": "wd-Q2277-P36-Q18287233",
+   "id": "wd-Q2277-P361-Q1747689",
    "source": "Q2277",
-   "target": "Q18287233",
-   "type": "capital",
-   "explanation": "Ancient Rome is the capital of the Roman Empire.",
-   "reference": "https://www.wikidata.org/wiki/Q2277#P36",
+   "target": "Q1747689",
+   "type": "part_of",
+   "explanation": "The Roman Empire is part of Ancient Rome.",
+   "reference": "https://www.wikidata.org/wiki/Q2277#P361",
    "bidirectional": true,
-   "reverseType": "capital_of",
-   "reverseExplanation": "Ancient Rome is the capital of the Roman Empire."
+   "reverseType": "includes",
+   "reverseExplanation": "Ancient Rome includes the Roman Empire."
   },
   {
    "id": "wd-Q2277-P36-Q220",
@@ -5186,11 +5201,11 @@
    "source": "Q308",
    "target": "Q1150",
    "type": "named_after",
-   "explanation": "Mercury is named after Mercury.",
+   "explanation": "Mercury is named after Mercury (god).",
    "reference": "https://www.wikidata.org/wiki/Q308#P138",
    "bidirectional": true,
    "reverseType": "namesake_of",
-   "reverseExplanation": "Mercury is the namesake of Mercury."
+   "reverseExplanation": "Mercury (god) is the namesake of Mercury."
   },
   {
    "id": "wd-Q308-P138-Q41484",
@@ -5285,11 +5300,11 @@
    "source": "Q313",
    "target": "Q47652",
    "type": "named_after",
-   "explanation": "Venus is named after Venus.",
+   "explanation": "Venus is named after Venus (goddess).",
    "reference": "https://www.wikidata.org/wiki/Q313#P138",
    "bidirectional": true,
    "reverseType": "namesake_of",
-   "reverseExplanation": "Venus is the namesake of Venus."
+   "reverseExplanation": "Venus (goddess) is the namesake of Venus."
   },
   {
    "id": "wd-Q313-P397-Q525",
@@ -5373,11 +5388,11 @@
    "source": "Q319",
    "target": "Q4649",
    "type": "named_after",
-   "explanation": "Jupiter is named after Jupiter.",
+   "explanation": "Jupiter is named after Jupiter (god).",
    "reference": "https://www.wikidata.org/wiki/Q319#P138",
    "bidirectional": true,
    "reverseType": "namesake_of",
-   "reverseExplanation": "Jupiter is the namesake of Jupiter."
+   "reverseExplanation": "Jupiter (god) is the namesake of Jupiter."
   },
   {
    "id": "wd-Q319-P397-Q525",
@@ -5395,11 +5410,11 @@
    "source": "Q332",
    "target": "Q3954",
    "type": "named_after",
-   "explanation": "Neptune is named after Neptune.",
+   "explanation": "Neptune is named after Neptune (god).",
    "reference": "https://www.wikidata.org/wiki/Q332#P138",
    "bidirectional": true,
    "reverseType": "namesake_of",
-   "reverseExplanation": "Neptune is the namesake of Neptune."
+   "reverseExplanation": "Neptune (god) is the namesake of Neptune."
   },
   {
    "id": "wd-Q332-P397-Q525",
@@ -6132,11 +6147,11 @@
    "source": "Q3954",
    "target": "Q4649",
    "type": "sibling_of",
-   "explanation": "Neptune and Jupiter are siblings.",
+   "explanation": "Neptune (god) and Jupiter (god) are siblings.",
    "reference": "https://www.wikidata.org/wiki/Q3954#P3373",
    "bidirectional": true,
    "reverseType": "sibling_of",
-   "reverseExplanation": "Neptune and Jupiter are siblings."
+   "reverseExplanation": "Neptune (god) and Jupiter (god) are siblings."
   },
   {
    "id": "wd-Q39-P1344-Q25271",
