@@ -55,7 +55,8 @@
   {
    "name": "Perseus",
    "category": "mythology",
-   "hint": "Greek hero"
+   "hint": "Greek hero",
+   "qid": "Q130832"
   },
   {
    "name": "Prometheus",
@@ -159,7 +160,8 @@
   {
    "name": "Pegasus",
    "category": "mythology",
-   "hint": "winged horse"
+   "hint": "winged horse",
+   "qid": "Q8864"
   },
   {
    "name": "Minotaur",
@@ -235,12 +237,14 @@
   {
    "name": "Penicillin",
    "category": "concept",
-   "hint": "antibiotic"
+   "hint": "antibiotic",
+   "qid": "Q96398751"
   },
   {
    "name": "DNA",
    "category": "concept",
-   "hint": "molecule"
+   "hint": "molecule",
+   "qid": "Q223970"
   },
   {
    "name": "Telephone",
@@ -250,7 +254,8 @@
   {
    "name": "Incandescent light bulb",
    "category": "concept",
-   "hint": "electric light"
+   "hint": "electric light",
+   "qid": "Q47616"
   },
   {
    "name": "Apollo 11",
@@ -647,7 +652,8 @@
   {
    "name": "Queen Victoria",
    "category": "person",
-   "hint": "monarch"
+   "hint": "monarch",
+   "qid": "Q235199"
   },
   {
    "name": "Elizabeth II",
@@ -908,7 +914,8 @@
   {
    "name": "Sony",
    "category": "organization",
-   "hint": "Japanese conglomerate"
+   "hint": "Japanese conglomerate",
+   "qid": "Q6014034"
   },
   {
    "name": "Samsung Electronics",
@@ -1195,17 +1202,20 @@
   {
    "name": "Pizza",
    "category": "concept",
-   "hint": "Italian dish"
+   "hint": "Italian dish",
+   "qid": "Q3905956"
   },
   {
    "name": "Sushi",
    "category": "concept",
-   "hint": "Japanese dish"
+   "hint": "Japanese dish",
+   "qid": "Q538058"
   },
   {
    "name": "Chocolate",
    "category": "concept",
-   "hint": "food made from cocoa"
+   "hint": "food made from cocoa",
+   "qid": "Q5103592"
   },
   {
    "name": "Coffee",
@@ -1215,12 +1225,14 @@
   {
    "name": "Tea",
    "category": "concept",
-   "hint": "beverage"
+   "hint": "beverage",
+   "qid": "Q3243556"
   },
   {
    "name": "Lion",
    "category": "concept",
-   "hint": "species"
+   "hint": "species",
+   "qid": "Q23013699"
   },
   {
    "name": "Giant panda",
@@ -1235,7 +1247,8 @@
   {
    "name": "Kangaroo",
    "category": "concept",
-   "hint": "marsupial"
+   "hint": "marsupial",
+   "qid": "Q242156"
   },
   {
    "name": "iPhone",
@@ -1245,17 +1258,20 @@
   {
    "name": "South Africa",
    "category": "place",
-   "hint": "country"
+   "hint": "country",
+   "qid": "Q258"
   },
   {
    "name": "South Korea",
    "category": "place",
-   "hint": "country"
+   "hint": "country",
+   "qid": "Q884"
   },
   {
    "name": "Soviet Union",
    "category": "place",
-   "hint": "state"
+   "hint": "state",
+   "qid": "Q15180"
   }
  ]
 }

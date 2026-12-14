@@ -23,9 +23,7 @@
    "name": "Poseidon",
    "aliases": [
     "Posidon",
-    "Poseidōn",
-    "Poseidon",
-    "Posidon"
+    "Poseidōn"
    ],
    "category": "mythology",
    "description": "One of the twelve Olympians presiding over the sea, storms, earthquakes and horses"
@@ -35,7 +33,6 @@
    "name": "Athena",
    "aliases": [
     "Athina",
-    "Athena",
     "Atena",
     "Pallas Athena",
     "Pallas Athene"
@@ -84,7 +81,6 @@
    "aliases": [
     "Peleiades",
     "Pelides",
-    "Achilles",
     "Achilleus"
    ],
    "category": "mythology",
@@ -107,14 +103,11 @@
    "description": "In Greek mythology, one of the three Gorgons, described as a woman with snakes in place of hair, beheaded by Perseus"
   },
   {
-   "id": "Q10511",
+   "id": "Q130832",
    "name": "Perseus",
-   "aliases": [
-    "Per",
-    "Persei"
-   ],
+   "aliases": [],
    "category": "mythology",
-   "description": "Constellation in the northern celestial hemisphere"
+   "description": "Legendary Greek hero and founder of Mycenae, demigod son of Zeus and Danae; famous for beheading the Gorgon Medusa"
   },
   {
    "id": "Q83160",
@@ -128,8 +121,7 @@
    "name": "Aphrodite",
    "aliases": [
     "Cytherea",
-    "Erycina",
-    "Aphrodite"
+    "Erycina"
    ],
    "category": "mythology",
    "description": "Greek goddess of love, beauty, pleasure, and procreation"
@@ -168,7 +160,6 @@
     "Othin",
     "Wodin",
     "Wotan",
-    "Odin",
     "Woden"
    ],
    "category": "mythology",
@@ -327,7 +318,6 @@
    "aliases": [
     "♀",
     "Planet Venus",
-    "♀",
     "Sol 2",
     "Sol-2"
    ],
@@ -340,8 +330,7 @@
    "aliases": [
     "♄",
     "Sol VI",
-    "Sol 6",
-    "♄"
+    "Sol 6"
    ],
    "category": "concept",
    "description": "Sixth planet in the Solar System, with a ring system mainly composed of ice particles"
@@ -352,8 +341,7 @@
    "aliases": [
     "♆",
     "Sol VIII",
-    "Sol 8",
-    "♆"
+    "Sol 8"
    ],
    "category": "concept",
    "description": "Eighth and farthest planet from the Sun in the Solar System, mainly composed of ice and rock"
@@ -376,8 +364,7 @@
    "name": "Pluto",
    "aliases": [
     "(134340) Pluto",
-    "Sol j",
-    "(134340) Pluto"
+    "Sol j"
    ],
    "category": "concept",
    "description": "Dwarf planet in the Kuiper belt"
@@ -388,8 +375,7 @@
    "aliases": [
     "NA1SS",
     "Station Alpha",
-    "ISS",
-    "International Space Station"
+    "ISS"
    ],
    "category": "concept",
    "description": "Modular space station in low Earth orbit"
@@ -400,7 +386,6 @@
    "aliases": [
     "Large Space Telescope",
     "HST",
-    "Hubble Space Telescope",
     "Hubble"
    ],
    "category": "concept",
@@ -413,7 +398,6 @@
     "Webb Space Telescope",
     "Webb Telescope",
     "JWST",
-    "James Webb Space Telescope",
     "Next Generation Space Telescope"
    ],
    "category": "concept",
@@ -474,13 +458,13 @@
   },
   {
    "id": "Q47616",
-   "name": "La bombilla",
+   "name": "Incandescent light bulb",
    "aliases": [
+    "la bombilla",
     "incandescent lamp",
     "incandescent light globe",
     "light bulb",
-    "electric lamp",
-    "incandescent light"
+    "electric lamp"
    ],
    "category": "concept",
    "description": "Electric light bulb with a resistively heated wire filament"
@@ -545,19 +529,18 @@
    "aliases": [
     "FIA Formula One World Championship",
     "The Formula One race team",
-    "F1",
-    "Formula One"
+    "F1"
    ],
    "category": "event",
    "description": "Motorsport championship held worldwide"
   },
   {
    "id": "Q41254",
-   "name": "Grammy Awards",
+   "name": "Grammy Award",
    "aliases": [
+    "Grammy Awards",
     "Gramophone Award",
     "Grammies",
-    "Grammy Award",
     "Grammys",
     "Grammy"
    ],
@@ -667,9 +650,7 @@
    "aliases": [
     "Homerus",
     "Homeros",
-    "Mæonides",
-    "Homeros",
-    "Homerus"
+    "Mæonides"
    ],
    "category": "person",
    "description": "Reputed author of the Iliad and the Odyssey"
@@ -705,8 +686,7 @@
    "aliases": [
     "Ao-ssu-ting",
     "Author of Sense and sensibility",
-    "Lady",
-    "Jane Austen"
+    "Lady"
    ],
    "category": "person",
    "description": "Author, novelist, writer (1775–1817)"
@@ -753,9 +733,7 @@
    "aliases": [
     "Christian Charles Phillip Bale",
     "Christian Charles Philip Bale",
-    "Christian Morgan Bale",
-    "Christian Charles Phillip Bale",
-    "Christian Charles Philip Bale"
+    "Christian Morgan Bale"
    ],
    "category": "person",
    "description": "American-English actor (born 1974)"
@@ -764,8 +742,6 @@
    "id": "Q2263",
    "name": "Tom Hanks",
    "aliases": [
-    "Thomas Jeffrey Hanks",
-    "Thomas Hanks",
     "Thomas Jeffrey Hanks",
     "Thomas Hanks"
    ],
@@ -776,8 +752,6 @@
    "id": "Q8877",
    "name": "Steven Spielberg",
    "aliases": [
-    "Steven Allan Spielberg",
-    "Spielberg",
     "Steven Allan Spielberg",
     "Spielberg"
    ],
@@ -959,8 +933,6 @@
    "name": "Adele",
    "aliases": [
     "Adele Adkins",
-    "Adele Laurie Blue Adkins",
-    "Adele Adkins",
     "Adele Laurie Blue Adkins"
    ],
    "category": "person",
@@ -1011,9 +983,7 @@
    "aliases": [
     "Van Gogh",
     "Vincent Willem van Gogh",
-    "Van Gogh",
-    "van Gogh",
-    "Vincent Van Gogh"
+    "van Gogh"
    ],
    "category": "person",
    "description": "Dutch painter (1853–1890)"
@@ -1100,7 +1070,6 @@
     "Tim Apple",
     "Timothy Donald Cook",
     "Timothy D. Cook",
-    "Timothy Donald Cook",
     "Timothy Cook"
    ],
    "category": "person",
@@ -1225,8 +1194,7 @@
    "name": "Serena Williams",
    "aliases": [
     "Serena Jameka Williams",
-    "Serena Slam",
-    "Serena Jameka Williams"
+    "Serena Slam"
    ],
    "category": "person",
    "description": "American tennis player (born 1981)"
@@ -1313,9 +1281,7 @@
    "aliases": [
     "Edson Arantes do Nascimento",
     "Pele",
-    "O Rei",
-    "Edson Arantes do Nascimento",
-    "Pele"
+    "O Rei"
    ],
    "category": "person",
    "description": "Brazilian footballer (1940–2022)"
@@ -1349,8 +1315,6 @@
    "id": "Q9671",
    "name": "Michael Schumacher",
    "aliases": [
-    "Schumi",
-    "Schuey",
     "Schumi",
     "Schuey"
    ],
@@ -1433,9 +1397,7 @@
    "aliases": [
     "Elizabeth Windsor",
     "Elizabeth Alexandra Mary Windsor",
-    "Elizabeth Windsor",
-    "Elizabeth Alexandra Mary",
-    "Elizabeth Alexandra Mary Windsor"
+    "Elizabeth Alexandra Mary"
    ],
    "category": "person",
    "description": "Queen of the United Kingdom from 1952 to 2022 (1926–2022)"
@@ -1575,8 +1537,7 @@
    "aliases": [
     "the Odyssey",
     "Homer's Odyssey",
-    "Hom. Od.",
-    "Odyssey"
+    "Hom. Od."
    ],
    "category": "creative_work",
    "description": "Epic poem attributed to Homer"
@@ -1596,8 +1557,7 @@
    "name": "Pride and Prejudice",
    "aliases": [
     "Pride & Prejudice",
-    "First Impressions",
-    "Pride and Prejudice"
+    "First Impressions"
    ],
    "category": "creative_work",
    "description": "1813 novel by Jane Austen"
@@ -1639,9 +1599,7 @@
   {
    "id": "Q175036",
    "name": "Guernica",
-   "aliases": [
-    "Guernica"
-   ],
+   "aliases": [],
    "category": "creative_work",
    "description": "1937 oil painting by Pablo Picasso"
   },
@@ -1764,8 +1722,7 @@
    "name": "Game of Thrones",
    "aliases": [
     "GOT",
-    "GoT",
-    "Game of Thrones"
+    "GoT"
    ],
    "category": "screen",
    "description": "American fantasy drama television series (2011–2019)"
@@ -1795,9 +1752,7 @@
    "name": "Marvel Studios",
    "aliases": [
     "Marvel Studios, LLC",
-    "Marvel Films",
-    "Marvel Studios, LLC",
-    "Marvel Studios"
+    "Marvel Films"
    ],
    "category": "organization",
    "description": "American entertainment company"
@@ -1828,7 +1783,6 @@
    "aliases": [
     "Festfolket",
     "ᗅᗺᗷᗅ",
-    "Abba",
     "Agnetha, Benny, Björn & Anni-Frid",
     "АББА"
    ],
@@ -1841,7 +1795,6 @@
    "aliases": [
     "Amazon.com, Inc.",
     "Amazon.com",
-    "Amazon.com, Inc.",
     "AMZN"
    ],
    "category": "organization",
@@ -1917,11 +1870,13 @@
    "description": "Japanese multinational video game and consumer electronics company"
   },
   {
-   "id": "Q396898",
+   "id": "Q6014034",
    "name": "Sony",
-   "aliases": [],
+   "aliases": [
+    "Sony Corporation"
+   ],
    "category": "organization",
-   "description": "Wikimedia disambiguation page"
+   "description": "Japanese electronics manufacturer"
   },
   {
    "id": "Q20718",
@@ -1952,8 +1907,7 @@
    "aliases": [
     "Amsterdam. Rijksmuseum",
     "rijksmuseum.nl",
-    "Rijksmuseum Amsterdam",
-    "Rijksmuseum"
+    "Rijksmuseum Amsterdam"
    ],
    "category": "organization",
    "description": "Museum in Amsterdam, Netherlands"
@@ -1965,8 +1919,7 @@
     "MoMA",
     "The Museum of Modern Art, New York",
     "Museum of Modern Art (New York, N.Y.)",
-    "Museum of Modern Art New York",
-    "MoMA"
+    "Museum of Modern Art New York"
    ],
    "category": "organization",
    "description": "Art museum in Manhattan in New York City, New York, United States"
@@ -1976,7 +1929,6 @@
    "name": "Coca-Cola",
    "aliases": [
     "Coke",
-    "COCA-COLA",
     "Coca Cola",
     "CocaCola"
    ],
@@ -2081,13 +2033,13 @@
   },
   {
    "id": "Q483020",
-   "name": "Paris Saint-Germain FC",
+   "name": "Paris Saint-Germain F.C.",
    "aliases": [
+    "Paris Saint-Germain FC",
     "PSGFC",
     "Paris",
     "PSG",
-    "Paris SG",
-    "Paris Saint Germain"
+    "Paris SG"
    ],
    "category": "sports_team",
    "description": "Association football club in Paris, France having two UCL"
@@ -2112,7 +2064,6 @@
     "Scuderia Ferrari Mission Winnow",
     "Ferrari F1 team",
     "Ferrari Formula One team",
-    "Scuderia Ferrari",
     "Scuderia Ferrari Marlboro"
    ],
    "category": "sports_team",
@@ -2145,17 +2096,17 @@
    "description": "Capital and largest city of Japan"
   },
   {
-   "id": "Q29520",
+   "id": "Q148",
    "name": "China",
    "aliases": [
-    "Cathay",
-    "Chunghwa",
-    "Zhongguo",
-    "Chung-kuo",
-    "Zhonghua"
+    "People's Republic of China",
+    "Red China",
+    "PR China",
+    "Communist China",
+    "China PR"
    ],
    "category": "place",
-   "description": "Cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China"
+   "description": "Country in East Asia"
   },
   {
    "id": "Q12501",
@@ -2300,8 +2251,6 @@
    "id": "Q16",
    "name": "Canada",
    "aliases": [
-    "CA",
-    "CAN",
     "CA",
     "CAN"
    ],
@@ -2537,7 +2486,6 @@
    "name": "Vienna",
    "aliases": [
     "Vienna, Austria",
-    "Vienna",
     "Wien"
    ],
    "category": "place",
@@ -2604,11 +2552,11 @@
    "description": "City in and county seat of King County, State of Washington, United States"
   },
   {
-   "id": "Q398355",
+   "id": "Q3905956",
    "name": "Pizza",
    "aliases": [],
    "category": "concept",
-   "description": "Wikimedia disambiguation page"
+   "description": "Italian disc jockey (born 1961)"
   },
   {
    "id": "Q538058",
@@ -2618,11 +2566,11 @@
    "description": "Wikimedia disambiguation page"
   },
   {
-   "id": "Q861001",
+   "id": "Q5103592",
    "name": "Chocolate",
    "aliases": [],
    "category": "concept",
-   "description": "2004 song by Kylie Minogue"
+   "description": "Song from The Time"
   },
   {
    "id": "Q442470",
@@ -2680,16 +2628,54 @@
   },
   {
    "id": "Q2766",
-   "name": "IPhone",
+   "name": "iPhone",
    "aliases": [
     "iPhone series",
     "iPhone line",
     "iPhone family",
-    "IPhone",
     "Apple iPhone"
    ],
    "category": "concept",
    "description": "Line of smartphones developed and marketed by Apple Inc."
+  },
+  {
+   "id": "Q258",
+   "name": "South Africa",
+   "aliases": [
+    "Republic of South Africa",
+    "RSA",
+    "SA",
+    "zaf",
+    "R.S.A."
+   ],
+   "category": "place",
+   "description": "Country in southern Africa"
+  },
+  {
+   "id": "Q884",
+   "name": "South Korea",
+   "aliases": [
+    "Republic of Korea",
+    "Rep. Korea",
+    "S. Korea",
+    "Korea Republic",
+    "Hanguk"
+   ],
+   "category": "place",
+   "description": "Country in East Asia"
+  },
+  {
+   "id": "Q15180",
+   "name": "Soviet Union",
+   "aliases": [
+    "Union of Soviet Socialist Republics",
+    "USSR",
+    "U.S.S.R.",
+    "the Soviet Union",
+    "the Soviets"
+   ],
+   "category": "place",
+   "description": "Former country in Eurasia (1922–1991)"
   }
  ],
  "relationships": [
@@ -2786,11 +2772,11 @@
    "source": "Q10520",
    "target": "Q483020",
    "type": "played_for",
-   "explanation": "David Beckham played for Paris Saint-Germain FC.",
+   "explanation": "David Beckham played for Paris Saint-Germain F.C..",
    "reference": "https://www.wikidata.org/wiki/Q10520#P54",
    "bidirectional": true,
    "reverseType": "player",
-   "reverseExplanation": "Paris Saint-Germain FC's players have included David Beckham."
+   "reverseExplanation": "Paris Saint-Germain F.C.'s players have included David Beckham."
   },
   {
    "id": "wd-Q10520-P54-Q8682",
@@ -3024,6 +3010,17 @@
    "reverseExplanation": "France is home to Mona Lisa."
   },
   {
+   "id": "wd-Q12501-P17-Q148",
+   "source": "Q12501",
+   "target": "Q148",
+   "type": "located_in",
+   "explanation": "Great Wall of China is in China.",
+   "reference": "https://www.wikidata.org/wiki/Q12501#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "China is home to Great Wall of China."
+  },
+  {
    "id": "wd-Q12508-P17-Q79",
    "source": "Q12508",
    "target": "Q79",
@@ -3121,6 +3118,17 @@
    "bidirectional": true,
    "reverseType": "notable_work_of",
    "reverseExplanation": "Abbey Road is a notable work of The Beatles."
+  },
+  {
+   "id": "wd-Q130832-P22-Q34201",
+   "source": "Q130832",
+   "target": "Q34201",
+   "type": "child_of",
+   "explanation": "Zeus is Perseus's father.",
+   "reference": "https://www.wikidata.org/wiki/Q130832#P22",
+   "bidirectional": true,
+   "reverseType": "father_of",
+   "reverseExplanation": "Zeus is Perseus's father."
   },
   {
    "id": "wd-Q133147-P3373-Q43610",
@@ -3354,6 +3362,50 @@
    "reverseExplanation": "International Space Station featured United Kingdom."
   },
   {
+   "id": "wd-Q148-P47-Q159",
+   "source": "Q148",
+   "target": "Q159",
+   "type": "borders",
+   "explanation": "China shares a border with Russia.",
+   "reference": "https://www.wikidata.org/wiki/Q148#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Russia shares a border with China."
+  },
+  {
+   "id": "wd-Q148-P47-Q668",
+   "source": "Q148",
+   "target": "Q668",
+   "type": "borders",
+   "explanation": "China shares a border with India.",
+   "reference": "https://www.wikidata.org/wiki/Q148#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "India shares a border with China."
+  },
+  {
+   "id": "wd-Q148-P47-Q837",
+   "source": "Q148",
+   "target": "Q837",
+   "type": "borders",
+   "explanation": "China shares a border with Nepal.",
+   "reference": "https://www.wikidata.org/wiki/Q148#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Nepal shares a border with China."
+  },
+  {
+   "id": "wd-Q148-P47-Q884",
+   "source": "Q148",
+   "target": "Q884",
+   "type": "borders",
+   "explanation": "China shares a border with South Korea.",
+   "reference": "https://www.wikidata.org/wiki/Q148#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "South Korea shares a border with China."
+  },
+  {
    "id": "wd-Q1490-P17-Q17",
    "source": "Q1490",
    "target": "Q17",
@@ -3374,6 +3426,61 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "Spain is home to Barcelona."
+  },
+  {
+   "id": "wd-Q15180-P36-Q649",
+   "source": "Q15180",
+   "target": "Q649",
+   "type": "capital",
+   "explanation": "Moscow is the capital of Soviet Union.",
+   "reference": "https://www.wikidata.org/wiki/Q15180#P36",
+   "bidirectional": true,
+   "reverseType": "capital_of",
+   "reverseExplanation": "Moscow is the capital of Soviet Union."
+  },
+  {
+   "id": "wd-Q15180-P47-Q148",
+   "source": "Q15180",
+   "target": "Q148",
+   "type": "borders",
+   "explanation": "Soviet Union shares a border with China.",
+   "reference": "https://www.wikidata.org/wiki/Q15180#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "China shares a border with Soviet Union."
+  },
+  {
+   "id": "wd-Q15180-P47-Q17",
+   "source": "Q15180",
+   "target": "Q17",
+   "type": "borders",
+   "explanation": "Soviet Union shares a border with Japan.",
+   "reference": "https://www.wikidata.org/wiki/Q15180#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Japan shares a border with Soviet Union."
+  },
+  {
+   "id": "wd-Q15180-P47-Q30",
+   "source": "Q15180",
+   "target": "Q30",
+   "type": "borders",
+   "explanation": "Soviet Union shares a border with United States.",
+   "reference": "https://www.wikidata.org/wiki/Q15180#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "United States shares a border with Soviet Union."
+  },
+  {
+   "id": "wd-Q15180-P47-Q36",
+   "source": "Q15180",
+   "target": "Q36",
+   "type": "borders",
+   "explanation": "Soviet Union shares a border with Poland.",
+   "reference": "https://www.wikidata.org/wiki/Q15180#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Poland shares a border with Soviet Union."
   },
   {
    "id": "wd-Q15228-P495-Q145",
@@ -3772,6 +3879,17 @@
    "reverseExplanation": "International Space Station featured Japan."
   },
   {
+   "id": "wd-Q17-P47-Q148",
+   "source": "Q17",
+   "target": "Q148",
+   "type": "borders",
+   "explanation": "Japan shares a border with China.",
+   "reference": "https://www.wikidata.org/wiki/Q17#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "China shares a border with Japan."
+  },
+  {
    "id": "wd-Q17-P47-Q159",
    "source": "Q17",
    "target": "Q159",
@@ -3792,6 +3910,17 @@
    "bidirectional": true,
    "reverseType": "borders",
    "reverseExplanation": "United States shares a border with Japan."
+  },
+  {
+   "id": "wd-Q17-P47-Q884",
+   "source": "Q17",
+   "target": "Q884",
+   "type": "borders",
+   "explanation": "Japan shares a border with South Korea.",
+   "reference": "https://www.wikidata.org/wiki/Q17#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "South Korea shares a border with Japan."
   },
   {
    "id": "wd-Q18125-P17-Q145",
@@ -4166,6 +4295,17 @@
    "bidirectional": true,
    "reverseType": "notable_work_of",
    "reverseExplanation": "iPhone is a notable work of Steve Jobs."
+  },
+  {
+   "id": "wd-Q20718-P17-Q884",
+   "source": "Q20718",
+   "target": "Q884",
+   "type": "located_in",
+   "explanation": "Samsung Electronics is in South Korea.",
+   "reference": "https://www.wikidata.org/wiki/Q20718#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "South Korea is home to Samsung Electronics."
   },
   {
    "id": "wd-Q208460-P495-Q145",
@@ -4634,11 +4774,11 @@
    "source": "Q2599",
    "target": "Q41254",
    "type": "won",
-   "explanation": "Paul McCartney received the Grammy Awards.",
+   "explanation": "Paul McCartney received the Grammy Award.",
    "reference": "https://www.wikidata.org/wiki/Q2599#P166",
    "bidirectional": true,
    "reverseType": "awarded_to",
-   "reverseExplanation": "Grammy Awards was awarded to Paul McCartney."
+   "reverseExplanation": "Grammy Award was awarded to Paul McCartney."
   },
   {
    "id": "wd-Q2599-P19-Q24826",
@@ -4969,6 +5109,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "Canada is the home country of Elon Musk."
+  },
+  {
+   "id": "wd-Q317521-P27-Q258",
+   "source": "Q317521",
+   "target": "Q258",
+   "type": "citizen_of",
+   "explanation": "Elon Musk is a citizen of South Africa.",
+   "reference": "https://www.wikidata.org/wiki/Q317521#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "South Africa is the home country of Elon Musk."
   },
   {
    "id": "wd-Q317521-P27-Q30",
@@ -5356,6 +5507,17 @@
    "reverseExplanation": "Los Angeles Lakers's players have included LeBron James."
   },
   {
+   "id": "wd-Q361-P17-Q148",
+   "source": "Q361",
+   "target": "Q148",
+   "type": "located_in",
+   "explanation": "World War I is in China.",
+   "reference": "https://www.wikidata.org/wiki/Q361#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "China is home to World War I."
+  },
+  {
    "id": "wd-Q361-P710-Q30",
    "source": "Q361",
    "target": "Q30",
@@ -5741,6 +5903,17 @@
    "reverseExplanation": "Austria shares a border with Italy."
   },
   {
+   "id": "wd-Q3905956-P27-Q38",
+   "source": "Q3905956",
+   "target": "Q38",
+   "type": "citizen_of",
+   "explanation": "Pizza is a citizen of Italy.",
+   "reference": "https://www.wikidata.org/wiki/Q3905956#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Italy is the home country of Pizza."
+  },
+  {
    "id": "wd-Q3954-P3373-Q4649",
    "source": "Q3954",
    "target": "Q4649",
@@ -5899,22 +6072,22 @@
    "source": "Q41254",
    "target": "Q65",
    "type": "located_in",
-   "explanation": "Grammy Awards is located in Los Angeles.",
+   "explanation": "Grammy Award is located in Los Angeles.",
    "reference": "https://www.wikidata.org/wiki/Q41254#P131",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "Los Angeles contains Grammy Awards."
+   "reverseExplanation": "Los Angeles contains Grammy Award."
   },
   {
    "id": "wd-Q41254-P17-Q30",
    "source": "Q41254",
    "target": "Q30",
    "type": "located_in",
-   "explanation": "Grammy Awards is in United States.",
+   "explanation": "Grammy Award is in United States.",
    "reference": "https://www.wikidata.org/wiki/Q41254#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "United States is home to Grammy Awards."
+   "reverseExplanation": "United States is home to Grammy Award."
   },
   {
    "id": "wd-Q41421-P27-Q30",
@@ -6383,11 +6556,11 @@
    "source": "Q47616",
    "target": "Q30",
    "type": "from_country",
-   "explanation": "la bombilla comes from United States.",
+   "explanation": "Incandescent light bulb comes from United States.",
    "reference": "https://www.wikidata.org/wiki/Q47616#P495",
    "bidirectional": true,
    "reverseType": "origin_of",
-   "reverseExplanation": "United States is where la bombilla comes from."
+   "reverseExplanation": "United States is where Incandescent light bulb comes from."
   },
   {
    "id": "wd-Q478214-P138-Q9036",
@@ -6416,22 +6589,22 @@
    "source": "Q483020",
    "target": "Q90",
    "type": "headquartered_in",
-   "explanation": "Paris Saint-Germain FC is headquartered in Paris.",
+   "explanation": "Paris Saint-Germain F.C. is headquartered in Paris.",
    "reference": "https://www.wikidata.org/wiki/Q483020#P159",
    "bidirectional": true,
    "reverseType": "headquarters_of",
-   "reverseExplanation": "Paris is home to Paris Saint-Germain FC's headquarters."
+   "reverseExplanation": "Paris is home to Paris Saint-Germain F.C.'s headquarters."
   },
   {
    "id": "wd-Q483020-P17-Q142",
    "source": "Q483020",
    "target": "Q142",
    "type": "located_in",
-   "explanation": "Paris Saint-Germain FC is in France.",
+   "explanation": "Paris Saint-Germain F.C. is in France.",
    "reference": "https://www.wikidata.org/wiki/Q483020#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "France is home to Paris Saint-Germain FC."
+   "reverseExplanation": "France is home to Paris Saint-Germain F.C.."
   },
   {
    "id": "wd-Q4934-P108-Q95",
@@ -6476,6 +6649,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "United States is home to Seattle."
+  },
+  {
+   "id": "wd-Q513-P17-Q148",
+   "source": "Q513",
+   "target": "Q148",
+   "type": "located_in",
+   "explanation": "Mount Everest is in China.",
+   "reference": "https://www.wikidata.org/wiki/Q513#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "China is home to Mount Everest."
   },
   {
    "id": "wd-Q513-P17-Q837",
@@ -6630,6 +6814,17 @@
    "bidirectional": true,
    "reverseType": "has_member",
    "reverseExplanation": "CERN counts Netherlands among its members."
+  },
+  {
+   "id": "wd-Q6014034-P17-Q17",
+   "source": "Q6014034",
+   "target": "Q17",
+   "type": "located_in",
+   "explanation": "Sony is in Japan.",
+   "reference": "https://www.wikidata.org/wiki/Q6014034#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Japan is home to Sony."
   },
   {
    "id": "wd-Q60-P17-Q30",
@@ -6885,6 +7080,17 @@
    "reverseExplanation": "Netherlands is home to Amsterdam."
   },
   {
+   "id": "wd-Q7327-P27-Q15180",
+   "source": "Q7327",
+   "target": "Q15180",
+   "type": "citizen_of",
+   "explanation": "Yuri Gagarin is a citizen of Soviet Union.",
+   "reference": "https://www.wikidata.org/wiki/Q7327#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Soviet Union is the home country of Yuri Gagarin."
+  },
+  {
    "id": "wd-Q7414-P112-Q8704",
    "source": "Q7414",
    "target": "Q8704",
@@ -7004,6 +7210,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "United Kingdom is the home country of Winston Churchill."
+  },
+  {
+   "id": "wd-Q8023-P27-Q258",
+   "source": "Q8023",
+   "target": "Q258",
+   "type": "citizen_of",
+   "explanation": "Nelson Mandela is a citizen of South Africa.",
+   "reference": "https://www.wikidata.org/wiki/Q8023#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "South Africa is the home country of Nelson Mandela."
   },
   {
    "id": "wd-Q8027-P27-Q30",
@@ -7164,11 +7381,11 @@
    "source": "Q8743",
    "target": "Q47616",
    "type": "notable_work",
-   "explanation": "la bombilla is a notable work of Thomas Edison.",
+   "explanation": "Incandescent light bulb is a notable work of Thomas Edison.",
    "reference": "https://www.wikidata.org/wiki/Q8743#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "la bombilla is a notable work of Thomas Edison."
+   "reverseExplanation": "Incandescent light bulb is a notable work of Thomas Edison."
   },
   {
    "id": "wd-Q885836-P112-Q312556",
@@ -7208,11 +7425,11 @@
    "source": "Q8877",
    "target": "Q41254",
    "type": "won",
-   "explanation": "Steven Spielberg received the Grammy Awards.",
+   "explanation": "Steven Spielberg received the Grammy Award.",
    "reference": "https://www.wikidata.org/wiki/Q8877#P166",
    "bidirectional": true,
    "reverseType": "awarded_to",
-   "reverseExplanation": "Grammy Awards was awarded to Steven Spielberg."
+   "reverseExplanation": "Grammy Award was awarded to Steven Spielberg."
   },
   {
    "id": "wd-Q8877-P27-Q30",
@@ -7450,11 +7667,11 @@
    "source": "Q937",
    "target": "Q43514",
    "type": "notable_work",
-   "explanation": "theory of relativity is a notable work of Albert Einstein.",
+   "explanation": "Theory of relativity is a notable work of Albert Einstein.",
    "reference": "https://www.wikidata.org/wiki/Q937#P800",
    "bidirectional": true,
    "reverseType": "notable_work_of",
-   "reverseExplanation": "theory of relativity is a notable work of Albert Einstein."
+   "reverseExplanation": "Theory of relativity is a notable work of Albert Einstein."
   },
   {
    "id": "wd-Q95-P112-Q92764",
