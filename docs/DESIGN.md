@@ -90,14 +90,14 @@ Limits as of writing. **Check the pricing pages before launch, because they chan
 
 ## 4. Key gameplay decisions (ambiguities resolved)
 
-The brief left these open. Below is the proposed answer for each. **Please confirm or change them.**
+The brief left these open. ✅ = confirmed by you in review.
 
 | # | Question | Proposed decision | Reasoning |
 |---|---|---|---|
 | G1 | What counts as a "connection"? | **One edge = one connection.** `Ronaldo → Portugal → ESA → Moon` = **3 connections**. | Unambiguous, and it matches BFS distance. |
-| G2 | Does the search box show only valid neighbours? | **No. Search covers *all* entities.** The player has to *know* or *guess* the link. | If we listed only neighbours, the game would be just clicking around. |
-| G3 | What happens on a wrong guess? | The node is rejected with a shake animation and counts as a **strike**. No progress is made. | Matches "invalid = no progress". Strikes cost points. |
-| G4 | Is there a fail state? | **Daily:** 5 strikes = puzzle over (shows the optimal path). **Endless:** no fail, strikes only reduce score. | Gives the daily some tension without being harsh. |
+| G2 ✅ | Does the search box show only valid neighbours? | **No. Search covers *all* entities.** The player has to *know* or *guess* the link. | If we listed only neighbours, the game would be just clicking around. |
+| G3 ✅ | What happens on a wrong guess? | The node is rejected with a shake animation and counts as a **strike**. No progress is made. | Matches "invalid = no progress". Strikes cost points. |
+| G4 ✅ | Is there a fail state? | **Daily:** 5 strikes = puzzle over (shows the optimal path). **Endless:** no fail, strikes only reduce score. | Gives the daily some tension without being harsh. |
 | G5 | Can players undo? | **Yes**, they can remove the last node. Undo is free, but the timer keeps running. | Encourages exploring. |
 | G6 | Can the path revisit a node? | **No.** Revisits are blocked as invalid, but they don't count as a strike. | A cycle is never a better path. |
 | G7 | Which direction do edges go? | Edges are **directed** in data. A `bidirectional: true` flag auto-creates the reverse edge with its own wording (`acted_in` ↔ `features_actor`). | Satisfies "don't assume every relationship works both ways". |
@@ -105,14 +105,43 @@ The brief left these open. Below is the proposed answer for each. **Please confi
 | G9 | Hub entities (e.g. "United States", "Earth") make everything 2 hops | Curate them out of the MVP dataset, or tag them `hub: true` and exclude them from **puzzle endpoints**. | Keeps puzzles interesting. |
 | G10 | When does the daily puzzle reset? | **00:00 UTC** for everyone. | Fair and deterministic, the same as Wordle-style games. |
 | G11 | What do hints do? | Hint 1 shows the **category** of the next node on an optimal path. Hint 2 shows its **first letter**. Hint 3 shows the **name**. Each hint costs points. | Gradual help that keeps the player thinking. |
-| G12 | Is there a step limit? | Max **8 connections** per attempt. | Stops endless wandering and fits the "six degrees" theme. |
+| G12 ✅ | Is there a step limit? | **No hard limit.** Paths can be any length, but every connection beyond the optimal costs points, and every connection beyond **6** costs extra (§9.3). Finishing always scores at least 100. | Never blocks a player who is close; the score does the discouraging. A path can't loop (G6), so it is naturally bounded by the graph size. |
 
-## 5. Daily challenge fairness
+## 5. Daily puzzle pipeline
 
-- `puzzles.json` is generated **ahead of time** by a script and checked into git (for example, 365 days at a time).
-- Each entry stores `date`, `startId`, `endId`, `optimalLength`, and **`dataVersion`**. If the graph changes later, an old puzzle can still be re-checked against the graph version it was made for. During Phases 1–3 we simply never edit edges that existing scheduled puzzles depend on (the build script warns about this).
-- Today's puzzle = `puzzles.find(p => p.date === todayUTC())`. If there is no entry for today, fall back to a seeded random pick: `seed = hash("YYYY-MM-DD")`, using a deterministic PRNG (mulberry32).
-- Pros: no server, identical for all players, and the schedule can be reviewed by hand. Con: future puzzles are visible in the bundle. That's acceptable for a casual game. If it matters later, move the schedule into Supabase and fetch only today's entry.
+**Short version:** nobody picks puzzles by hand and nobody edits anything daily. A script picks months of puzzles at once from the graph, and a scheduled GitHub Action tops up the list automatically.
+
+```mermaid
+flowchart LR
+    G["public/graph.json<br/>(the connection data)"] --> S["generate-puzzles.ts<br/>(script)"]
+    S --> P["public/puzzles.json<br/>date → start, end"]
+    P --> GIT["commit to main"]
+    GIT --> CF["Cloudflare Pages<br/>auto-deploys"]
+    CF --> B["Browser reads today's<br/>entry by UTC date"]
+    CRON["GitHub Action<br/>1st of every month"] -.runs.-> S
+```
+
+**Where puzzles come from.** A puzzle is just a pair of entities from our own graph, plus the BFS distance between them. `generate-puzzles.ts` picks pairs using these rules:
+
+| Rule | Why |
+|---|---|
+| Start and end are both non-hub entities | Avoids trivial puzzles (G9) |
+| Difficulty follows the weekday: Mon–Tue easy (2), Wed–Fri medium (3–4), Sat–Sun hard (5–6) | A predictable weekly rhythm |
+| Same pair never repeats within 365 days | Freshness |
+| Same entity isn't an endpoint twice within 14 days | Variety |
+| Seeded PRNG (`seed = hash(date)`) | Re-running gives identical output, so it's reproducible and testable |
+| **Append-only:** never changes today's or past entries | Everyone who already played keeps a valid result |
+
+**How it runs.**
+1. **Once by hand, at the start:** `npm run puzzles -- --days 365` fills a year. Commit it.
+2. **Automatically after that:** a GitHub Action runs on the 1st of each month, extends the schedule so there are always ≥ 90 days ahead, and commits it. Cloudflare redeploys on the push. Cost: a few seconds of free Actions minutes.
+3. **Safety net:** if the schedule ever runs out, the browser picks a seeded random puzzle from today's date. Everyone still gets the same one, so the game never breaks.
+
+**How many puzzles are there?** With 150 entities there are ~22,000 ordered pairs. Even if only 10% fall in a good difficulty band, that's ~2,000 puzzles, more than 5 years of dailies. Adding entities grows this quickly.
+
+**Each entry** stores `date`, `startId`, `endId`, `optimalLength`, `difficulty` and `dataVersion`. The build warns if a data change would alter the optimal path of a puzzle that is already scheduled.
+
+**Trade-off:** future puzzles are visible in the bundle, so a determined player could peek. That's fine for a casual game. If it matters later, move the schedule into Supabase and serve only today's entry.
 
 ## 6. Anti-cheat (Phase 4 only)
 
@@ -132,10 +161,15 @@ A Postgres function (RPC) checks that each consecutive pair exists in the `edges
 
 ```
 six-degrees/
-├── data/                         # Source of truth: hand-curated, human-editable
-│   ├── entities.json
-│   └── relationships.json
+├── data/
+│   ├── seeds.json                # list of entities we want (name, Wikidata ID, category)
+│   ├── imported/                 # GENERATED by import-wikidata.ts, never hand-edited
+│   │   ├── entities.json
+│   │   └── relationships.json
+│   ├── manual.json               # optional hand-written links Wikidata lacks
+│   └── rejected.json             # imported links we've decided to drop
 ├── scripts/
+│   ├── import-wikidata.ts        # seeds → facts from Wikidata → data/imported/
 │   ├── build-graph.ts            # validates data → public/graph.json
 │   ├── generate-puzzles.ts       # picks daily puzzles → public/puzzles.json
 │   └── graph-report.ts           # degree stats, disconnected nodes, hubs
@@ -173,10 +207,64 @@ six-degrees/
 
 ## 8. Data model
 
-### 8.1 Source files (what we hand-edit)
+### 8.1 Where the connection data comes from
+
+**How the engine decides a connection is valid:** yes, only **direct neighbours** count. When the player is on Ronaldo and types "Portugal", the engine does one lookup: *is there an edge from `cristiano-ronaldo` to `portugal` in `graph.json`?* If yes, the step is accepted and its explanation is shown. If no, it's a strike. The engine never guesses and never searches the web while you play. It only knows what's in the file.
+
+**Where the edges come from: Wikidata, not Wikipedia scraping.**
+
+| Option | Verdict |
+|---|---|
+| Scrape Wikipedia articles | ❌ Article links aren't relationships. "Ronaldo" links to "Nike", "Madeira", "Ballon d'Or", and the type of link isn't stated. Parsing is fragile, and the text is CC BY-SA (attribution and share-alike). |
+| **Wikidata** (Wikipedia's structured database) | ✅ Every fact is already typed: *Ronaldo → country of citizenship → Portugal*. It's **CC0 (public domain)**, free, and has a free query API. |
+| Ask an AI to generate links | ❌ Can make facts up. The brief rules this out for the MVP. |
+| Type everything by hand | ⚠️ Fine for the first 40 entities in Phase 1, but too slow beyond that. |
+
+**The import pipeline (runs on demand, not daily):**
+
+```mermaid
+flowchart LR
+    SEEDS["data/seeds.json<br/>entities we want"] --> IMP["import-wikidata.ts<br/>fetch chosen facts"]
+    IMP --> IMPD["data/imported/*.json"]
+    MAN["data/manual.json<br/>extra hand-written links"] --> BUILD
+    REJ["data/rejected.json<br/>links to drop"] --> BUILD
+    IMPD --> BUILD["build-graph.ts<br/>merge + validate"]
+    BUILD --> OUT["public/graph.json"]
+```
+
+1. **You list entities** in `seeds.json`: `{ "qid": "Q11571", "name": "Cristiano Ronaldo", "category": "person" }`.
+2. **The import script** asks Wikidata, for each seed, for a fixed set of properties (table below). It **keeps only facts where both ends are in our seed list.** Ronaldo has hundreds of facts on Wikidata, but we keep "→ Portugal" only because Portugal is also a seed. This "closed world" is what keeps the graph small and recognisable.
+3. **Explanations are generated from templates**, e.g. `citizen_of` → "Cristiano Ronaldo is a citizen of Portugal." The `reference` is the Wikidata item link.
+4. **You review the diff** in the pull request. Anything wrong or boring goes into `rejected.json`, and it stays rejected on every future import.
+5. **Fun links Wikidata doesn't have** (e.g. *ESA → The Moon*: "ESA's SMART-1 probe orbited the Moon") go in `manual.json`. They're written once and kept forever.
+
+**Wikidata properties we import (MVP):**
+
+| Wikidata property | Our type | Example |
+|---|---|---|
+| P27 country of citizenship | `citizen_of` | Ronaldo → Portugal |
+| P54 member of sports team | `played_for` | Ronaldo → Real Madrid |
+| P161 cast member | `features_actor` (reverse: `acted_in`) | Titanic → Leonardo DiCaprio |
+| P57 director | `directed_by` | Inception → Christopher Nolan |
+| P463 member of | `member_of` | Portugal → ESA |
+| P17 country | `located_in` | Eiffel Tower → France |
+| P131 located in admin. area | `located_in` | Hollywood → Los Angeles |
+| P159 headquarters location | `headquartered_in` | Google → Mountain View |
+| P112 founded by | `founded_by` | Tesla → Elon Musk |
+| P26 spouse | `married_to` | (bidirectional) |
+| P1344 participant in | `participated_in` | Usain Bolt → 2008 Olympics |
+| P397 parent astronomical body | `orbits` | Moon → Earth |
+
+**How often does this run?** Only when you want to grow the game, e.g. "add 30 music entities" = add 30 lines to `seeds.json`, run `npm run import`, skim the diff, merge. There's nothing to do day to day.
+
+*Note: the import runs on your machine or in a GitHub Action, never in the player's browser. Wikidata asks automated clients to send a descriptive User-Agent; we'll use a generic project name.*
+
+### 8.2 File formats
+
+Hand-written `manual.json` entries use the same shape as the generated files:
 
 ```ts
-// data/entities.json
+// one entity (same shape in data/imported/entities.json and data/manual.json)
 {
   "id": "cristiano-ronaldo",        // kebab-case slug, stable forever
   "name": "Cristiano Ronaldo",
@@ -187,7 +275,7 @@ six-degrees/
   "hub": false                      // true = never used as puzzle endpoint
 }
 
-// data/relationships.json
+// one relationship
 {
   "id": "rel-0001",
   "source": "cristiano-ronaldo",
@@ -205,7 +293,7 @@ six-degrees/
 
 **Relationship types** are a fixed list in `core/types.ts` (e.g. `citizen_of`, `member_of`, `acted_in`, `located_in`, `founded`, `played_for`, `participated_in`, `discovered`, `orbits`, …). Each type has a human label template, e.g. `acted_in` → "{source} acted in {target}".
 
-### 8.2 TypeScript types (`core/types.ts`)
+### 8.3 TypeScript types (`core/types.ts`)
 
 ```ts
 export type EntityId = string;
@@ -239,7 +327,7 @@ export interface Puzzle {
 }
 ```
 
-### 8.3 Build-time validation (`scripts/build-graph.ts`)
+### 8.4 Build-time validation (`scripts/build-graph.ts`)
 
 The build **fails** if any of these is true:
 - Duplicate entity IDs or relationship IDs.
@@ -256,7 +344,7 @@ It **warns** (report only) when:
 
 Output: `public/graph.json` (compact entities and expanded directed edges) with `dataVersion = sha256(contents).slice(0,8)`.
 
-### 8.4 In-memory graph (`core/graph.ts`)
+### 8.5 In-memory graph (`core/graph.ts`)
 
 ```ts
 class Graph {
@@ -291,13 +379,13 @@ distancesFrom(g, start): Map<EntityId, number>   // one BFS, used for hints
 ```ts
 type StepResult =
   | { ok: true;  edge: Edge }
-  | { ok: false; reason: 'NO_RELATIONSHIP' | 'ALREADY_IN_PATH' | 'MAX_STEPS' | 'UNKNOWN_ENTITY' };
+  | { ok: false; reason: 'NO_RELATIONSHIP' | 'ALREADY_IN_PATH' | 'UNKNOWN_ENTITY' };
 
 validateStep(g, path: EntityId[], candidate: EntityId): StepResult
 validatePath(g, puzzle, path): { valid: boolean; edges: Edge[]; error?: string }
 ```
 
-`validateStep` checks, in order: the entity exists → it isn't already in the path → the step limit isn't hit → `g.getEdge(last(path), candidate)` exists.
+`validateStep` checks, in order: the entity exists → it isn't already in the path → `g.getEdge(last(path), candidate)` exists.
 `validatePath` is the full re-check used on completion and (in SQL form) on the server.
 
 ### 9.3 Scoring (`core/scoring.ts`)
@@ -306,18 +394,34 @@ The formula is kept simple and readable on purpose:
 
 ```
 extraSteps = stepsUsed − optimalLength            (≥ 0)
+longSteps  = stepsUsed − 6                         (≥ 0)   // "six degrees" threshold
 
-base       = 1000
-stepPenalty  = 150 × extraSteps
-hintPenalty  = 100 × hintsUsed
-strikePenalty=  50 × strikes
-timeBonus    = round(200 × max(0, 1 − seconds / 300))   // 0 after 5 min
+base          = 1000
+stepPenalty   = 150 × extraSteps
+lengthPenalty = 100 × longSteps                   // extra cost for very long paths
+hintPenalty   = 100 × hintsUsed
+strikePenalty =  50 × strikes
+timeBonus     = round(200 × max(0, 1 − seconds / 300))   // 0 after 5 min
 
-score = max(0, base − stepPenalty − hintPenalty − strikePenalty) + timeBonus
+score   = max(100, base − stepPenalty − lengthPenalty − hintPenalty − strikePenalty) + timeBonus
 perfect = (extraSteps === 0)   → "Optimal!" badge
 ```
 
-Examples: an optimal path in 60 s with no hints → **1160**. One extra step, one strike, 2 minutes → **920**.
+There's **no maximum path length**. Finishing always earns at least 100 points, so completing a long path still beats giving up (which scores 0).
+
+How path length affects the score for a puzzle whose optimal is 3 (no hints or strikes, before the time bonus):
+
+| Connections used | Step penalty | Length penalty | Score |
+|---|---|---|---|
+| 3 (optimal) | 0 | 0 | **1000** ⭐ |
+| 4 | 150 | 0 | **850** |
+| 5 | 300 | 0 | **700** |
+| 6 | 450 | 0 | **550** |
+| 7 | 600 | 100 | **300** |
+| 8 | 750 | 200 | **100** (floor) |
+| 12 | … | … | **100** (floor) |
+
+Examples with time: an optimal path in 60 s with no hints → **1160**. One extra step, one strike, 2 minutes → **920**.
 All constants sit in one `SCORING` object, so tuning them is a one-line change.
 
 ### 9.4 Puzzle selection (`core/puzzles.ts`)
@@ -490,10 +594,10 @@ create index on daily_results (puzzle_date, score desc, time_ms asc);
 |---|---|
 | BFS | direct neighbour (1); multi-hop; start = end (0); **disconnected → null**; respects edge direction; deterministic tie-break |
 | Relationship check | existing edge ok; reverse of a one-way edge rejected; reverse of a bidirectional edge ok with reverse wording |
-| Path validation | valid path; wrong start/end; broken link mid-path; repeated node; over max length |
+| Path validation | valid path; wrong start/end; broken link mid-path; repeated node; long paths still valid |
 | Game reducer | add valid/invalid node; strike counting; 5th strike → failed; undo; reaching destination → completed; actions ignored after completion |
-| Scoring | optimal; extra steps; hints; time bonus edges (0 s, 300 s, >300 s); never negative |
-| Puzzles | same date → same puzzle; different seeds → different pairs; difficulty bands respected; hub nodes never chosen |
+| Scoring | optimal; extra steps; >6-step length penalty; 100-point floor; hints; time bonus edges (0 s, 300 s, >300 s); never negative |
+| Puzzles | same date → same puzzle; schedule is append-only; no pair repeats in 365 days; different seeds → different pairs; difficulty bands respected; hub nodes never chosen |
 | Data | build script rejects dangling refs, duplicates, missing explanations |
 
 **CI (GitHub Actions, free):** on every push, run `typecheck → lint → test → build-graph`. A broken dataset can't be deployed.
@@ -504,26 +608,32 @@ create index on daily_results (puzzle_date, score desc, time_ms asc);
 - **Target:** ~150 entities, ~350 relationships, 7 categories.
 - **Theme clusters** that are densely connected inside and bridged to each other: Football, Hollywood, Space, Music, Tech companies, World geography, History.
 - Every entity has **≥ 3 connections**, and at least 30 "bridge" entities connect two or more clusters (e.g. Portugal, ESA, Elon Musk, Olympics).
-- Facts are hand-curated, and each has a reference link. No AI-generated edges without human review.
+- Facts come from **Wikidata** (§8.1) plus a small `manual.json` for fun links. Every link has a reference and is reviewed in a pull request once, when it's first imported. No AI-generated edges.
 - `graph-report.ts` prints degree distribution and cluster bridges, so gaps are easy to spot.
 
 ## 15. Build order (Phase 1 checklist)
 
 1. Scaffold Vite + React + TS + Tailwind + Vitest + ESLint.
 2. `core/types.ts`, `graph.ts`, `bfs.ts`, `validation.ts` with tests.
-3. A small seed dataset (~40 entities) and `build-graph.ts`.
-4. `game.ts` reducer with tests.
-5. Game screen: cards, search box, simple path list, completion screen.
-6. **Playtest:** is it fun? Tune the dataset before adding polish.
+3. A small seed dataset (~40 entities, typed by hand in `manual.json`) and `build-graph.ts`.
+4. `import-wikidata.ts` to grow to ~150 entities.
+5. `game.ts` reducer with tests.
+6. Game screen: cards, search box, simple path list, completion screen.
+7. **Playtest:** is it fun? Tune the dataset before adding polish.
 
 Phases 2–5 follow the brief. Each phase ends with a deploy and a playtest.
 
 ---
 
-## 16. Decisions needed from you
+## 16. Decisions
 
-1. **G2/G3**: Do you agree that search shows *all* entities and wrong guesses cost a strike? (This is the biggest decision for how the game feels.)
-2. **G4**: Should the daily puzzle end after 5 strikes, or have no fail state?
-3. **Hosting:** Is Cloudflare Pages OK (recommended), or would you prefer Vercel?
-4. **Scoring constants** in §9.3: are they fine as a starting point?
-5. **Dataset themes** in §14: any clusters you want to add or drop?
+**Confirmed in review:**
+- Search shows all entities, and a wrong guess costs a strike (G2/G3).
+- The daily puzzle ends after 5 strikes. Endless mode has no fail state (G4).
+- Hosting on Cloudflare Pages.
+- The scoring constants in §9.3 are the starting point.
+- No step limit: longer paths lose more points, with extra cost after 6 connections (G12).
+
+**Still open:**
+1. **Dataset themes** in §14: any clusters you want to add or drop?
+2. **Wikidata as the main data source** (§8.1): OK?
