@@ -15,12 +15,36 @@ The design (HLD + LLD) is in [`docs/DESIGN.md`](docs/DESIGN.md).
 
 Not yet: hints, animations polish, live Wikidata checking (Phase 2), saved progress and sharing (Phase 3), leaderboards (Phase 4).
 
-## Run it
+## Install and play locally
+
+**You need:** [Node.js](https://nodejs.org) 22 or newer (`node -v` to check; npm comes with it) and Git.
 
 ```bash
+# 1. Get the code
+git clone https://github.com/SarathChembali/Six-Degrees.git
+cd Six-Degrees
+
+# 2. Install dependencies (first time only, about a minute)
 npm install
-npm run dev        # builds public/graph.json from data/, then starts Vite
+
+# 3. Start the game
+npm run dev
 ```
+
+Then open **http://localhost:5173** in your browser. Stop the server with `Ctrl+C`.
+
+So after the first setup, yes, it's just `npm run dev`. That command also rebuilds the game data from `data/` each time, so edits to the dataset show up on restart.
+
+To try the production build instead: `npm run build && npm run preview`, then open http://localhost:4173.
+
+## How to play
+
+1. Pick **Play today's puzzle** or an **Endless** difficulty.
+2. You get a **Start** and a **Destination**. Type the name of something *directly* related to where you are now, then press **Enter** (or click it).
+3. A valid link is added to your chain with a sentence explaining why it's valid. A wrong one costs a **strike** (5 strikes ends the daily puzzle).
+4. Keep going until you reach the destination. Fewer links than or equal to **par** and a quick time mean a higher score.
+
+Use **Undo** to remove your last link, and **Give up** to see the par path.
 
 ## Commands
 
