@@ -80,6 +80,12 @@ export const ALLOWED_PROPERTIES: Readonly<Record<string, PropertyRule>> = {
 
 export const ALLOWED_PROPERTY_IDS: readonly string[] = Object.keys(ALLOWED_PROPERTIES);
 
+/** How an entity reads inside a sentence: "the United Kingdom", "Zeus". */
+export function phrase(entity: { name: string; the?: boolean }): string {
+  return entity.the ? `the ${entity.name}` : entity.name;
+}
+
+/** Builds the explanation sentence. Pass names already run through phrase(); the sentence is capitalised. */
 export function explain(
   propertyId: string,
   direction: 'forward' | 'reverse',
@@ -91,6 +97,10 @@ export function explain(
   const template = direction === 'forward' ? rule.forward : rule.reverse;
   return {
     type: direction === 'forward' ? rule.type : rule.reverseType,
-    explanation: template.replaceAll('{s}', subjectName).replaceAll('{o}', objectName),
+    explanation: capitalise(template.replaceAll('{s}', subjectName).replaceAll('{o}', objectName)),
   };
+}
+
+function capitalise(text: string): string {
+  return text.charAt(0).toUpperCase() + text.slice(1);
 }

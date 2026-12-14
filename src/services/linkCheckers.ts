@@ -59,7 +59,7 @@ export class WikidataChecker implements LinkChecker {
 
     // The Wikidata statement's subject and object, which may run opposite to the player's move.
     const [subject, object] = best.direction === 'forward' ? [from, to] : [to, from];
-    const text = explain(best.property, best.direction, this.directory.name(subject), this.directory.name(object))!;
+    const text = explain(best.property, best.direction, this.directory.phrase(subject), this.directory.phrase(object))!;
     return {
       ok: true,
       edge: {

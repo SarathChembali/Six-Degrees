@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { EntityDirectory } from '../../src/core/directory';
 import { buildGraphData } from '../../src/core/dataset';
 import { Graph } from '../../src/core/graph';
-import { ALLOWED_PROPERTY_IDS, explain } from '../../src/core/wikidataRules';
+import { ALLOWED_PROPERTY_IDS, explain, phrase } from '../../src/core/wikidataRules';
 import { WikidataChecker } from '../../src/services/linkCheckers';
 import { WikidataClient, linkQuery, parseLinks } from '../../src/services/wikidataClient';
 import multiple from '../fixtures/wikidata/sparql-multiple.json';
@@ -158,5 +158,16 @@ describe('WikidataChecker', () => {
     const { directory } = setup(fakeFetch(empty));
     directory.add({ id: RONALDO, name: 'Somebody else', aliases: [], category: 'other', description: '', hub: false });
     expect(directory.name(RONALDO)).toBe('Cristiano Ronaldo');
+  });
+});
+
+describe('sentence phrasing', () => {
+  it('adds "the" where an entity needs it and capitalises the sentence', () => {
+    expect(explain('P27', 'forward', 'David Beckham', phrase({ name: 'United Kingdom', the: true }))!.explanation).toBe(
+      'David Beckham is a citizen of the United Kingdom.',
+    );
+    expect(explain('P27', 'reverse', 'David Beckham', phrase({ name: 'United Kingdom', the: true }))!.explanation).toBe(
+      'The United Kingdom is the home country of David Beckham.',
+    );
   });
 });

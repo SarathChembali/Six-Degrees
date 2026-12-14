@@ -15,7 +15,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { DatasetInput, EntityInput } from '../src/core/types';
-import { ALLOWED_PROPERTY_IDS } from '../src/core/wikidataRules';
+import { ALLOWED_PROPERTY_IDS, phrase } from '../src/core/wikidataRules';
 import { pickBest, toRelationships, type Fact, type SearchHit, type Seed } from './importLib';
 
 const DATA = resolve(import.meta.dirname, '../data');
@@ -50,7 +50,11 @@ async function candidatesByLabel(names: string[]): Promise<Map<string, SearchHit
   const out = new Map<string, SearchHit[]>();
   for (let i = 0; i < names.length; i += 40) {
     const batch = names.slice(i, i + 40);
-    const values = batch.flatMap((n) => [`${sparqlString(n)}@en`, `${sparqlString(n)}@mul`]).join(' ');
+    // Common nouns are lowercase on Wikidata ("lion", "pizza"), so try both spellings.
+    const spellings = (n: string) => [...new Set([n, n.charAt(0).toLowerCase() + n.slice(1)])];
+    const values = batch
+      .flatMap((n) => spellings(n).flatMap((v) => [`${sparqlString(v)}@en`, `${sparqlString(v)}@mul`]))
+      .join(' ');
     const query = `SELECT ?name ?item ?desc ?links WHERE {
       VALUES ?name { ${values} }
       ?item rdfs:label ?name ; wikibase:sitelinks ?links .
@@ -59,11 +63,12 @@ async function candidatesByLabel(names: string[]): Promise<Map<string, SearchHit
     type B = Record<string, { value: string }>;
     const json = await getJson<{ results: { bindings: B[] } }>(`${SPARQL}?format=json&query=${encodeURIComponent(query)}`);
     for (const b of json.results.bindings) {
-      const name = b.name!.value;
+      const label = b.name!.value;
+      const name = batch.find((n) => n.toLowerCase() === label.toLowerCase()) ?? label;
       const id = b.item!.value.split('/').pop()!;
       const hits = out.get(name) ?? [];
       if (!hits.some((h) => h.id === id)) {
-        hits.push({ id, label: name, description: b.desc?.value ?? '', sitelinks: Number(b.links!.value) });
+        hits.push({ id, label, description: b.desc?.value ?? '', sitelinks: Number(b.links!.value) });
       }
       out.set(name, hits);
     }
@@ -84,8 +89,10 @@ async function resolveSeeds(seeds: Seed[]): Promise<string[]> {
   const byLabel = await candidatesByLabel([...new Set(pending.map((s) => s.name))]);
   for (const seed of pending) {
     let hits = byLabel.get(seed.name) ?? [];
-    if (hits.length === 0) {
-      hits = await searchByName(seed.name); // fallback for names that aren't an exact label
+    // Fall back to Wikidata's own (fuzzier) search when there's no exact label, or the hint matched nothing.
+    if (hits.length === 0 || (seed.hint && !pickBest(seed, hits).confident)) {
+      const found = await searchByName(seed.name);
+      hits = [...hits, ...found.filter((f) => !hits.some((h) => h.id === f.id))];
       await sleep(300);
     }
     const { hit, confident } = pickBest(seed, hits);
@@ -166,8 +173,9 @@ const allIds = [...new Set([...manualIds, ...seedById.keys()])].sort();
 
 console.log(`Fetching labels for ${seedById.size} seeds…`);
 const labels = await fetchLabels([...seedById.keys()]);
-const names = new Map<string, string>(manual.entities.map((e) => [e.id, e.name]));
-for (const [id, seed] of seedById) if (!names.has(id)) names.set(id, seed.name);
+// Names as they read in sentences ("the United Kingdom"), used for generated explanations.
+const names = new Map<string, string>(manual.entities.map((e) => [e.id, phrase(e)]));
+for (const [id, seed] of seedById) if (!names.has(id)) names.set(id, phrase(seed));
 
 console.log(`Fetching approved facts between ${allIds.length} entities…`);
 const facts = await fetchFacts(allIds);
@@ -187,6 +195,7 @@ const entities: EntityInput[] = [...seedById.values()]
       category: s.category,
       description: l?.description ? l.description.charAt(0).toUpperCase() + l.description.slice(1) : '',
       ...(s.hub ? { hub: true } : {}),
+      ...(s.the ? { the: true } : {}),
     };
   });
 const relationships = toRelationships(facts, names);

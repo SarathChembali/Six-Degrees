@@ -24,6 +24,8 @@ export interface Entity {
   image?: string;
   /** Hubs (e.g. "United States") are valid steps but never puzzle endpoints. */
   hub: boolean;
+  /** Takes "the" in a sentence ("the United Kingdom", "the Moon"). */
+  the?: boolean;
 }
 
 /** One DIRECTED edge, after bidirectional relationships have been expanded. */
@@ -59,6 +61,7 @@ export interface EntityInput {
   description: string;
   image?: string;
   hub?: boolean;
+  the?: boolean;
 }
 
 export interface DatasetInput {

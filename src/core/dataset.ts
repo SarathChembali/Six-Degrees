@@ -32,6 +32,7 @@ export function buildGraphData(input: DatasetInput): BuildResult {
       description: e.description,
       ...(e.image ? { image: e.image } : {}),
       hub: e.hub ?? false,
+      ...(e.the ? { the: true } : {}),
     });
   }
 
@@ -89,7 +90,7 @@ function connectivityWarnings(g: Graph): string[] {
   const degree = new Map<string, number>();
   for (const e of g.allEntities()) degree.set(e.id, g.neighbours(e.id).length);
   for (const [id, d] of degree) {
-    if (d < 2) warnings.push(`${g.getEntity(id)!.name} (${id}) has only ${d} outgoing connection(s)`);
+    if (d === 0) warnings.push(`${g.getEntity(id)!.name} (${id}) has no connections`);
   }
 
   // Largest group of mutually reachable entities (edges are mostly bidirectional, so BFS reach is a good proxy).

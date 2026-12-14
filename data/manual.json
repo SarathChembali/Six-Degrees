@@ -84,7 +84,8 @@
         "World Cup"
       ],
       "category": "event",
-      "description": "International football tournament"
+      "description": "International football tournament",
+      "the": true
     },
     {
       "id": "Q5389",
@@ -93,7 +94,8 @@
         "Olympics"
       ],
       "category": "event",
-      "description": "International multi-sport event"
+      "description": "International multi-sport event",
+      "the": true
     },
     {
       "id": "Q45",
@@ -160,7 +162,8 @@
       ],
       "category": "place",
       "description": "Country in north-western Europe",
-      "hub": true
+      "hub": true,
+      "the": true
     },
     {
       "id": "Q30",
@@ -172,7 +175,8 @@
       ],
       "category": "place",
       "description": "Country in North America",
-      "hub": true
+      "hub": true,
+      "the": true
     },
     {
       "id": "Q2807",
@@ -230,14 +234,16 @@
       "name": "Eiffel Tower",
       "aliases": [],
       "category": "place",
-      "description": "Iron tower in Paris"
+      "description": "Iron tower in Paris",
+      "the": true
     },
     {
       "id": "Q9202",
       "name": "Statue of Liberty",
       "aliases": [],
       "category": "place",
-      "description": "Monument in New York Harbor"
+      "description": "Monument in New York Harbor",
+      "the": true
     },
     {
       "id": "Q19675",
@@ -246,7 +252,8 @@
         "Louvre Museum"
       ],
       "category": "organization",
-      "description": "Art museum in Paris"
+      "description": "Art museum in Paris",
+      "the": true
     },
     {
       "id": "Q12418",
@@ -255,7 +262,8 @@
         "La Gioconda"
       ],
       "category": "creative_work",
-      "description": "Painting by Leonardo da Vinci"
+      "description": "Painting by Leonardo da Vinci",
+      "the": true
     },
     {
       "id": "Q762",
@@ -283,7 +291,8 @@
         "The Moon"
       ],
       "category": "concept",
-      "description": "Earth's natural satellite"
+      "description": "Earth's natural satellite",
+      "the": true
     },
     {
       "id": "Q2",
@@ -298,7 +307,8 @@
       "name": "Sun",
       "aliases": [],
       "category": "concept",
-      "description": "Star at the centre of the Solar System"
+      "description": "Star at the centre of the Solar System",
+      "the": true
     },
     {
       "id": "Q111",
@@ -321,7 +331,8 @@
         "ESA"
       ],
       "category": "organization",
-      "description": "Intergovernmental space agency of Europe"
+      "description": "Intergovernmental space agency of Europe",
+      "the": true
     },
     {
       "id": "Q1615",
@@ -442,7 +453,8 @@
         "Nobel"
       ],
       "category": "event",
-      "description": "International awards for science, literature and peace"
+      "description": "International awards for science, literature and peace",
+      "the": true
     },
     {
       "id": "Q8016",
@@ -495,7 +507,8 @@
         "Best Actor Oscar"
       ],
       "category": "event",
-      "description": "Film award"
+      "description": "Film award",
+      "the": true
     },
     {
       "id": "Q2831",

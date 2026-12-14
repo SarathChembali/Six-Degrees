@@ -55,8 +55,7 @@
   {
    "name": "Perseus",
    "category": "mythology",
-   "hint": "Greek hero",
-   "qid": "Q130832"
+   "hint": "Greek hero"
   },
   {
    "name": "Prometheus",
@@ -150,7 +149,8 @@
   {
    "name": "Trojan War",
    "category": "mythology",
-   "qid": "Q42937"
+   "qid": "Q42937",
+   "the": true
   },
   {
    "name": "Mount Olympus",
@@ -160,8 +160,7 @@
   {
    "name": "Pegasus",
    "category": "mythology",
-   "hint": "winged horse",
-   "qid": "Q8864"
+   "hint": "mythological winged horse"
   },
   {
    "name": "Minotaur",
@@ -207,22 +206,26 @@
   {
    "name": "International Space Station",
    "category": "concept",
-   "qid": "Q25271"
+   "qid": "Q25271",
+   "the": true
   },
   {
    "name": "Hubble Space Telescope",
    "category": "concept",
-   "qid": "Q2513"
+   "qid": "Q2513",
+   "the": true
   },
   {
    "name": "James Webb Space Telescope",
    "category": "concept",
-   "qid": "Q186447"
+   "qid": "Q186447",
+   "the": true
   },
   {
    "name": "Milky Way",
    "category": "concept",
-   "qid": "Q321"
+   "qid": "Q321",
+   "the": true
   },
   {
    "name": "Halley's Comet",
@@ -232,30 +235,30 @@
   {
    "name": "Theory of relativity",
    "category": "concept",
-   "qid": "Q43514"
+   "qid": "Q43514",
+   "the": true
   },
   {
    "name": "Penicillin",
    "category": "concept",
-   "hint": "antibiotic",
-   "qid": "Q96398751"
+   "hint": "antibiotic"
   },
   {
    "name": "DNA",
    "category": "concept",
-   "hint": "molecule",
-   "qid": "Q223970"
+   "hint": "molecule"
   },
   {
    "name": "Telephone",
    "category": "concept",
-   "qid": "Q188770"
+   "qid": "Q188770",
+   "the": true
   },
   {
    "name": "Incandescent light bulb",
    "category": "concept",
    "hint": "electric light",
-   "qid": "Q47616"
+   "the": true
   },
   {
    "name": "Apollo 11",
@@ -275,12 +278,14 @@
   {
    "name": "French Revolution",
    "category": "event",
-   "qid": "Q6534"
+   "qid": "Q6534",
+   "the": true
   },
   {
    "name": "Wimbledon Championships",
    "category": "event",
-   "qid": "Q41520"
+   "qid": "Q41520",
+   "the": true
   },
   {
    "name": "Formula One",
@@ -290,17 +295,20 @@
   {
    "name": "Grammy Award",
    "category": "event",
-   "qid": "Q41254"
+   "qid": "Q41254",
+   "the": true
   },
   {
    "name": "Eurovision Song Contest",
    "category": "event",
-   "qid": "Q276"
+   "qid": "Q276",
+   "the": true
   },
   {
    "name": "Academy Awards",
    "category": "event",
-   "qid": "Q19020"
+   "qid": "Q19020",
+   "the": true
   },
   {
    "name": "Yuri Gagarin",
@@ -652,8 +660,7 @@
   {
    "name": "Queen Victoria",
    "category": "person",
-   "hint": "monarch",
-   "qid": "Q235199"
+   "hint": "Queen of the United Kingdom"
   },
   {
    "name": "Elizabeth II",
@@ -714,12 +721,14 @@
   {
    "name": "Iliad",
    "category": "creative_work",
-   "qid": "Q8275"
+   "qid": "Q8275",
+   "the": true
   },
   {
    "name": "Odyssey",
    "category": "creative_work",
-   "qid": "Q35160"
+   "qid": "Q35160",
+   "the": true
   },
   {
    "name": "Nineteen Eighty-Four",
@@ -768,7 +777,8 @@
   {
    "name": "Sistine Chapel ceiling",
    "category": "creative_work",
-   "qid": "Q844675"
+   "qid": "Q844675",
+   "the": true
   },
   {
    "name": "Batman",
@@ -914,8 +924,7 @@
   {
    "name": "Sony",
    "category": "organization",
-   "hint": "Japanese conglomerate",
-   "qid": "Q6014034"
+   "hint": "Japanese multinational conglomerate"
   },
   {
    "name": "Samsung Electronics",
@@ -930,18 +939,19 @@
   {
    "name": "Rijksmuseum",
    "category": "organization",
-   "qid": "Q190804"
+   "qid": "Q190804",
+   "the": true
   },
   {
    "name": "Museum of Modern Art",
    "category": "organization",
-   "qid": "Q188740"
+   "qid": "Q188740",
+   "the": true
   },
   {
    "name": "Coca-Cola",
    "category": "organization",
-   "hint": "company",
-   "qid": "Q2813"
+   "hint": "soft drink"
   },
   {
    "name": "McDonald's",
@@ -1017,7 +1027,8 @@
   {
    "name": "Great Wall of China",
    "category": "place",
-   "qid": "Q12501"
+   "qid": "Q12501",
+   "the": true
   },
   {
    "name": "India",
@@ -1027,7 +1038,8 @@
   {
    "name": "Taj Mahal",
    "category": "place",
-   "qid": "Q9141"
+   "qid": "Q9141",
+   "the": true
   },
   {
    "name": "Egypt",
@@ -1037,7 +1049,8 @@
   {
    "name": "Giza pyramid complex",
    "category": "place",
-   "qid": "Q12508"
+   "qid": "Q12508",
+   "the": true
   },
   {
    "name": "Greece",
@@ -1072,7 +1085,8 @@
   {
    "name": "Sydney Opera House",
    "category": "place",
-   "qid": "Q45178"
+   "qid": "Q45178",
+   "the": true
   },
   {
    "name": "Canada",
@@ -1102,7 +1116,8 @@
   {
    "name": "Colosseum",
    "category": "place",
-   "qid": "Q10285"
+   "qid": "Q10285",
+   "the": true
   },
   {
    "name": "Vatican City",
@@ -1117,7 +1132,8 @@
   {
    "name": "Empire State Building",
    "category": "place",
-   "qid": "Q9188"
+   "qid": "Q9188",
+   "the": true
   },
   {
    "name": "Mount Everest",
@@ -1132,7 +1148,8 @@
   {
    "name": "Netherlands",
    "category": "place",
-   "qid": "Q55"
+   "qid": "Q55",
+   "the": true
   },
   {
    "name": "Amsterdam",
@@ -1187,7 +1204,8 @@
   {
    "name": "Roman Empire",
    "category": "place",
-   "qid": "Q2277"
+   "qid": "Q2277",
+   "the": true
   },
   {
    "name": "Chicago",
@@ -1202,37 +1220,32 @@
   {
    "name": "Pizza",
    "category": "concept",
-   "hint": "Italian dish",
-   "qid": "Q3905956"
+   "hint": "Italian dish"
   },
   {
    "name": "Sushi",
    "category": "concept",
-   "hint": "Japanese dish",
-   "qid": "Q538058"
+   "hint": "Japanese dish"
   },
   {
    "name": "Chocolate",
    "category": "concept",
-   "hint": "food made from cocoa",
-   "qid": "Q5103592"
+   "hint": "food made from cocoa"
   },
   {
    "name": "Coffee",
    "category": "concept",
-   "qid": "Q442470"
+   "hint": "brewed drink"
   },
   {
    "name": "Tea",
    "category": "concept",
-   "hint": "beverage",
-   "qid": "Q3243556"
+   "hint": "beverage"
   },
   {
    "name": "Lion",
    "category": "concept",
-   "hint": "species",
-   "qid": "Q23013699"
+   "hint": "species of big cat"
   },
   {
    "name": "Giant panda",
@@ -1247,8 +1260,7 @@
   {
    "name": "Kangaroo",
    "category": "concept",
-   "hint": "marsupial",
-   "qid": "Q242156"
+   "hint": "marsupial"
   },
   {
    "name": "iPhone",
@@ -1271,7 +1283,45 @@
    "name": "Soviet Union",
    "category": "place",
    "hint": "state",
-   "qid": "Q15180"
+   "qid": "Q15180",
+   "the": true
+  },
+  {
+   "name": "Kingdom of England",
+   "category": "place",
+   "hint": "kingdom"
+  },
+  {
+   "name": "Ancient Egypt",
+   "category": "place",
+   "hint": "civilization"
+  },
+  {
+   "name": "Ancient Greece",
+   "category": "place",
+   "hint": "civilization"
+  },
+  {
+   "name": "Ancient Rome",
+   "category": "place",
+   "hint": "civilization"
+  },
+  {
+   "name": "Mongol Empire",
+   "category": "place",
+   "hint": "empire",
+   "the": true
+  },
+  {
+   "name": "Kingdom of Great Britain",
+   "category": "place",
+   "hint": "state"
+  },
+  {
+   "name": "Spanish Empire",
+   "category": "place",
+   "hint": "empire",
+   "the": true
   }
  ]
 }

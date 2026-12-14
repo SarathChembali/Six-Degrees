@@ -7,6 +7,7 @@ export interface Seed {
   hint?: string;
   qid?: string;
   hub?: boolean;
+  the?: boolean;
 }
 
 export interface Fact {
