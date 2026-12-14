@@ -3,1003 +3,1244 @@
  "seeds": [
   {
    "name": "Zeus",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q34201"
   },
   {
    "name": "Hera",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q38012"
   },
   {
    "name": "Poseidon",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q41127"
   },
   {
    "name": "Athena",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q37122"
   },
   {
    "name": "Apollo",
    "category": "mythology",
-   "hint": "Greek god"
+   "hint": "Greek god",
+   "qid": "Q37340"
   },
   {
    "name": "Hades",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q41410"
   },
   {
    "name": "Heracles",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q122248"
   },
   {
    "name": "Achilles",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q41746"
   },
   {
    "name": "Odysseus",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q47231"
   },
   {
    "name": "Medusa",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q160730"
   },
   {
    "name": "Perseus",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q10511"
   },
   {
    "name": "Prometheus",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q83160"
   },
   {
    "name": "Aphrodite",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q35500"
   },
   {
    "name": "Ares",
    "category": "mythology",
-   "hint": "Greek god"
+   "hint": "Greek god",
+   "qid": "Q40901"
   },
   {
    "name": "Hermes",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q41484"
   },
   {
    "name": "Thor",
    "category": "mythology",
-   "hint": "Norse god"
+   "hint": "Norse god",
+   "qid": "Q42952"
   },
   {
    "name": "Odin",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q43610"
   },
   {
    "name": "Loki",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q133147"
   },
   {
    "name": "Ra",
    "category": "mythology",
-   "hint": "Egyptian god"
+   "hint": "Egyptian god",
+   "qid": "Q1252904"
   },
   {
    "name": "Osiris",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q46491"
   },
   {
    "name": "Anubis",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q47534"
   },
   {
    "name": "Isis",
    "category": "mythology",
-   "hint": "goddess"
+   "hint": "goddess",
+   "qid": "Q79876"
   },
   {
    "name": "Jupiter",
    "category": "mythology",
-   "hint": "Roman god"
+   "hint": "Roman god",
+   "qid": "Q4649"
   },
   {
    "name": "Mars",
    "category": "mythology",
-   "hint": "Roman god"
+   "hint": "Roman god",
+   "qid": "Q112"
   },
   {
    "name": "Venus",
    "category": "mythology",
-   "hint": "Roman goddess"
+   "hint": "Roman goddess",
+   "qid": "Q47652"
   },
   {
    "name": "Neptune",
    "category": "mythology",
-   "hint": "Roman god"
+   "hint": "Roman god",
+   "qid": "Q3954"
   },
   {
    "name": "Mercury",
    "category": "mythology",
-   "hint": "Roman god"
+   "hint": "Roman god",
+   "qid": "Q1150"
   },
   {
    "name": "Trojan War",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q42937"
   },
   {
    "name": "Mount Olympus",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q80344"
   },
   {
    "name": "Pegasus",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q8864"
   },
   {
    "name": "Minotaur",
-   "category": "mythology"
+   "category": "mythology",
+   "qid": "Q129866"
   },
   {
    "name": "Jupiter",
    "category": "concept",
-   "hint": "planet"
+   "hint": "planet",
+   "qid": "Q319"
   },
   {
    "name": "Venus",
    "category": "concept",
-   "hint": "planet"
+   "hint": "planet",
+   "qid": "Q313"
   },
   {
    "name": "Saturn",
    "category": "concept",
-   "hint": "planet"
+   "hint": "planet",
+   "qid": "Q193"
   },
   {
    "name": "Neptune",
    "category": "concept",
-   "hint": "planet"
+   "hint": "planet",
+   "qid": "Q332"
   },
   {
    "name": "Mercury",
    "category": "concept",
-   "hint": "planet"
+   "hint": "planet",
+   "qid": "Q308"
   },
   {
    "name": "Pluto",
    "category": "concept",
-   "hint": "dwarf planet"
+   "hint": "dwarf planet",
+   "qid": "Q339"
   },
   {
    "name": "International Space Station",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q25271"
   },
   {
    "name": "Hubble Space Telescope",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q2513"
   },
   {
    "name": "James Webb Space Telescope",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q186447"
   },
   {
    "name": "Milky Way",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q321"
   },
   {
    "name": "Halley's Comet",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q23054"
   },
   {
    "name": "Theory of relativity",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q43514"
   },
   {
    "name": "Penicillin",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q96398751"
   },
   {
    "name": "DNA",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q223970"
   },
   {
    "name": "Telephone",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q188770"
   },
   {
    "name": "Incandescent light bulb",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q47616"
   },
   {
    "name": "Apollo 11",
-   "category": "event"
+   "category": "event",
+   "qid": "Q43653"
   },
   {
    "name": "World War I",
-   "category": "event"
+   "category": "event",
+   "qid": "Q361"
   },
   {
    "name": "World War II",
-   "category": "event"
+   "category": "event",
+   "qid": "Q362"
   },
   {
    "name": "French Revolution",
-   "category": "event"
+   "category": "event",
+   "qid": "Q6534"
   },
   {
    "name": "Wimbledon Championships",
-   "category": "event"
+   "category": "event",
+   "qid": "Q41520"
   },
   {
    "name": "Formula One",
-   "category": "event"
+   "category": "event",
+   "qid": "Q1968"
   },
   {
    "name": "Grammy Award",
-   "category": "event"
+   "category": "event",
+   "qid": "Q41254"
   },
   {
    "name": "Eurovision Song Contest",
-   "category": "event"
+   "category": "event",
+   "qid": "Q276"
   },
   {
    "name": "Academy Awards",
-   "category": "event"
+   "category": "event",
+   "qid": "Q19020"
   },
   {
    "name": "Yuri Gagarin",
-   "category": "person"
+   "category": "person",
+   "qid": "Q7327"
   },
   {
    "name": "Buzz Aldrin",
-   "category": "person"
+   "category": "person",
+   "qid": "Q2252"
   },
   {
    "name": "Galileo Galilei",
-   "category": "person"
+   "category": "person",
+   "qid": "Q307"
   },
   {
    "name": "William Shakespeare",
-   "category": "person"
+   "category": "person",
+   "qid": "Q692"
   },
   {
    "name": "J. R. R. Tolkien",
-   "category": "person"
+   "category": "person",
+   "qid": "Q892"
   },
   {
    "name": "J. K. Rowling",
-   "category": "person"
+   "category": "person",
+   "qid": "Q34660"
   },
   {
    "name": "Homer",
    "category": "person",
-   "hint": "Greek poet"
+   "hint": "Greek poet",
+   "qid": "Q6691"
   },
   {
    "name": "Charles Dickens",
-   "category": "person"
+   "category": "person",
+   "qid": "Q5686"
   },
   {
    "name": "George Orwell",
-   "category": "person"
+   "category": "person",
+   "qid": "Q3335"
   },
   {
    "name": "Jane Austen",
-   "category": "person"
+   "category": "person",
+   "qid": "Q36322"
   },
   {
    "name": "Arthur Conan Doyle",
-   "category": "person"
+   "category": "person",
+   "qid": "Q35610"
   },
   {
    "name": "Mark Twain",
-   "category": "person"
+   "category": "person",
+   "qid": "Q7245"
   },
   {
    "name": "James Cameron",
-   "category": "person"
+   "category": "person",
+   "qid": "Q42574"
   },
   {
    "name": "Christian Bale",
-   "category": "person"
+   "category": "person",
+   "qid": "Q45772"
   },
   {
    "name": "Tom Hanks",
-   "category": "person"
+   "category": "person",
+   "qid": "Q2263"
   },
   {
    "name": "Steven Spielberg",
-   "category": "person"
+   "category": "person",
+   "qid": "Q8877"
   },
   {
    "name": "George Lucas",
-   "category": "person"
+   "category": "person",
+   "qid": "Q38222"
   },
   {
    "name": "Harrison Ford",
-   "category": "person"
+   "category": "person",
+   "qid": "Q81328"
   },
   {
    "name": "Robert Downey Jr.",
-   "category": "person"
+   "category": "person",
+   "qid": "Q165219"
   },
   {
    "name": "Chris Hemsworth",
-   "category": "person"
+   "category": "person",
+   "qid": "Q54314"
   },
   {
    "name": "Brad Pitt",
-   "category": "person"
+   "category": "person",
+   "qid": "Q35332"
   },
   {
    "name": "Angelina Jolie",
-   "category": "person"
+   "category": "person",
+   "qid": "Q13909"
   },
   {
    "name": "Walt Disney",
-   "category": "person"
+   "category": "person",
+   "qid": "Q8704"
   },
   {
    "name": "Freddie Mercury",
-   "category": "person"
+   "category": "person",
+   "qid": "Q15869"
   },
   {
    "name": "Elvis Presley",
-   "category": "person"
+   "category": "person",
+   "qid": "Q303"
   },
   {
    "name": "Madonna",
    "category": "person",
-   "hint": "singer"
+   "hint": "singer",
+   "qid": "Q1744"
   },
   {
    "name": "Beyoncé",
-   "category": "person"
+   "category": "person",
+   "qid": "Q36153"
   },
   {
    "name": "Taylor Swift",
-   "category": "person"
+   "category": "person",
+   "qid": "Q26876"
   },
   {
    "name": "John Lennon",
-   "category": "person"
+   "category": "person",
+   "qid": "Q1203"
   },
   {
    "name": "Paul McCartney",
-   "category": "person"
+   "category": "person",
+   "qid": "Q2599"
   },
   {
    "name": "Ed Sheeran",
-   "category": "person"
+   "category": "person",
+   "qid": "Q47447"
   },
   {
    "name": "Adele",
-   "category": "person"
+   "category": "person",
+   "qid": "Q23215"
   },
   {
    "name": "Bob Marley",
-   "category": "person"
+   "category": "person",
+   "qid": "Q409"
   },
   {
    "name": "Wolfgang Amadeus Mozart",
-   "category": "person"
+   "category": "person",
+   "qid": "Q254"
   },
   {
    "name": "Ludwig van Beethoven",
-   "category": "person"
+   "category": "person",
+   "qid": "Q255"
   },
   {
    "name": "Vincent van Gogh",
-   "category": "person"
+   "category": "person",
+   "qid": "Q5582"
   },
   {
    "name": "Pablo Picasso",
-   "category": "person"
+   "category": "person",
+   "qid": "Q5593"
   },
   {
    "name": "Michelangelo",
-   "category": "person"
+   "category": "person",
+   "qid": "Q5592"
   },
   {
    "name": "Salvador Dalí",
-   "category": "person"
+   "category": "person",
+   "qid": "Q5577"
   },
   {
    "name": "Jeff Bezos",
-   "category": "person"
+   "category": "person",
+   "qid": "Q312556"
   },
   {
    "name": "Larry Page",
-   "category": "person"
+   "category": "person",
+   "qid": "Q4934"
   },
   {
    "name": "Sergey Brin",
-   "category": "person"
+   "category": "person",
+   "qid": "Q92764"
   },
   {
    "name": "Tim Cook",
-   "category": "person"
+   "category": "person",
+   "qid": "Q265852"
   },
   {
    "name": "Alan Turing",
-   "category": "person"
+   "category": "person",
+   "qid": "Q7251"
   },
   {
    "name": "Isaac Newton",
-   "category": "person"
+   "category": "person",
+   "qid": "Q935"
   },
   {
    "name": "Charles Darwin",
-   "category": "person"
+   "category": "person",
+   "qid": "Q1035"
   },
   {
    "name": "Stephen Hawking",
-   "category": "person"
+   "category": "person",
+   "qid": "Q17714"
   },
   {
    "name": "Nikola Tesla",
-   "category": "person"
+   "category": "person",
+   "qid": "Q9036"
   },
   {
    "name": "Thomas Edison",
-   "category": "person"
+   "category": "person",
+   "qid": "Q8743"
   },
   {
    "name": "Alexander Graham Bell",
-   "category": "person"
+   "category": "person",
+   "qid": "Q34286"
   },
   {
    "name": "Alexander Fleming",
-   "category": "person"
+   "category": "person",
+   "qid": "Q37064"
   },
   {
    "name": "Michael Jordan",
-   "category": "person"
+   "category": "person",
+   "qid": "Q41421"
   },
   {
    "name": "LeBron James",
-   "category": "person"
+   "category": "person",
+   "qid": "Q36159"
   },
   {
    "name": "Serena Williams",
-   "category": "person"
+   "category": "person",
+   "qid": "Q11459"
   },
   {
    "name": "Roger Federer",
-   "category": "person"
+   "category": "person",
+   "qid": "Q1426"
   },
   {
    "name": "Rafael Nadal",
-   "category": "person"
+   "category": "person",
+   "qid": "Q10132"
   },
   {
    "name": "Tiger Woods",
-   "category": "person"
+   "category": "person",
+   "qid": "Q10993"
   },
   {
    "name": "Muhammad Ali",
-   "category": "person"
+   "category": "person",
+   "qid": "Q36107"
   },
   {
    "name": "Neymar",
-   "category": "person"
+   "category": "person",
+   "qid": "Q142794"
   },
   {
    "name": "Kylian Mbappé",
-   "category": "person"
+   "category": "person",
+   "qid": "Q21621995"
   },
   {
    "name": "Pelé",
-   "category": "person"
+   "category": "person",
+   "qid": "Q12897"
   },
   {
    "name": "Diego Maradona",
-   "category": "person"
+   "category": "person",
+   "qid": "Q17515"
   },
   {
    "name": "Lewis Hamilton",
-   "category": "person"
+   "category": "person",
+   "qid": "Q9673"
   },
   {
    "name": "Michael Schumacher",
-   "category": "person"
+   "category": "person",
+   "qid": "Q9671"
   },
   {
    "name": "Julius Caesar",
-   "category": "person"
+   "category": "person",
+   "qid": "Q1048"
   },
   {
    "name": "Cleopatra",
-   "category": "person"
+   "category": "person",
+   "qid": "Q635"
   },
   {
    "name": "Alexander the Great",
-   "category": "person"
+   "category": "person",
+   "qid": "Q8409"
   },
   {
    "name": "Abraham Lincoln",
-   "category": "person"
+   "category": "person",
+   "qid": "Q91"
   },
   {
    "name": "George Washington",
-   "category": "person"
+   "category": "person",
+   "qid": "Q23"
   },
   {
    "name": "Queen Victoria",
-   "category": "person"
+   "category": "person",
+   "qid": "Q235199"
   },
   {
    "name": "Elizabeth II",
-   "category": "person"
+   "category": "person",
+   "qid": "Q9682"
   },
   {
    "name": "Mahatma Gandhi",
-   "category": "person"
+   "category": "person",
+   "qid": "Q1001"
   },
   {
    "name": "Nelson Mandela",
-   "category": "person"
+   "category": "person",
+   "qid": "Q8023"
   },
   {
    "name": "Martin Luther King Jr.",
-   "category": "person"
+   "category": "person",
+   "qid": "Q8027"
   },
   {
    "name": "Christopher Columbus",
-   "category": "person"
+   "category": "person",
+   "qid": "Q7322"
   },
   {
    "name": "Genghis Khan",
-   "category": "person"
+   "category": "person",
+   "qid": "Q720"
   },
   {
    "name": "Romeo and Juliet",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q83186"
   },
   {
    "name": "Hamlet",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q41567"
   },
   {
    "name": "The Lord of the Rings",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q15228"
   },
   {
    "name": "The Hobbit",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q74287"
   },
   {
    "name": "Harry Potter",
    "category": "creative_work",
-   "hint": "book series"
+   "hint": "book series",
+   "qid": "Q8337"
   },
   {
    "name": "Iliad",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q8275"
   },
   {
    "name": "Odyssey",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q35160"
   },
   {
    "name": "Nineteen Eighty-Four",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q208460"
   },
   {
    "name": "Pride and Prejudice",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q170583"
   },
   {
    "name": "Sherlock Holmes",
    "category": "creative_work",
-   "hint": "fictional detective"
+   "hint": "fictional detective",
+   "qid": "Q4653"
   },
   {
    "name": "Thriller",
    "category": "creative_work",
-   "hint": "Michael Jackson album"
+   "hint": "Michael Jackson album",
+   "qid": "Q44320"
   },
   {
    "name": "Abbey Road",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q173643"
   },
   {
    "name": "The Starry Night",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q45585"
   },
   {
    "name": "Guernica",
    "category": "creative_work",
-   "hint": "Picasso painting"
+   "hint": "Picasso painting",
+   "qid": "Q175036"
   },
   {
    "name": "The Last Supper",
    "category": "creative_work",
-   "hint": "Leonardo"
+   "hint": "Leonardo",
+   "qid": "Q128910"
   },
   {
    "name": "Sistine Chapel ceiling",
-   "category": "creative_work"
+   "category": "creative_work",
+   "qid": "Q844675"
   },
   {
    "name": "Batman",
    "category": "creative_work",
-   "hint": "superhero"
+   "hint": "superhero",
+   "qid": "Q25442668"
   },
   {
    "name": "Indiana Jones",
    "category": "creative_work",
-   "hint": "franchise"
+   "hint": "franchise",
+   "qid": "Q2562640"
   },
   {
    "name": "Titanic",
    "category": "screen",
-   "hint": "1997 film"
+   "hint": "1997 film",
+   "qid": "Q44578"
   },
   {
    "name": "Avatar",
    "category": "screen",
-   "hint": "2009 film"
+   "hint": "2009 film",
+   "qid": "Q24871"
   },
   {
    "name": "Interstellar",
    "category": "screen",
-   "hint": "film"
+   "hint": "film",
+   "qid": "Q13417189"
   },
   {
    "name": "The Dark Knight",
-   "category": "screen"
+   "category": "screen",
+   "qid": "Q163872"
   },
   {
    "name": "Forrest Gump",
-   "category": "screen"
+   "category": "screen",
+   "qid": "Q134773"
   },
   {
    "name": "Jurassic Park",
    "category": "screen",
-   "hint": "film"
+   "hint": "film",
+   "qid": "Q167726"
   },
   {
    "name": "Star Wars",
-   "category": "screen"
+   "category": "screen",
+   "qid": "Q462"
   },
   {
    "name": "Iron Man",
    "category": "screen",
-   "hint": "2008 film"
+   "hint": "2008 film",
+   "qid": "Q192724"
   },
   {
    "name": "Thor",
    "category": "screen",
-   "hint": "2011 film"
+   "hint": "2011 film",
+   "qid": "Q217020"
   },
   {
    "name": "Troy",
    "category": "screen",
-   "hint": "2004 film"
+   "hint": "2004 film",
+   "qid": "Q186587"
   },
   {
    "name": "Game of Thrones",
-   "category": "screen"
+   "category": "screen",
+   "qid": "Q23572"
   },
   {
    "name": "The Simpsons",
-   "category": "screen"
+   "category": "screen",
+   "qid": "Q886"
   },
   {
    "name": "The Walt Disney Company",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q7414"
   },
   {
    "name": "Marvel Studios",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q367466"
   },
   {
    "name": "The Rolling Stones",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q11036"
   },
   {
    "name": "Queen",
    "category": "organization",
-   "hint": "band"
+   "hint": "band",
+   "qid": "Q15862"
   },
   {
    "name": "ABBA",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q18233"
   },
   {
    "name": "Amazon",
    "category": "organization",
-   "hint": "company"
+   "hint": "company",
+   "qid": "Q3884"
   },
   {
    "name": "Blue Origin",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q885836"
   },
   {
    "name": "Stanford University",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q41506"
   },
   {
    "name": "University of Oxford",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q34433"
   },
   {
    "name": "University of Cambridge",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q35794"
   },
   {
    "name": "Netflix",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q907311"
   },
   {
    "name": "Nintendo",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q8093"
   },
   {
    "name": "Sony",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q396898"
   },
   {
    "name": "Samsung Electronics",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q20718"
   },
   {
    "name": "CERN",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q42944"
   },
   {
    "name": "Rijksmuseum",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q190804"
   },
   {
    "name": "Museum of Modern Art",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q188740"
   },
   {
    "name": "Coca-Cola",
    "category": "organization",
-   "hint": "company"
+   "hint": "company",
+   "qid": "Q2813"
   },
   {
    "name": "McDonald's",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q38076"
   },
   {
    "name": "Ferrari",
    "category": "organization",
-   "hint": "car manufacturer"
+   "hint": "car manufacturer",
+   "qid": "Q27586"
   },
   {
    "name": "Google",
-   "category": "organization"
+   "category": "organization",
+   "qid": "Q95"
   },
   {
    "name": "Chicago Bulls",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q128109"
   },
   {
    "name": "Los Angeles Lakers",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q121783"
   },
   {
    "name": "Liverpool F.C.",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q1130849"
   },
   {
    "name": "Chelsea F.C.",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q9616"
   },
   {
    "name": "Arsenal F.C.",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q9617"
   },
   {
    "name": "Paris Saint-Germain F.C.",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q483020"
   },
   {
    "name": "Juventus FC",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q1422"
   },
   {
    "name": "Scuderia Ferrari",
-   "category": "sports_team"
+   "category": "sports_team",
+   "qid": "Q169898"
   },
   {
    "name": "Japan",
-   "category": "place"
+   "category": "place",
+   "qid": "Q17"
   },
   {
    "name": "Tokyo",
-   "category": "place"
+   "category": "place",
+   "qid": "Q1490"
   },
   {
    "name": "China",
-   "category": "place"
+   "category": "place",
+   "qid": "Q29520"
   },
   {
    "name": "Great Wall of China",
-   "category": "place"
+   "category": "place",
+   "qid": "Q12501"
   },
   {
    "name": "India",
-   "category": "place"
+   "category": "place",
+   "qid": "Q668"
   },
   {
    "name": "Taj Mahal",
-   "category": "place"
+   "category": "place",
+   "qid": "Q9141"
   },
   {
    "name": "Egypt",
-   "category": "place"
+   "category": "place",
+   "qid": "Q79"
   },
   {
    "name": "Giza pyramid complex",
-   "category": "place"
+   "category": "place",
+   "qid": "Q12508"
   },
   {
    "name": "Greece",
-   "category": "place"
+   "category": "place",
+   "qid": "Q41"
   },
   {
    "name": "Athens",
-   "category": "place"
+   "category": "place",
+   "qid": "Q1524"
   },
   {
    "name": "Brazil",
-   "category": "place"
+   "category": "place",
+   "qid": "Q155"
   },
   {
    "name": "Rio de Janeiro",
-   "category": "place"
+   "category": "place",
+   "qid": "Q8678"
   },
   {
    "name": "Christ the Redeemer",
-   "category": "place"
+   "category": "place",
+   "qid": "Q79961"
   },
   {
    "name": "Australia",
-   "category": "place"
+   "category": "place",
+   "qid": "Q408"
   },
   {
    "name": "Sydney Opera House",
-   "category": "place"
+   "category": "place",
+   "qid": "Q45178"
   },
   {
    "name": "Canada",
-   "category": "place"
+   "category": "place",
+   "qid": "Q16"
   },
   {
    "name": "Mexico",
-   "category": "place"
+   "category": "place",
+   "qid": "Q96"
   },
   {
    "name": "Russia",
-   "category": "place"
+   "category": "place",
+   "qid": "Q159"
   },
   {
    "name": "Moscow",
-   "category": "place"
+   "category": "place",
+   "qid": "Q649"
   },
   {
    "name": "Rome",
-   "category": "place"
+   "category": "place",
+   "qid": "Q220"
   },
   {
    "name": "Colosseum",
-   "category": "place"
+   "category": "place",
+   "qid": "Q10285"
   },
   {
    "name": "Vatican City",
-   "category": "place"
+   "category": "place",
+   "qid": "Q237"
   },
   {
    "name": "New York City",
-   "category": "place"
+   "category": "place",
+   "qid": "Q60"
   },
   {
    "name": "Empire State Building",
-   "category": "place"
+   "category": "place",
+   "qid": "Q9188"
   },
   {
    "name": "Mount Everest",
-   "category": "place"
+   "category": "place",
+   "qid": "Q513"
   },
   {
    "name": "Nepal",
-   "category": "place"
+   "category": "place",
+   "qid": "Q837"
   },
   {
    "name": "Netherlands",
-   "category": "place"
+   "category": "place",
+   "qid": "Q55"
   },
   {
    "name": "Amsterdam",
-   "category": "place"
+   "category": "place",
+   "qid": "Q727"
   },
   {
    "name": "Sweden",
-   "category": "place"
+   "category": "place",
+   "qid": "Q34"
   },
   {
    "name": "Stockholm",
-   "category": "place"
+   "category": "place",
+   "qid": "Q1754"
   },
   {
    "name": "Switzerland",
-   "category": "place"
+   "category": "place",
+   "qid": "Q39"
   },
   {
    "name": "Geneva",
-   "category": "place"
+   "category": "place",
+   "qid": "Q71"
   },
   {
    "name": "Berlin",
-   "category": "place"
+   "category": "place",
+   "qid": "Q64"
   },
   {
    "name": "Munich",
-   "category": "place"
+   "category": "place",
+   "qid": "Q1726"
   },
   {
    "name": "Vienna",
-   "category": "place"
+   "category": "place",
+   "qid": "Q1741"
   },
   {
    "name": "Austria",
-   "category": "place"
+   "category": "place",
+   "qid": "Q40"
   },
   {
    "name": "Hollywood",
-   "category": "place"
+   "category": "place",
+   "qid": "Q34006"
   },
   {
    "name": "Roman Empire",
-   "category": "place"
+   "category": "place",
+   "qid": "Q2277"
   },
   {
    "name": "Chicago",
-   "category": "place"
+   "category": "place",
+   "qid": "Q1297"
   },
   {
    "name": "Seattle",
-   "category": "place"
+   "category": "place",
+   "qid": "Q5083"
   },
   {
    "name": "Pizza",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q398355"
   },
   {
    "name": "Sushi",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q538058"
   },
   {
    "name": "Chocolate",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q861001"
   },
   {
    "name": "Coffee",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q442470"
   },
   {
    "name": "Tea",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q3243556"
   },
   {
    "name": "Lion",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q23013699"
   },
   {
    "name": "Giant panda",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q33602"
   },
   {
    "name": "Bald eagle",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q127216"
   },
   {
    "name": "Kangaroo",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q242156"
   },
   {
    "name": "iPhone",
-   "category": "concept"
+   "category": "concept",
+   "qid": "Q2766"
   }
  ]
 }
