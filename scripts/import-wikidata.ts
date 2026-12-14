@@ -1,0 +1,168 @@
+/**
+ * Grows the curated graph from Wikidata (design doc §8.1). Run on your own machine:
+ *
+ *   npm run import
+ *
+ * 1. Resolves each seed in data/seeds.json to a Wikidata ID (saved back into seeds.json for review).
+ * 2. Fetches English labels and descriptions.
+ * 3. Fetches every APPROVED fact (core/wikidataRules.ts) between any two known entities
+ *    (seeds + data/manual.json) with a few SPARQL queries.
+ * 4. Writes data/imported/dataset.json. Hand-written links in manual.json still win for the same pair.
+ *
+ * Wikimedia asks automated clients to identify themselves. Set WIKIDATA_CONTACT (an email or URL)
+ * to include contact details in the User-Agent: WIKIDATA_CONTACT=you@example.com npm run import
+ */
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import type { DatasetInput, EntityInput } from '../src/core/types';
+import { ALLOWED_PROPERTY_IDS } from '../src/core/wikidataRules';
+import { pickBest, toRelationships, type Fact, type SearchHit, type Seed } from './importLib';
+
+const DATA = resolve(import.meta.dirname, '../data');
+const SEEDS_FILE = resolve(DATA, 'seeds.json');
+const OUT_FILE = resolve(DATA, 'imported/dataset.json');
+const API = 'https://www.wikidata.org/w/api.php';
+const SPARQL = 'https://query.wikidata.org/sparql';
+const contact = process.env.WIKIDATA_CONTACT;
+const USER_AGENT = `SixDegreesDatasetImport/0.2${contact ? ` (${contact})` : ''}`;
+
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+async function getJson<T>(url: string, attempt = 1): Promise<T> {
+  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } });
+  if ((res.status === 429 || res.status >= 500) && attempt < 5) {
+    const wait = Number(res.headers.get('retry-after') ?? 0) * 1000 || 2000 * attempt;
+    console.warn(`  Wikidata HTTP ${res.status}, retrying in ${wait / 1000}s…`);
+    await sleep(wait);
+    return getJson<T>(url, attempt + 1);
+  }
+  if (!res.ok) throw new Error(`Wikidata HTTP ${res.status} for ${url.slice(0, 120)}…`);
+  return (await res.json()) as T;
+}
+
+// ---------- 1. Resolve names to QIDs ----------
+
+async function resolveSeeds(seeds: Seed[]): Promise<string[]> {
+  const review: string[] = [];
+  for (const seed of seeds) {
+    if (seed.qid) continue;
+    const params = new URLSearchParams({
+      action: 'wbsearchentities',
+      search: seed.name,
+      language: 'en',
+      type: 'item',
+      limit: '7',
+      format: 'json',
+    });
+    const json = await getJson<{ search?: SearchHit[] }>(`${API}?${params}`);
+    const { hit, confident } = pickBest(seed, json.search ?? []);
+    if (!hit) {
+      review.push(`NOT FOUND: "${seed.name}"`);
+      continue;
+    }
+    seed.qid = hit.id;
+    if (!confident) review.push(`CHECK: "${seed.name}" → ${hit.id} "${hit.label}" (${hit.description ?? 'no description'})`);
+    await sleep(150); // be polite
+  }
+  return review;
+}
+
+// ---------- 2. Labels and descriptions ----------
+
+async function fetchLabels(qids: string[]): Promise<Map<string, { label: string; description: string; aliases: string[] }>> {
+  const out = new Map<string, { label: string; description: string; aliases: string[] }>();
+  for (let i = 0; i < qids.length; i += 50) {
+    const params = new URLSearchParams({
+      action: 'wbgetentities',
+      ids: qids.slice(i, i + 50).join('|'),
+      props: 'labels|descriptions|aliases',
+      languages: 'en',
+      format: 'json',
+    });
+    type E = { labels?: { en?: { value: string } }; descriptions?: { en?: { value: string } }; aliases?: { en?: { value: string }[] } };
+    const json = await getJson<{ entities: Record<string, E> }>(`${API}?${params}`);
+    for (const [id, e] of Object.entries(json.entities)) {
+      out.set(id, {
+        label: e.labels?.en?.value ?? id,
+        description: e.descriptions?.en?.value ?? '',
+        aliases: (e.aliases?.en ?? []).map((a) => a.value).slice(0, 5),
+      });
+    }
+    await sleep(150);
+  }
+  return out;
+}
+
+// ---------- 3. Facts between known entities ----------
+
+async function fetchFacts(qids: string[]): Promise<Fact[]> {
+  const objects = qids.map((q) => `wd:${q}`).join(' ');
+  const props = ALLOWED_PROPERTY_IDS.map((p) => `wdt:${p}`).join(' ');
+  const facts: Fact[] = [];
+  for (let i = 0; i < qids.length; i += 60) {
+    const subjects = qids
+      .slice(i, i + 60)
+      .map((q) => `wd:${q}`)
+      .join(' ');
+    const query = `SELECT ?s ?p ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } VALUES ?p { ${props} } ?s ?p ?o . }`;
+    const json = await getJson<{ results: { bindings: Record<string, { value: string }>[] } }>(
+      `${SPARQL}?format=json&query=${encodeURIComponent(query)}`,
+    );
+    for (const b of json.results.bindings) {
+      const id = (k: string) => b[k]!.value.split('/').pop()!;
+      if (id('s') !== id('o')) facts.push({ s: id('s'), p: id('p'), o: id('o') });
+    }
+    console.log(`  facts: subjects ${i + 1}–${Math.min(i + 60, qids.length)} of ${qids.length}`);
+    await sleep(1000);
+  }
+  return facts;
+}
+
+// ---------- main ----------
+
+const seedsDoc = JSON.parse(readFileSync(SEEDS_FILE, 'utf8')) as { _comment?: string; seeds: Seed[] };
+const manual = JSON.parse(readFileSync(resolve(DATA, 'manual.json'), 'utf8')) as DatasetInput;
+
+console.log(`Resolving ${seedsDoc.seeds.filter((s) => !s.qid).length} new seeds…`);
+const review = await resolveSeeds(seedsDoc.seeds);
+writeFileSync(SEEDS_FILE, `${JSON.stringify(seedsDoc, null, 1)}\n`);
+
+const manualIds = new Set(manual.entities.map((e) => e.id));
+const seedById = new Map(seedsDoc.seeds.filter((s) => s.qid).map((s) => [s.qid!, s]));
+const allIds = [...new Set([...manualIds, ...seedById.keys()])].sort();
+
+console.log(`Fetching labels for ${seedById.size} seeds…`);
+const labels = await fetchLabels([...seedById.keys()]);
+const names = new Map<string, string>(manual.entities.map((e) => [e.id, e.name]));
+for (const [id, l] of labels) if (!names.has(id)) names.set(id, l.label);
+
+console.log(`Fetching approved facts between ${allIds.length} entities…`);
+const facts = await fetchFacts(allIds);
+
+const entities: EntityInput[] = [...seedById.values()]
+  .filter((s) => !manualIds.has(s.qid!))
+  .map((s) => {
+    const l = labels.get(s.qid!);
+    return {
+      id: s.qid!,
+      name: l?.label ? l.label.charAt(0).toUpperCase() + l.label.slice(1) : s.name,
+      aliases: l?.aliases ?? [],
+      category: s.category,
+      description: l?.description ? l.description.charAt(0).toUpperCase() + l.description.slice(1) : '',
+      ...(s.hub ? { hub: true } : {}),
+    };
+  });
+const relationships = toRelationships(facts, names);
+
+mkdirSync(resolve(DATA, 'imported'), { recursive: true });
+writeFileSync(OUT_FILE, `${JSON.stringify({ entities, relationships }, null, 1)}\n`);
+
+const degree = new Map<string, number>();
+for (const r of relationships) for (const id of [r.source, r.target]) degree.set(id, (degree.get(id) ?? 0) + 1);
+const lonely = entities.filter((e) => (degree.get(e.id) ?? 0) === 0).map((e) => e.name);
+
+console.log(`\n✅ Wrote data/imported/dataset.json: ${entities.length} entities, ${relationships.length} relationships.`);
+if (lonely.length) console.log(`\n⚠️  No approved links to anything else (add manual links or remove): ${lonely.join(', ')}`);
+if (review.length) console.log(`\n🔎 Review these matches (fix the qid in data/seeds.json if wrong, then re-run):\n  ${review.join('\n  ')}`);
+console.log('\nNext: npm run data && npm run report, then skim the diff of data/imported/dataset.json.');

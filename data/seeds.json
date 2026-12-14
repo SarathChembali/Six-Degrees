@@ -1,0 +1,1005 @@
+{
+ "_comment": "Entities to import from Wikidata. 'hint' disambiguates the search (and the script warns if the match's description doesn't contain it). After the first run, 'qid' is filled in: check the review list, fix any wrong qid by hand.",
+ "seeds": [
+  {
+   "name": "Zeus",
+   "category": "mythology"
+  },
+  {
+   "name": "Hera",
+   "category": "mythology"
+  },
+  {
+   "name": "Poseidon",
+   "category": "mythology"
+  },
+  {
+   "name": "Athena",
+   "category": "mythology"
+  },
+  {
+   "name": "Apollo",
+   "category": "mythology",
+   "hint": "Greek god"
+  },
+  {
+   "name": "Hades",
+   "category": "mythology"
+  },
+  {
+   "name": "Heracles",
+   "category": "mythology"
+  },
+  {
+   "name": "Achilles",
+   "category": "mythology"
+  },
+  {
+   "name": "Odysseus",
+   "category": "mythology"
+  },
+  {
+   "name": "Medusa",
+   "category": "mythology"
+  },
+  {
+   "name": "Perseus",
+   "category": "mythology"
+  },
+  {
+   "name": "Prometheus",
+   "category": "mythology"
+  },
+  {
+   "name": "Aphrodite",
+   "category": "mythology"
+  },
+  {
+   "name": "Ares",
+   "category": "mythology",
+   "hint": "Greek god"
+  },
+  {
+   "name": "Hermes",
+   "category": "mythology"
+  },
+  {
+   "name": "Thor",
+   "category": "mythology",
+   "hint": "Norse god"
+  },
+  {
+   "name": "Odin",
+   "category": "mythology"
+  },
+  {
+   "name": "Loki",
+   "category": "mythology"
+  },
+  {
+   "name": "Ra",
+   "category": "mythology",
+   "hint": "Egyptian god"
+  },
+  {
+   "name": "Osiris",
+   "category": "mythology"
+  },
+  {
+   "name": "Anubis",
+   "category": "mythology"
+  },
+  {
+   "name": "Isis",
+   "category": "mythology",
+   "hint": "goddess"
+  },
+  {
+   "name": "Jupiter",
+   "category": "mythology",
+   "hint": "Roman god"
+  },
+  {
+   "name": "Mars",
+   "category": "mythology",
+   "hint": "Roman god"
+  },
+  {
+   "name": "Venus",
+   "category": "mythology",
+   "hint": "Roman goddess"
+  },
+  {
+   "name": "Neptune",
+   "category": "mythology",
+   "hint": "Roman god"
+  },
+  {
+   "name": "Mercury",
+   "category": "mythology",
+   "hint": "Roman god"
+  },
+  {
+   "name": "Trojan War",
+   "category": "mythology"
+  },
+  {
+   "name": "Mount Olympus",
+   "category": "mythology"
+  },
+  {
+   "name": "Pegasus",
+   "category": "mythology"
+  },
+  {
+   "name": "Minotaur",
+   "category": "mythology"
+  },
+  {
+   "name": "Jupiter",
+   "category": "concept",
+   "hint": "planet"
+  },
+  {
+   "name": "Venus",
+   "category": "concept",
+   "hint": "planet"
+  },
+  {
+   "name": "Saturn",
+   "category": "concept",
+   "hint": "planet"
+  },
+  {
+   "name": "Neptune",
+   "category": "concept",
+   "hint": "planet"
+  },
+  {
+   "name": "Mercury",
+   "category": "concept",
+   "hint": "planet"
+  },
+  {
+   "name": "Pluto",
+   "category": "concept",
+   "hint": "dwarf planet"
+  },
+  {
+   "name": "International Space Station",
+   "category": "concept"
+  },
+  {
+   "name": "Hubble Space Telescope",
+   "category": "concept"
+  },
+  {
+   "name": "James Webb Space Telescope",
+   "category": "concept"
+  },
+  {
+   "name": "Milky Way",
+   "category": "concept"
+  },
+  {
+   "name": "Halley's Comet",
+   "category": "concept"
+  },
+  {
+   "name": "Theory of relativity",
+   "category": "concept"
+  },
+  {
+   "name": "Penicillin",
+   "category": "concept"
+  },
+  {
+   "name": "DNA",
+   "category": "concept"
+  },
+  {
+   "name": "Telephone",
+   "category": "concept"
+  },
+  {
+   "name": "Incandescent light bulb",
+   "category": "concept"
+  },
+  {
+   "name": "Apollo 11",
+   "category": "event"
+  },
+  {
+   "name": "World War I",
+   "category": "event"
+  },
+  {
+   "name": "World War II",
+   "category": "event"
+  },
+  {
+   "name": "French Revolution",
+   "category": "event"
+  },
+  {
+   "name": "Wimbledon Championships",
+   "category": "event"
+  },
+  {
+   "name": "Formula One",
+   "category": "event"
+  },
+  {
+   "name": "Grammy Award",
+   "category": "event"
+  },
+  {
+   "name": "Eurovision Song Contest",
+   "category": "event"
+  },
+  {
+   "name": "Academy Awards",
+   "category": "event"
+  },
+  {
+   "name": "Yuri Gagarin",
+   "category": "person"
+  },
+  {
+   "name": "Buzz Aldrin",
+   "category": "person"
+  },
+  {
+   "name": "Galileo Galilei",
+   "category": "person"
+  },
+  {
+   "name": "William Shakespeare",
+   "category": "person"
+  },
+  {
+   "name": "J. R. R. Tolkien",
+   "category": "person"
+  },
+  {
+   "name": "J. K. Rowling",
+   "category": "person"
+  },
+  {
+   "name": "Homer",
+   "category": "person",
+   "hint": "Greek poet"
+  },
+  {
+   "name": "Charles Dickens",
+   "category": "person"
+  },
+  {
+   "name": "George Orwell",
+   "category": "person"
+  },
+  {
+   "name": "Jane Austen",
+   "category": "person"
+  },
+  {
+   "name": "Arthur Conan Doyle",
+   "category": "person"
+  },
+  {
+   "name": "Mark Twain",
+   "category": "person"
+  },
+  {
+   "name": "James Cameron",
+   "category": "person"
+  },
+  {
+   "name": "Christian Bale",
+   "category": "person"
+  },
+  {
+   "name": "Tom Hanks",
+   "category": "person"
+  },
+  {
+   "name": "Steven Spielberg",
+   "category": "person"
+  },
+  {
+   "name": "George Lucas",
+   "category": "person"
+  },
+  {
+   "name": "Harrison Ford",
+   "category": "person"
+  },
+  {
+   "name": "Robert Downey Jr.",
+   "category": "person"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "category": "person"
+  },
+  {
+   "name": "Brad Pitt",
+   "category": "person"
+  },
+  {
+   "name": "Angelina Jolie",
+   "category": "person"
+  },
+  {
+   "name": "Walt Disney",
+   "category": "person"
+  },
+  {
+   "name": "Freddie Mercury",
+   "category": "person"
+  },
+  {
+   "name": "Elvis Presley",
+   "category": "person"
+  },
+  {
+   "name": "Madonna",
+   "category": "person",
+   "hint": "singer"
+  },
+  {
+   "name": "Beyoncé",
+   "category": "person"
+  },
+  {
+   "name": "Taylor Swift",
+   "category": "person"
+  },
+  {
+   "name": "John Lennon",
+   "category": "person"
+  },
+  {
+   "name": "Paul McCartney",
+   "category": "person"
+  },
+  {
+   "name": "Ed Sheeran",
+   "category": "person"
+  },
+  {
+   "name": "Adele",
+   "category": "person"
+  },
+  {
+   "name": "Bob Marley",
+   "category": "person"
+  },
+  {
+   "name": "Wolfgang Amadeus Mozart",
+   "category": "person"
+  },
+  {
+   "name": "Ludwig van Beethoven",
+   "category": "person"
+  },
+  {
+   "name": "Vincent van Gogh",
+   "category": "person"
+  },
+  {
+   "name": "Pablo Picasso",
+   "category": "person"
+  },
+  {
+   "name": "Michelangelo",
+   "category": "person"
+  },
+  {
+   "name": "Salvador Dalí",
+   "category": "person"
+  },
+  {
+   "name": "Jeff Bezos",
+   "category": "person"
+  },
+  {
+   "name": "Larry Page",
+   "category": "person"
+  },
+  {
+   "name": "Sergey Brin",
+   "category": "person"
+  },
+  {
+   "name": "Tim Cook",
+   "category": "person"
+  },
+  {
+   "name": "Alan Turing",
+   "category": "person"
+  },
+  {
+   "name": "Isaac Newton",
+   "category": "person"
+  },
+  {
+   "name": "Charles Darwin",
+   "category": "person"
+  },
+  {
+   "name": "Stephen Hawking",
+   "category": "person"
+  },
+  {
+   "name": "Nikola Tesla",
+   "category": "person"
+  },
+  {
+   "name": "Thomas Edison",
+   "category": "person"
+  },
+  {
+   "name": "Alexander Graham Bell",
+   "category": "person"
+  },
+  {
+   "name": "Alexander Fleming",
+   "category": "person"
+  },
+  {
+   "name": "Michael Jordan",
+   "category": "person"
+  },
+  {
+   "name": "LeBron James",
+   "category": "person"
+  },
+  {
+   "name": "Serena Williams",
+   "category": "person"
+  },
+  {
+   "name": "Roger Federer",
+   "category": "person"
+  },
+  {
+   "name": "Rafael Nadal",
+   "category": "person"
+  },
+  {
+   "name": "Tiger Woods",
+   "category": "person"
+  },
+  {
+   "name": "Muhammad Ali",
+   "category": "person"
+  },
+  {
+   "name": "Neymar",
+   "category": "person"
+  },
+  {
+   "name": "Kylian Mbappé",
+   "category": "person"
+  },
+  {
+   "name": "Pelé",
+   "category": "person"
+  },
+  {
+   "name": "Diego Maradona",
+   "category": "person"
+  },
+  {
+   "name": "Lewis Hamilton",
+   "category": "person"
+  },
+  {
+   "name": "Michael Schumacher",
+   "category": "person"
+  },
+  {
+   "name": "Julius Caesar",
+   "category": "person"
+  },
+  {
+   "name": "Cleopatra",
+   "category": "person"
+  },
+  {
+   "name": "Alexander the Great",
+   "category": "person"
+  },
+  {
+   "name": "Abraham Lincoln",
+   "category": "person"
+  },
+  {
+   "name": "George Washington",
+   "category": "person"
+  },
+  {
+   "name": "Queen Victoria",
+   "category": "person"
+  },
+  {
+   "name": "Elizabeth II",
+   "category": "person"
+  },
+  {
+   "name": "Mahatma Gandhi",
+   "category": "person"
+  },
+  {
+   "name": "Nelson Mandela",
+   "category": "person"
+  },
+  {
+   "name": "Martin Luther King Jr.",
+   "category": "person"
+  },
+  {
+   "name": "Christopher Columbus",
+   "category": "person"
+  },
+  {
+   "name": "Genghis Khan",
+   "category": "person"
+  },
+  {
+   "name": "Romeo and Juliet",
+   "category": "creative_work"
+  },
+  {
+   "name": "Hamlet",
+   "category": "creative_work"
+  },
+  {
+   "name": "The Lord of the Rings",
+   "category": "creative_work"
+  },
+  {
+   "name": "The Hobbit",
+   "category": "creative_work"
+  },
+  {
+   "name": "Harry Potter",
+   "category": "creative_work",
+   "hint": "book series"
+  },
+  {
+   "name": "Iliad",
+   "category": "creative_work"
+  },
+  {
+   "name": "Odyssey",
+   "category": "creative_work"
+  },
+  {
+   "name": "Nineteen Eighty-Four",
+   "category": "creative_work"
+  },
+  {
+   "name": "Pride and Prejudice",
+   "category": "creative_work"
+  },
+  {
+   "name": "Sherlock Holmes",
+   "category": "creative_work",
+   "hint": "fictional detective"
+  },
+  {
+   "name": "Thriller",
+   "category": "creative_work",
+   "hint": "Michael Jackson album"
+  },
+  {
+   "name": "Abbey Road",
+   "category": "creative_work"
+  },
+  {
+   "name": "The Starry Night",
+   "category": "creative_work"
+  },
+  {
+   "name": "Guernica",
+   "category": "creative_work",
+   "hint": "Picasso painting"
+  },
+  {
+   "name": "The Last Supper",
+   "category": "creative_work",
+   "hint": "Leonardo"
+  },
+  {
+   "name": "Sistine Chapel ceiling",
+   "category": "creative_work"
+  },
+  {
+   "name": "Batman",
+   "category": "creative_work",
+   "hint": "superhero"
+  },
+  {
+   "name": "Indiana Jones",
+   "category": "creative_work",
+   "hint": "franchise"
+  },
+  {
+   "name": "Titanic",
+   "category": "screen",
+   "hint": "1997 film"
+  },
+  {
+   "name": "Avatar",
+   "category": "screen",
+   "hint": "2009 film"
+  },
+  {
+   "name": "Interstellar",
+   "category": "screen",
+   "hint": "film"
+  },
+  {
+   "name": "The Dark Knight",
+   "category": "screen"
+  },
+  {
+   "name": "Forrest Gump",
+   "category": "screen"
+  },
+  {
+   "name": "Jurassic Park",
+   "category": "screen",
+   "hint": "film"
+  },
+  {
+   "name": "Star Wars",
+   "category": "screen"
+  },
+  {
+   "name": "Iron Man",
+   "category": "screen",
+   "hint": "2008 film"
+  },
+  {
+   "name": "Thor",
+   "category": "screen",
+   "hint": "2011 film"
+  },
+  {
+   "name": "Troy",
+   "category": "screen",
+   "hint": "2004 film"
+  },
+  {
+   "name": "Game of Thrones",
+   "category": "screen"
+  },
+  {
+   "name": "The Simpsons",
+   "category": "screen"
+  },
+  {
+   "name": "The Walt Disney Company",
+   "category": "organization"
+  },
+  {
+   "name": "Marvel Studios",
+   "category": "organization"
+  },
+  {
+   "name": "The Rolling Stones",
+   "category": "organization"
+  },
+  {
+   "name": "Queen",
+   "category": "organization",
+   "hint": "band"
+  },
+  {
+   "name": "ABBA",
+   "category": "organization"
+  },
+  {
+   "name": "Amazon",
+   "category": "organization",
+   "hint": "company"
+  },
+  {
+   "name": "Blue Origin",
+   "category": "organization"
+  },
+  {
+   "name": "Stanford University",
+   "category": "organization"
+  },
+  {
+   "name": "University of Oxford",
+   "category": "organization"
+  },
+  {
+   "name": "University of Cambridge",
+   "category": "organization"
+  },
+  {
+   "name": "Netflix",
+   "category": "organization"
+  },
+  {
+   "name": "Nintendo",
+   "category": "organization"
+  },
+  {
+   "name": "Sony",
+   "category": "organization"
+  },
+  {
+   "name": "Samsung Electronics",
+   "category": "organization"
+  },
+  {
+   "name": "CERN",
+   "category": "organization"
+  },
+  {
+   "name": "Rijksmuseum",
+   "category": "organization"
+  },
+  {
+   "name": "Museum of Modern Art",
+   "category": "organization"
+  },
+  {
+   "name": "Coca-Cola",
+   "category": "organization",
+   "hint": "company"
+  },
+  {
+   "name": "McDonald's",
+   "category": "organization"
+  },
+  {
+   "name": "Ferrari",
+   "category": "organization",
+   "hint": "car manufacturer"
+  },
+  {
+   "name": "Google",
+   "category": "organization"
+  },
+  {
+   "name": "Chicago Bulls",
+   "category": "sports_team"
+  },
+  {
+   "name": "Los Angeles Lakers",
+   "category": "sports_team"
+  },
+  {
+   "name": "Liverpool F.C.",
+   "category": "sports_team"
+  },
+  {
+   "name": "Chelsea F.C.",
+   "category": "sports_team"
+  },
+  {
+   "name": "Arsenal F.C.",
+   "category": "sports_team"
+  },
+  {
+   "name": "Paris Saint-Germain F.C.",
+   "category": "sports_team"
+  },
+  {
+   "name": "Juventus FC",
+   "category": "sports_team"
+  },
+  {
+   "name": "Scuderia Ferrari",
+   "category": "sports_team"
+  },
+  {
+   "name": "Japan",
+   "category": "place"
+  },
+  {
+   "name": "Tokyo",
+   "category": "place"
+  },
+  {
+   "name": "China",
+   "category": "place"
+  },
+  {
+   "name": "Great Wall of China",
+   "category": "place"
+  },
+  {
+   "name": "India",
+   "category": "place"
+  },
+  {
+   "name": "Taj Mahal",
+   "category": "place"
+  },
+  {
+   "name": "Egypt",
+   "category": "place"
+  },
+  {
+   "name": "Giza pyramid complex",
+   "category": "place"
+  },
+  {
+   "name": "Greece",
+   "category": "place"
+  },
+  {
+   "name": "Athens",
+   "category": "place"
+  },
+  {
+   "name": "Brazil",
+   "category": "place"
+  },
+  {
+   "name": "Rio de Janeiro",
+   "category": "place"
+  },
+  {
+   "name": "Christ the Redeemer",
+   "category": "place"
+  },
+  {
+   "name": "Australia",
+   "category": "place"
+  },
+  {
+   "name": "Sydney Opera House",
+   "category": "place"
+  },
+  {
+   "name": "Canada",
+   "category": "place"
+  },
+  {
+   "name": "Mexico",
+   "category": "place"
+  },
+  {
+   "name": "Russia",
+   "category": "place"
+  },
+  {
+   "name": "Moscow",
+   "category": "place"
+  },
+  {
+   "name": "Rome",
+   "category": "place"
+  },
+  {
+   "name": "Colosseum",
+   "category": "place"
+  },
+  {
+   "name": "Vatican City",
+   "category": "place"
+  },
+  {
+   "name": "New York City",
+   "category": "place"
+  },
+  {
+   "name": "Empire State Building",
+   "category": "place"
+  },
+  {
+   "name": "Mount Everest",
+   "category": "place"
+  },
+  {
+   "name": "Nepal",
+   "category": "place"
+  },
+  {
+   "name": "Netherlands",
+   "category": "place"
+  },
+  {
+   "name": "Amsterdam",
+   "category": "place"
+  },
+  {
+   "name": "Sweden",
+   "category": "place"
+  },
+  {
+   "name": "Stockholm",
+   "category": "place"
+  },
+  {
+   "name": "Switzerland",
+   "category": "place"
+  },
+  {
+   "name": "Geneva",
+   "category": "place"
+  },
+  {
+   "name": "Berlin",
+   "category": "place"
+  },
+  {
+   "name": "Munich",
+   "category": "place"
+  },
+  {
+   "name": "Vienna",
+   "category": "place"
+  },
+  {
+   "name": "Austria",
+   "category": "place"
+  },
+  {
+   "name": "Hollywood",
+   "category": "place"
+  },
+  {
+   "name": "Roman Empire",
+   "category": "place"
+  },
+  {
+   "name": "Chicago",
+   "category": "place"
+  },
+  {
+   "name": "Seattle",
+   "category": "place"
+  },
+  {
+   "name": "Pizza",
+   "category": "concept"
+  },
+  {
+   "name": "Sushi",
+   "category": "concept"
+  },
+  {
+   "name": "Chocolate",
+   "category": "concept"
+  },
+  {
+   "name": "Coffee",
+   "category": "concept"
+  },
+  {
+   "name": "Tea",
+   "category": "concept"
+  },
+  {
+   "name": "Lion",
+   "category": "concept"
+  },
+  {
+   "name": "Giant panda",
+   "category": "concept"
+  },
+  {
+   "name": "Bald eagle",
+   "category": "concept"
+  },
+  {
+   "name": "Kangaroo",
+   "category": "concept"
+  },
+  {
+   "name": "iPhone",
+   "category": "concept"
+  }
+ ]
+}

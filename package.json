@@ -7,6 +7,7 @@
     "data": "tsx scripts/build-graph.ts",
     "report": "tsx scripts/graph-report.ts",
     "verify-qids": "tsx scripts/verify-qids.ts",
+    "import": "tsx scripts/import-wikidata.ts",
     "predev": "npm run data",
     "dev": "vite",
     "prebuild": "npm run data",
