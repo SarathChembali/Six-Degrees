@@ -269,8 +269,8 @@ flowchart LR
     BUILD --> OUT["public/graph.json"]
 ```
 
-1. **You list entities** in `seeds.json`: `{ "qid": "Q11571", "name": "Cristiano Ronaldo", "category": "person" }`.
-2. **The import script** asks Wikidata, for each seed, for a fixed set of properties (table below). It **keeps only facts where both ends are in our seed list.** Ronaldo has hundreds of facts on Wikidata, but we keep "→ Portugal" only because Portugal is also a seed. This "closed world" is what keeps the graph small and recognisable.
+1. **You list entities** in `seeds.json` by name: `{ "name": "Thor", "category": "mythology", "hint": "Norse god" }`. The script finds the Wikidata ID (using `hint` to pick between same-name items), writes it back into `seeds.json`, and lists doubtful matches for review.
+2. **The import script** asks Wikidata, in a few SPARQL queries, for every approved fact between any two known entities (table below). It **keeps only facts where both ends are in our seed list.** Ronaldo has hundreds of facts on Wikidata, but we keep "→ Portugal" only because Portugal is also a seed. This "closed world" is what keeps the graph small and recognisable.
 3. **Explanations are generated from templates**, e.g. `citizen_of` → "Cristiano Ronaldo is a citizen of Portugal." The `reference` is the Wikidata item link.
 4. **You review the diff** in the pull request. Anything wrong or boring goes into `rejected.json`, and it stays rejected on every future import.
 5. **Fun links Wikidata doesn't have** (e.g. *ESA → The Moon*: "ESA's SMART-1 probe orbited the Moon") go in `manual.json`. They're written once and kept forever.
@@ -305,16 +305,16 @@ flowchart LR
 
 The **same list** decides which facts the import script keeps and which facts the live check accepts. It lives in `core/wikidataRules.ts`, along with a sentence template per property. Facts like "instance of", "sex or gender", "occupation" and "language spoken" are **not** on the list, because they would connect almost everything.
 
-**How often does this run?** Only when you want to grow the game, e.g. "add 30 music entities" = add 30 lines to `seeds.json`, run `npm run import`, skim the diff, merge. There's nothing to do day to day.
+**How often does this run?** Only when you want to grow the game, e.g. "add 30 music entities" = add 30 lines to `seeds.json`, then run the **Import from Wikidata** workflow from GitHub's Actions tab (or `npm run import` locally), and skim the diff. There's nothing to do day to day.
 
-*Note: the import runs on your machine or in a GitHub Action, never in the player's browser. Wikidata asks automated clients to send a descriptive User-Agent; we'll use a generic project name.*
+*Note: the import runs in GitHub Actions or on your machine, never in the player's browser. Wikidata asks automated clients to identify themselves: the User-Agent is a generic project name, plus contact details only if you set `WIKIDATA_CONTACT`.*
 
 ### 8.2 File formats
 
 Hand-written `manual.json` entries use the same shape as the generated files:
 
 ```ts
-// one entity (same shape in data/imported/entities.json and data/manual.json)
+// one entity (same shape in data/imported/dataset.json and data/manual.json)
 {
   "id": "Q11571",                   // the Wikidata ID: same ID space for curated and live entities
   "name": "Cristiano Ronaldo",
@@ -462,16 +462,14 @@ ChainedChecker([curated, wikidata])  // first "ok" wins
 flowchart TD
     A["Player guesses X while on Y"] --> B{"X on blocklist?"}
     B -- yes --> TB["'Too broad': no strike"]
-    B -- no --> C["Load Y's facts (cached)"]
-    C --> D{"Any approved property<br/>on Y points to X?"}
-    D -- yes --> OK["✅ Accept<br/>explanation from template"]
-    D -- no --> E["Load X's facts (cached)"]
-    E --> F{"Any approved property<br/>on X points to Y?"}
-    F -- yes --> OK2["✅ Accept<br/>reverse-direction template"]
-    F -- no --> NO["❌ Strike"]
+    B -- no --> C["One SPARQL query (cached):<br/>approved facts Y→X or X→Y?"]
+    C -- "Y → X" --> OK["✅ Accept<br/>forward template"]
+    C -- "X → Y" --> OK2["✅ Accept<br/>reverse-direction template"]
+    C -- none --> NO["❌ Strike"]
+    C -- "error / > 4 s" --> UN["'Couldn't check': no strike"]
 ```
 
-- **API:** Wikidata's `wbgetentities` (claims only), called straight from the browser with `origin=*`, so no server is involved. One entity's facts are a few KB. They're cached for the session, so the current node is usually loaded already.
+- **API:** one query to the Wikidata Query Service (`query.wikidata.org/sparql`) asks for approved facts between the two items in both directions, and returns only the matching property IDs (a few hundred bytes). It's called straight from the browser, so no server is involved, and results are cached for the session. *(Implementation note: we first planned to load each item's full fact list with `wbgetentities`, but for big items like "United States" that's megabytes per guess.)*
 - **Explanation:** generated from the property's template, e.g. P54 → "Cristiano Ronaldo played for Real Madrid." It links to the Wikidata page as the reference. The UI marks it with a small "via Wikidata" tag.
 - **Wikidata unreachable or slow (> 4 s):** the result is `UNAVAILABLE`. The player sees "Couldn't check that link, try again", and it's **not** a strike. Curated links still work.
 - **Order of `check` rules:** first the sync `preCheck` (no repeats), then curated, then live.
@@ -748,7 +746,7 @@ Because live checking accepts any approved Wikidata fact, the curated graph does
 1. Scaffold Vite + React + TS + Tailwind + Vitest + ESLint.
 2. `core/types.ts`, `graph.ts`, `bfs.ts`, `validation.ts` with tests.
 3. A small seed dataset (~40 entities, typed by hand in `manual.json`) and `build-graph.ts`.
-4. `import-wikidata.ts` to grow to ~150 entities.
+4. `import-wikidata.ts` to grow to ~300 entities.
 5. `game.ts` reducer with tests.
 6. Game screen: cards, search box, simple path list, completion screen.
 7. **Playtest:** is it fun? Tune the dataset before adding polish.

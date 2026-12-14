@@ -6,14 +6,15 @@ Connect two seemingly unrelated things through a chain of real, explainable link
 
 The design (HLD + LLD) is in [`docs/DESIGN.md`](docs/DESIGN.md).
 
-## Status: Phase 1 (playable prototype)
+## Status: Phase 2
 
 - Daily puzzle (same for everyone per UTC date, 5 strikes) and Endless mode (easy / medium / hard)
-- Search across all entities; wrong links cost a strike; every valid link shows why it's valid
-- Par (shortest path in the curated graph, via BFS), timer, score, completion screen with your chain vs the par path
-- Curated dataset: 61 entities, 99 relationships (`data/manual.json`)
+- **Any real connection counts:** links in our curated data are instant; anything else is checked live against [Wikidata](https://www.wikidata.org). The search box also suggests Wikidata items.
+- Every valid link shows why it's valid; wrong links cost a strike ("too broad" items and network hiccups don't)
+- Hints (category → first letter → name), par from the curated graph (BFS), timer, score, animated chain and completion screen
+- Curated dataset: hand-written links (`data/manual.json`) plus links imported from Wikidata (`data/seeds.json` → `data/imported/`)
 
-Not yet: hints, animations polish, live Wikidata checking (Phase 2), saved progress and sharing (Phase 3), leaderboards (Phase 4).
+Next (Phase 3): saved progress and streaks, a fixed daily schedule, share cards.
 
 ## Install and play locally
 
@@ -56,13 +57,14 @@ Use **Undo** to remove your last link, and **Give up** to see the par path.
 | `npm run build` | Production build into `dist/` (deploy to Cloudflare Pages) |
 | `npm run data` | Validate `data/` and write `public/graph.json`; fails on bad data |
 | `npm run report` | Dataset health: most/least connected entities, puzzles per difficulty |
+| `npm run import` | Import entities in `data/seeds.json` and their links from Wikidata (needs internet) |
 | `npm run verify-qids` | Check every Wikidata ID against Wikidata's labels (needs internet) |
 
 ## Layout
 
 ```
-data/            hand-written dataset (manual.json); Wikidata imports come in Phase 2
-scripts/         build-graph, graph-report, verify-qids
+data/            seeds.json (what to import), imported/ (generated), manual.json (hand-written), blocked.json
+scripts/         build-graph, graph-report, import-wikidata, verify-qids
 src/core/        pure game logic: graph, BFS, validation, scoring, game reducer, puzzles, search
 src/services/    I/O: loading graph.json, link checkers
 src/ui/          React screens, components and hooks
@@ -73,4 +75,12 @@ tests/           Vitest unit tests
 
 ## Adding to the dataset
 
-Add entities and relationships to `data/manual.json`. Each entity's `id` is its Wikidata ID (find it on wikidata.org), and each relationship needs a one-sentence `explanation`. Then run `npm run data` (validation) and `npm run report` (connectivity).
+**From Wikidata (preferred):** add names to `data/seeds.json`, e.g. `{ "name": "Thor", "category": "mythology", "hint": "Norse god" }`. Then either:
+- on GitHub: **Actions → Import from Wikidata → Run workflow** (it commits the result if tests pass), or
+- locally: `npm run import`, then `npm run data && npm run report`.
+
+The import keeps only approved kinds of facts (`src/core/wikidataRules.ts`) between entities we know, and writes an explanation for each.
+
+**By hand:** for fun links Wikidata doesn't have, add to `data/manual.json` (entity `id` = its Wikidata ID, plus a one-sentence `explanation` per relationship). Hand-written links replace imported ones for the same pair.
+
+**Blocking a link or item:** put an imported relationship's `id` in `data/rejected.json` (a JSON array), or add a too-generic Wikidata item to `data/blocked.json`.
