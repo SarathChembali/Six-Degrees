@@ -19,14 +19,28 @@ export interface SearchHit {
   id: string;
   label?: string;
   description?: string;
+  /** Number of Wikipedia sites linking the item: a good proxy for "the famous one". */
+  sitelinks?: number;
 }
 
+/**
+ * Chooses among items with the seed's name. With a hint, the item whose description mentions the
+ * hint's words wins; otherwise the best-known item (most sitelinks), then the first hit.
+ * `confident` = false means "a person should check this match".
+ */
 export function pickBest(seed: Seed, hits: SearchHit[]): { hit: SearchHit | undefined; confident: boolean } {
   if (hits.length === 0) return { hit: undefined, confident: false };
-  if (!seed.hint) return { hit: hits[0], confident: (hits[0]!.label ?? '').toLowerCase() === seed.name.toLowerCase() };
+  const links = (h: SearchHit) => h.sitelinks ?? 0;
+  if (!seed.hint) {
+    const ranked = [...hits].sort((a, b) => links(b) - links(a));
+    const [top, second] = ranked;
+    const exact = (top!.label ?? '').toLowerCase() === seed.name.toLowerCase();
+    const clearWinner = !second || links(top!) >= 3 * links(second);
+    return { hit: top, confident: exact && clearWinner };
+  }
   const words = seed.hint.toLowerCase().split(/\W+/).filter((w) => w.length > 2);
   const score = (h: SearchHit) => words.filter((w) => (h.description ?? '').toLowerCase().includes(w)).length;
-  const best = [...hits].sort((a, b) => score(b) - score(a))[0]!;
+  const best = [...hits].sort((a, b) => score(b) - score(a) || links(b) - links(a))[0]!;
   return { hit: best, confident: score(best) > 0 };
 }
 

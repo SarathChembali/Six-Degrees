@@ -7,9 +7,15 @@ describe('import: pickBest', () => {
     { id: 'Q2', label: 'Thor', description: 'Norse god of thunder' },
   ];
 
-  it('takes the top hit without a hint, confident only on an exact label match', () => {
-    expect(pickBest({ name: 'Thor', category: 'mythology' }, hits)).toEqual({ hit: hits[0], confident: true });
-    expect(pickBest({ name: 'Thorr', category: 'mythology' }, hits).confident).toBe(false);
+  it('without a hint, takes the best-known item; confident only if it clearly wins', () => {
+    const ranked = [
+      { ...hits[0]!, sitelinks: 60 },
+      { ...hits[1]!, sitelinks: 150 },
+    ];
+    expect(pickBest({ name: 'Thor', category: 'mythology' }, ranked)).toEqual({ hit: ranked[1], confident: false });
+    ranked[1]!.sitelinks = 200;
+    expect(pickBest({ name: 'Thor', category: 'mythology' }, ranked).confident).toBe(true);
+    expect(pickBest({ name: 'Thorr', category: 'mythology' }, ranked).confident).toBe(false);
   });
 
   it('uses the hint to choose between same-name results', () => {

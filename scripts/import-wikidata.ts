@@ -43,27 +43,58 @@ async function getJson<T>(url: string, attempt = 1): Promise<T> {
 
 // ---------- 1. Resolve names to QIDs ----------
 
+const sparqlString = (text: string) => JSON.stringify(text); // JSON string escaping is valid SPARQL
+
+/** Exact-label lookup for many names at once (English or language-neutral labels). */
+async function candidatesByLabel(names: string[]): Promise<Map<string, SearchHit[]>> {
+  const out = new Map<string, SearchHit[]>();
+  for (let i = 0; i < names.length; i += 40) {
+    const batch = names.slice(i, i + 40);
+    const values = batch.flatMap((n) => [`${sparqlString(n)}@en`, `${sparqlString(n)}@mul`]).join(' ');
+    const query = `SELECT ?name ?item ?desc ?links WHERE {
+      VALUES ?name { ${values} }
+      ?item rdfs:label ?name ; wikibase:sitelinks ?links .
+      OPTIONAL { ?item schema:description ?desc . FILTER(LANG(?desc) = "en") }
+    }`;
+    type B = Record<string, { value: string }>;
+    const json = await getJson<{ results: { bindings: B[] } }>(`${SPARQL}?format=json&query=${encodeURIComponent(query)}`);
+    for (const b of json.results.bindings) {
+      const name = b.name!.value;
+      const id = b.item!.value.split('/').pop()!;
+      const hits = out.get(name) ?? [];
+      if (!hits.some((h) => h.id === id)) {
+        hits.push({ id, label: name, description: b.desc?.value ?? '', sitelinks: Number(b.links!.value) });
+      }
+      out.set(name, hits);
+    }
+    console.log(`  names: ${Math.min(i + 40, names.length)} of ${names.length}`);
+    await sleep(1000);
+  }
+  return out;
+}
+
+async function searchByName(name: string): Promise<SearchHit[]> {
+  const params = new URLSearchParams({ action: 'wbsearchentities', search: name, language: 'en', type: 'item', limit: '7', format: 'json' });
+  return (await getJson<{ search?: SearchHit[] }>(`${API}?${params}`)).search ?? [];
+}
+
 async function resolveSeeds(seeds: Seed[]): Promise<string[]> {
   const review: string[] = [];
-  for (const seed of seeds) {
-    if (seed.qid) continue;
-    const params = new URLSearchParams({
-      action: 'wbsearchentities',
-      search: seed.name,
-      language: 'en',
-      type: 'item',
-      limit: '7',
-      format: 'json',
-    });
-    const json = await getJson<{ search?: SearchHit[] }>(`${API}?${params}`);
-    const { hit, confident } = pickBest(seed, json.search ?? []);
+  const pending = seeds.filter((s) => !s.qid);
+  const byLabel = await candidatesByLabel([...new Set(pending.map((s) => s.name))]);
+  for (const seed of pending) {
+    let hits = byLabel.get(seed.name) ?? [];
+    if (hits.length === 0) {
+      hits = await searchByName(seed.name); // fallback for names that aren't an exact label
+      await sleep(300);
+    }
+    const { hit, confident } = pickBest(seed, hits);
     if (!hit) {
       review.push(`NOT FOUND: "${seed.name}"`);
       continue;
     }
     seed.qid = hit.id;
-    if (!confident) review.push(`CHECK: "${seed.name}" → ${hit.id} "${hit.label}" (${hit.description ?? 'no description'})`);
-    await sleep(150); // be polite
+    if (!confident) review.push(`CHECK: "${seed.name}" → ${hit.id} "${hit.label}" (${hit.description || 'no description'})`);
   }
   return review;
 }
@@ -77,16 +108,17 @@ async function fetchLabels(qids: string[]): Promise<Map<string, { label: string;
       action: 'wbgetentities',
       ids: qids.slice(i, i + 50).join('|'),
       props: 'labels|descriptions|aliases',
-      languages: 'en',
+      languages: 'en|mul', // many names now live under the language-neutral "mul" label
       format: 'json',
     });
-    type E = { labels?: { en?: { value: string } }; descriptions?: { en?: { value: string } }; aliases?: { en?: { value: string }[] } };
+    type Lang = { en?: { value: string }; mul?: { value: string } };
+    type E = { labels?: Lang; descriptions?: Lang; aliases?: { en?: { value: string }[]; mul?: { value: string }[] } };
     const json = await getJson<{ entities: Record<string, E> }>(`${API}?${params}`);
     for (const [id, e] of Object.entries(json.entities)) {
       out.set(id, {
-        label: e.labels?.en?.value ?? id,
-        description: e.descriptions?.en?.value ?? '',
-        aliases: (e.aliases?.en ?? []).map((a) => a.value).slice(0, 5),
+        label: e.labels?.en?.value ?? e.labels?.mul?.value ?? id,
+        description: e.descriptions?.en?.value ?? e.descriptions?.mul?.value ?? '',
+        aliases: [...(e.aliases?.en ?? []), ...(e.aliases?.mul ?? [])].map((a) => a.value).slice(0, 5),
       });
     }
     await sleep(150);
