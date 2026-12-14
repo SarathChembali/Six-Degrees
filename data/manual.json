@@ -593,7 +593,7 @@
       "source": "Q414",
       "target": "Q19317",
       "type": "won",
-      "explanation": "Argentina has won the FIFA World Cup three times: 1978, 1986 and 2022.",
+      "explanation": "Argentina has won the FIFA World Cup three times (1978, 1986, 2022) and hosted it in 1978.",
       "reference": "https://www.wikidata.org/wiki/Q414",
       "bidirectional": true,
       "reverseType": "won_by"
@@ -662,21 +662,21 @@
       "id": "rel-0015",
       "source": "Q183",
       "target": "Q19317",
-      "type": "hosted",
-      "explanation": "Germany hosted the FIFA World Cup in 1974 and 2006.",
+      "type": "won",
+      "explanation": "Germany has won the FIFA World Cup four times (1954, 1974, 1990, 2014) and hosted it in 1974 and 2006.",
       "reference": "https://www.wikidata.org/wiki/Q183",
       "bidirectional": true,
-      "reverseType": "hosted_by"
+      "reverseType": "won_by"
     },
     {
       "id": "rel-0016",
       "source": "Q38",
       "target": "Q19317",
-      "type": "hosted",
-      "explanation": "Italy hosted the FIFA World Cup in 1934 and 1990.",
+      "type": "won",
+      "explanation": "Italy has won the FIFA World Cup four times (1934, 1938, 1982, 2006) and hosted it in 1934 and 1990.",
       "reference": "https://www.wikidata.org/wiki/Q38",
       "bidirectional": true,
-      "reverseType": "hosted_by"
+      "reverseType": "won_by"
     },
     {
       "id": "rel-0017",
@@ -1507,6 +1507,216 @@
       "reference": "https://www.wikidata.org/wiki/Q766",
       "bidirectional": true,
       "reverseType": "linked_to"
+    },
+    {
+      "id": "rel-0100",
+      "source": "Q142",
+      "target": "Q19317",
+      "type": "won",
+      "explanation": "France has won the FIFA World Cup twice (1998 and 2018) and hosted it in 1938 and 1998.",
+      "reference": "https://www.wikidata.org/wiki/Q142",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0101",
+      "source": "Q29",
+      "target": "Q19317",
+      "type": "won",
+      "explanation": "Spain won the FIFA World Cup in 2010 and hosted it in 1982.",
+      "reference": "https://www.wikidata.org/wiki/Q29",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0102",
+      "source": "Q145",
+      "target": "Q19317",
+      "type": "won",
+      "explanation": "England, part of the United Kingdom, won the FIFA World Cup in 1966 as hosts.",
+      "reference": "https://www.wikidata.org/wiki/Q145",
+      "bidirectional": true,
+      "reverseType": "won_by"
+    },
+    {
+      "id": "rel-0103",
+      "source": "Q45",
+      "target": "Q19317",
+      "type": "participated_in",
+      "explanation": "Portugal has played at eight FIFA World Cups, finishing third in 1966.",
+      "reference": "https://www.wikidata.org/wiki/Q45",
+      "bidirectional": true,
+      "reverseType": "featured"
+    },
+    {
+      "id": "rel-0104",
+      "source": "Q30",
+      "target": "Q19317",
+      "type": "hosted",
+      "explanation": "The United States hosted the FIFA World Cup in 1994 and co-hosts it in 2026.",
+      "reference": "https://www.wikidata.org/wiki/Q30",
+      "bidirectional": true,
+      "reverseType": "hosted_by"
+    },
+    {
+      "id": "rel-0105",
+      "source": "Q615",
+      "target": "Q90",
+      "type": "played_in",
+      "explanation": "Lionel Messi played for Paris Saint-Germain from 2021 to 2023.",
+      "reference": "https://www.wikidata.org/wiki/Q615",
+      "bidirectional": true,
+      "reverseType": "club_home_of"
+    },
+    {
+      "id": "rel-0106",
+      "source": "Q615",
+      "target": "Q29",
+      "type": "citizen_of",
+      "explanation": "Lionel Messi has held Spanish citizenship since 2005, alongside his Argentine nationality.",
+      "reference": "https://www.wikidata.org/wiki/Q615",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0107",
+      "source": "Q10520",
+      "target": "Q65",
+      "type": "played_in",
+      "explanation": "David Beckham played for LA Galaxy in Los Angeles from 2007 to 2012.",
+      "reference": "https://www.wikidata.org/wiki/Q10520",
+      "bidirectional": true,
+      "reverseType": "club_home_of"
+    },
+    {
+      "id": "rel-0108",
+      "source": "Q11571",
+      "target": "Q29",
+      "type": "played_in",
+      "explanation": "Ronaldo spent nine seasons in Spain with Real Madrid (2009–2018).",
+      "reference": "https://www.wikidata.org/wiki/Q11571",
+      "bidirectional": true,
+      "reverseType": "club_home_of"
+    },
+    {
+      "id": "rel-0109",
+      "source": "Q1835",
+      "target": "Q38",
+      "type": "played_in",
+      "explanation": "Zidane played in Italy for Juventus from 1996 to 2001.",
+      "reference": "https://www.wikidata.org/wiki/Q1835",
+      "bidirectional": true,
+      "reverseType": "club_home_of"
+    },
+    {
+      "id": "rel-0110",
+      "source": "Q1492",
+      "target": "Q5389",
+      "type": "hosted",
+      "explanation": "Barcelona hosted the Summer Olympics in 1992.",
+      "reference": "https://www.wikidata.org/wiki/Q1492",
+      "bidirectional": true,
+      "reverseType": "hosted_by"
+    },
+    {
+      "id": "rel-0111",
+      "source": "Q23548",
+      "target": "Q42262",
+      "type": "partnered_with",
+      "explanation": "NASA and ESA work together on missions such as the James Webb Space Telescope and the ISS.",
+      "reference": "https://www.wikidata.org/wiki/Q23548",
+      "bidirectional": true,
+      "reverseType": "partnered_with"
+    },
+    {
+      "id": "rel-0112",
+      "source": "Q517",
+      "target": "Q38",
+      "type": "ruled",
+      "explanation": "Napoleon was crowned King of Italy in 1805.",
+      "reference": "https://www.wikidata.org/wiki/Q517",
+      "bidirectional": true,
+      "reverseType": "ruled_by"
+    },
+    {
+      "id": "rel-0113",
+      "source": "Q2831",
+      "target": "Q65",
+      "type": "died_in",
+      "explanation": "Michael Jackson died in Los Angeles in 2009.",
+      "reference": "https://www.wikidata.org/wiki/Q2831",
+      "bidirectional": true,
+      "reverseType": "deathplace_of"
+    },
+    {
+      "id": "rel-0114",
+      "source": "Q1299",
+      "target": "Q145",
+      "type": "located_in",
+      "explanation": "The Beatles were an English band from Liverpool, United Kingdom.",
+      "reference": "https://www.wikidata.org/wiki/Q1299",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0115",
+      "source": "Q7186",
+      "target": "Q142",
+      "type": "citizen_of",
+      "explanation": "Marie Curie became a French citizen after marrying Pierre Curie in 1895.",
+      "reference": "https://www.wikidata.org/wiki/Q7186",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0116",
+      "source": "Q38111",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Leonardo DiCaprio is an American actor.",
+      "reference": "https://www.wikidata.org/wiki/Q38111",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0117",
+      "source": "Q5284",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Bill Gates is an American businessman, born in Seattle.",
+      "reference": "https://www.wikidata.org/wiki/Q5284",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0118",
+      "source": "Q36215",
+      "target": "Q30",
+      "type": "citizen_of",
+      "explanation": "Mark Zuckerberg is an American businessman, born in New York.",
+      "reference": "https://www.wikidata.org/wiki/Q36215",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
+    },
+    {
+      "id": "rel-0119",
+      "source": "Q355",
+      "target": "Q30",
+      "type": "located_in",
+      "explanation": "Facebook is run by Meta, headquartered in Menlo Park, California.",
+      "reference": "https://www.wikidata.org/wiki/Q355",
+      "bidirectional": true,
+      "reverseType": "location_of"
+    },
+    {
+      "id": "rel-0120",
+      "source": "Q25191",
+      "target": "Q145",
+      "type": "citizen_of",
+      "explanation": "Christopher Nolan is a British-American filmmaker.",
+      "reference": "https://www.wikidata.org/wiki/Q25191",
+      "bidirectional": true,
+      "reverseType": "home_country_of"
     }
   ]
 }
