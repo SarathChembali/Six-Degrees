@@ -55,6 +55,13 @@
   "license": "Public domain",
   "kind": "photo"
  },
+ "Q11035": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG/330px-Telefon_BW_2012-02-18_13-44-32.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Telefon_BW_2012-02-18_13-44-32.JPG",
+  "credit": "Berthold Werner",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
  "Q11036": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg/330px-The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg",
@@ -427,12 +434,12 @@
   "kind": "photo"
  },
  "Q163872": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Batman_in_Justice_League_TV_series.png/330px-Batman_in_Justice_League_TV_series.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Batman_in_Justice_League_TV_series.png",
-  "credit": "DC Kids",
-  "license": "CC BY 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/National_Film_Registry_logo_vector.svg/330px-National_Film_Registry_logo_vector.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Film_Registry_logo_vector.svg",
+  "credit": "Library of Congress",
+  "license": "Public domain",
   "kind": "photo",
-  "pictured": "Batman"
+  "pictured": "National Film Registry"
  },
  "Q165219": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/330px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg",
@@ -601,14 +608,6 @@
   "credit": "Museum of Modern Art Matthew Carter",
   "license": "Public domain",
   "kind": "logo"
- },
- "Q188770": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/FameMonsterLogo.png/330px-FameMonsterLogo.png",
-  "page": "https://commons.wikimedia.org/wiki/File:FameMonsterLogo.png",
-  "credit": "Haus Of GaGa, Hedi Slimane",
-  "license": "Public domain",
-  "kind": "photo",
-  "pictured": "The Fame Monster"
  },
  "Q19020": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Red_carpet_Academy_Awards_2009.jpg/330px-Red_carpet_Academy_Awards_2009.jpg",
@@ -855,14 +854,6 @@
   "license": "Public domain",
   "kind": "photo"
  },
- "Q25442668": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Batman_in_Justice_League_TV_series.png/330px-Batman_in_Justice_League_TV_series.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Batman_in_Justice_League_TV_series.png",
-  "credit": "DC Kids",
-  "license": "CC BY 3.0",
-  "kind": "photo",
-  "pictured": "Batman"
- },
  "Q255": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/330px-Beethoven.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
@@ -905,6 +896,13 @@
   "license": "CC BY 3.0",
   "kind": "photo"
  },
+ "Q2695156": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Batman_in_Justice_League_TV_series.png/330px-Batman_in_Justice_League_TV_series.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Batman_in_Justice_League_TV_series.png",
+  "credit": "DC Kids",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
  "Q27586": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ferrari_wordmark.svg/330px-Ferrari_wordmark.svg.png",
   "page": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
@@ -913,12 +911,12 @@
   "kind": "logo"
  },
  "Q276": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Esterno_del_teatro_Ariston_Festival_di_Sanremo_2026.jpg/330px-Esterno_del_teatro_Ariston_Festival_di_Sanremo_2026.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Esterno_del_teatro_Ariston_Festival_di_Sanremo_2026.jpg",
-  "credit": "Ferdinando Traversa",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Presenters_kicking_off_the_1st_Semi-Final_of_the_2026_Eurovision_Song_Contest_01.jpg/330px-Presenters_kicking_off_the_1st_Semi-Final_of_the_2026_Eurovision_Song_Contest_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Presenters_kicking_off_the_1st_Semi-Final_of_the_2026_Eurovision_Song_Contest_01.jpg",
+  "credit": "Quejaytee",
   "license": "CC BY-SA 4.0",
   "kind": "photo",
-  "pictured": "Sanremo Music Festival"
+  "pictured": "Eurovision Song Contest 2026"
  },
  "Q2766": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_17_Pro_Vector.svg/330px-IPhone_17_Pro_Vector.svg.png",

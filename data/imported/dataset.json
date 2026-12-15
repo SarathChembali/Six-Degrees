@@ -1657,15 +1657,17 @@
    "the": true
   },
   {
-   "id": "Q25442668",
+   "id": "Q2695156",
    "name": "Batman",
    "aliases": [
-    "Thomas Wayne",
-    "Batman (Flashpoint)",
-    "Batman (Thomas Wayne)"
+    "the Batman",
+    "Bat-Man",
+    "Matches Malone",
+    "Sir Hemingford Grey",
+    "Mordecai Wayne"
    ],
    "category": "creative_work",
-   "description": "Superhero’s incarnation by the fictional character Thomas Wayne in some Batman comic books"
+   "description": "Fictional character in DC Comics"
   },
   {
    "id": "Q2562640",
@@ -3924,6 +3926,17 @@
    "reverseExplanation": "Medusa is Pegasus's mother."
   },
   {
+   "id": "wd-Q163872-P144-Q2695156",
+   "source": "Q163872",
+   "target": "Q2695156",
+   "type": "based_on",
+   "explanation": "The Dark Knight is based on Batman.",
+   "reference": "https://www.wikidata.org/wiki/Q163872#P144",
+   "bidirectional": true,
+   "reverseType": "inspired",
+   "reverseExplanation": "Batman inspired The Dark Knight."
+  },
+  {
    "id": "wd-Q163872-P161-Q45772",
    "source": "Q163872",
    "target": "Q45772",
@@ -5046,17 +5059,6 @@
    "reverseExplanation": "Earth is orbited by the International Space Station."
   },
   {
-   "id": "wd-Q25442668-P27-Q30",
-   "source": "Q25442668",
-   "target": "Q30",
-   "type": "citizen_of",
-   "explanation": "Batman is a citizen of the United States.",
-   "reference": "https://www.wikidata.org/wiki/Q25442668#P27",
-   "bidirectional": true,
-   "reverseType": "home_country_of",
-   "reverseExplanation": "The United States is the home country of Batman."
-  },
-  {
    "id": "wd-Q254-P20-Q1741",
    "source": "Q254",
    "target": "Q1741",
@@ -5165,6 +5167,39 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "The United States is the home country of Taylor Swift."
+  },
+  {
+   "id": "wd-Q2695156-P175-Q45772",
+   "source": "Q2695156",
+   "target": "Q45772",
+   "type": "performed_by",
+   "explanation": "Batman was performed by Christian Bale.",
+   "reference": "https://www.wikidata.org/wiki/Q2695156#P175",
+   "bidirectional": true,
+   "reverseType": "performed",
+   "reverseExplanation": "Christian Bale performed Batman."
+  },
+  {
+   "id": "wd-Q2695156-P27-Q30",
+   "source": "Q2695156",
+   "target": "Q30",
+   "type": "citizen_of",
+   "explanation": "Batman is a citizen of the United States.",
+   "reference": "https://www.wikidata.org/wiki/Q2695156#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "The United States is the home country of Batman."
+  },
+  {
+   "id": "wd-Q2695156-P69-Q35794",
+   "source": "Q2695156",
+   "target": "Q35794",
+   "type": "studied_at",
+   "explanation": "Batman studied at University of Cambridge.",
+   "reference": "https://www.wikidata.org/wiki/Q2695156#P69",
+   "bidirectional": true,
+   "reverseType": "alumni_include",
+   "reverseExplanation": "University of Cambridge counts Batman among its alumni."
   },
   {
    "id": "wd-Q27586-P17-Q38",
