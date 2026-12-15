@@ -9,6 +9,7 @@
     "verify-qids": "tsx scripts/verify-qids.ts",
     "import": "tsx scripts/import-wikidata.ts",
     "import:images": "tsx scripts/import-images.ts",
+    "inspect": "tsx scripts/inspect-wikidata.ts",
     "predev": "npm run data",
     "dev": "vite",
     "prebuild": "npm run data",

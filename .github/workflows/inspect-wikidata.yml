@@ -1,0 +1,27 @@
+name: Inspect Wikidata
+# Debugging aid, run by hand: Actions → Inspect Wikidata → enter item IDs (e.g. "Q7318 Q183").
+# Prints what Wikidata says about them and what the game's live check finds between them.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Wikidata item IDs, separated by spaces
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run inspect -- $IDS
+        env:
+          IDS: ${{ inputs.ids }}
+          WIKIDATA_CONTACT: ${{ vars.WIKIDATA_CONTACT }}

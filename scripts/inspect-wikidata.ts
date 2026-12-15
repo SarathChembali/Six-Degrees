@@ -1,0 +1,60 @@
+/**
+ * Debugging aid: what does Wikidata say about these items, and does the live check link them?
+ *
+ *   npm run inspect -- Q7318 Q183 Q7341
+ *
+ * Prints each item's statements that point at other items (with labels), then runs the game's
+ * own live-check query for every pair and reports what it finds and how long it takes.
+ * Also runnable from GitHub: Actions → Inspect Wikidata.
+ */
+import { linkQuery, parseLinks } from '../src/services/wikidataClient';
+
+const API = 'https://www.wikidata.org/w/api.php';
+const SPARQL = 'https://query.wikidata.org/sparql';
+const contact = process.env.WIKIDATA_CONTACT;
+const headers = { 'User-Agent': `SixDegreesInspect/0.1${contact ? ` (${contact})` : ''}`, Accept: 'application/json' };
+
+const ids = process.argv.slice(2).filter((a) => /^Q\d+$/.test(a));
+if (ids.length === 0) {
+  console.error('Usage: npm run inspect -- Q7318 Q183');
+  process.exit(1);
+}
+
+type Claims = Record<string, { mainsnak: { datavalue?: { value?: { id?: string } } } }[]>;
+const json = (await (await fetch(`${API}?action=wbgetentities&ids=${ids.join('|')}&props=claims|labels&languages=en&format=json`, { headers })).json()) as {
+  entities: Record<string, { labels?: { en?: { value: string } }; claims?: Claims }>;
+};
+
+const targets = new Set<string>();
+for (const e of Object.values(json.entities))
+  for (const cs of Object.values(e.claims ?? {})) for (const c of cs) if (c.mainsnak.datavalue?.value?.id) targets.add(c.mainsnak.datavalue.value.id);
+const labelIds = [...targets, ...Object.keys(json.entities)];
+const labels = new Map<string, string>();
+for (let i = 0; i < labelIds.length; i += 50) {
+  const l = (await (await fetch(`${API}?action=wbgetentities&ids=${labelIds.slice(i, i + 50).join('|')}&props=labels&languages=en|mul&format=json`, { headers })).json()) as {
+    entities: Record<string, { labels?: Record<string, { value: string }> }>;
+  };
+  for (const [id, e] of Object.entries(l.entities)) labels.set(id, e.labels?.en?.value ?? e.labels?.mul?.value ?? id);
+}
+const name = (id: string) => `${labels.get(id) ?? id} (${id})`;
+
+for (const [id, e] of Object.entries(json.entities)) {
+  console.log(`\n== ${name(id)}`);
+  for (const [p, cs] of Object.entries(e.claims ?? {})) {
+    const vals = cs.map((c) => c.mainsnak.datavalue?.value?.id).filter((v): v is string => !!v);
+    if (vals.length === 0) continue;
+    const shown = vals.slice(0, 6).map(name).join(', ');
+    console.log(`  ${p.padEnd(6)} ${shown}${vals.length > 6 ? ` … (+${vals.length - 6})` : ''}`);
+  }
+}
+
+console.log('\n== Live check (the game’s own query)');
+for (let i = 0; i < ids.length; i++)
+  for (let j = i + 1; j < ids.length; j++) {
+    const [a, b] = [ids[i]!, ids[j]!];
+    const started = Date.now();
+    const res = await fetch(`${SPARQL}?format=json&query=${encodeURIComponent(linkQuery(a, b))}`, { headers });
+    const ms = Date.now() - started;
+    const found = res.ok ? parseLinks((await res.json()) as Parameters<typeof parseLinks>[0]) : [];
+    console.log(`  ${name(a)} ↔ ${name(b)}: HTTP ${res.status} in ${ms} ms → ${found.map((l) => `${l.property} ${l.direction}`).join(', ') || 'no link'}`);
+  }
