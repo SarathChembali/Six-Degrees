@@ -43,7 +43,16 @@ async function getJson<T>(url: string, attempt = 1, body?: URLSearchParams): Pro
     return getJson<T>(url, attempt + 1, body);
   }
   if (!res.ok) throw new Error(`Wikidata HTTP ${res.status} for ${url.slice(0, 120)}…`);
-  return (await res.json()) as T;
+  const text = await res.text();
+  try {
+    return JSON.parse(text) as T;
+  } catch (e) {
+    // The query service cuts a reply short when a query runs out of time.
+    if (attempt >= 5) throw e;
+    console.warn(`  Wikidata sent an incomplete reply, retrying…`);
+    await sleep(2000 * attempt);
+    return getJson<T>(url, attempt + 1, body);
+  }
 }
 
 const sparql = <T>(query: string) => getJson<T>(SPARQL, 1, new URLSearchParams({ format: 'json', query }));
@@ -144,6 +153,8 @@ async function fetchLabels(qids: string[]): Promise<Map<string, { label: string;
 
 async function fetchFacts(qids: string[]): Promise<Fact[]> {
   const objects = qids.map((q) => `wd:${q}`).join(' ');
+  // A FILTER, not a VALUES block: the query service evaluates VALUES first, multiplying everything out.
+  const isKnown = (v: string) => `FILTER(${v} IN (${qids.map((q) => `wd:${q}`).join(', ')}))`;
   // Same rules as the live check (src/services/wikidataClient.ts linkQuery): any statement that isn't deprecated.
   const props = ALLOWED_PROPERTY_IDS.map((p) => `(wdt:${p} p:${p} ps:${p})`).join(' ');
   const formerProps = FORMER_STATE_PROPERTIES.map((p) => `wdt:${p}`).join(' ');
@@ -156,7 +167,7 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
     const query =
       // Kept in this order (optimizer "None"): each subject's own statements, then keep those pointing at a known entity.
       `SELECT DISTINCT ?s ?p ?o WHERE { hint:Query hint:optimizer "None" . VALUES ?s { ${subjects} } VALUES (?p ?claim ?ps) { ${props} } ` +
-      `?s ?claim ?st . ?st ?ps ?o . VALUES ?o { ${objects} } FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }`;
+      `?s ?claim ?st . ?st ?ps ?o . ${isKnown('?o')} FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }`;
     const json = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(query);
     for (const b of json.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
@@ -176,7 +187,7 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
       `{ ?via wdt:P3842 ?s . BIND("P3842" AS ?rel) } UNION { ?via wdt:P1366 ?s . BIND("P1366" AS ?rel) } UNION { ?s wdt:P1365 ?via . BIND("P1365" AS ?rel) } ` +
       `?via wdt:P31 wd:Q3024240 . VALUES ?p { ${formerProps} } ` +
       `{ ?via ?p ?o . BIND("forward" AS ?dir) } UNION { ?o ?p ?via . BIND("reverse" AS ?dir) } ` +
-      `VALUES ?o { ${objects} } FILTER(?via != ?s && ?o != ?s) ?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") }`;
+      `${isKnown('?o')} FILTER(?via != ?s && ?o != ?s) ?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") }`;
     const viaFormer = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(former);
     for (const b of viaFormer.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
