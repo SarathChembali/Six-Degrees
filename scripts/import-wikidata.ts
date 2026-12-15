@@ -154,8 +154,9 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
       .map((q) => `wd:${q}`)
       .join(' ');
     const query =
-      `SELECT DISTINCT ?s ?p ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } VALUES (?p ?claim ?ps) { ${props} } ` +
-      `?s ?claim ?st . ?st ?ps ?o . FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }`;
+      // Kept in this order (optimizer "None"): each subject's own statements, then keep those pointing at a known entity.
+      `SELECT DISTINCT ?s ?p ?o WHERE { hint:Query hint:optimizer "None" . VALUES ?s { ${subjects} } VALUES (?p ?claim ?ps) { ${props} } ` +
+      `?s ?claim ?st . ?st ?ps ?o . VALUES ?o { ${objects} } FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }`;
     const json = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(query);
     for (const b of json.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
@@ -171,11 +172,11 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
     }
     // Countries also take part in what their former states took part in (Germany → World War II via Nazi Germany).
     const former =
-      `SELECT DISTINCT ?s ?via ?viaLabel ?rel ?p ?dir ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } ` +
+      `SELECT DISTINCT ?s ?via ?viaLabel ?rel ?p ?dir ?o WHERE { hint:Query hint:optimizer "None" . VALUES ?s { ${subjects} } ` +
       `{ ?via wdt:P3842 ?s . BIND("P3842" AS ?rel) } UNION { ?via wdt:P1366 ?s . BIND("P1366" AS ?rel) } UNION { ?s wdt:P1365 ?via . BIND("P1365" AS ?rel) } ` +
-      `?via wdt:P31 wd:Q3024240 . FILTER(?via != ?s && ?o != ?s) VALUES ?p { ${formerProps} } ` +
+      `?via wdt:P31 wd:Q3024240 . VALUES ?p { ${formerProps} } ` +
       `{ ?via ?p ?o . BIND("forward" AS ?dir) } UNION { ?o ?p ?via . BIND("reverse" AS ?dir) } ` +
-      `?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") }`;
+      `VALUES ?o { ${objects} } FILTER(?via != ?s && ?o != ?s) ?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") }`;
     const viaFormer = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(former);
     for (const b of viaFormer.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
