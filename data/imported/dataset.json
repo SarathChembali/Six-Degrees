@@ -2848,6 +2848,17 @@
    "reverseExplanation": "India is the home country of Mahatma Gandhi."
   },
   {
+   "id": "wd-Q10132-P1346-Q41520-edition",
+   "source": "Q10132",
+   "target": "Q41520",
+   "type": "won_at_edition",
+   "explanation": "Rafael Nadal won 2008 Wimbledon Championships – men's singles. That was part of 2008 Wimbledon Championships, an edition of the Wimbledon Championships.",
+   "reference": "https://www.wikidata.org/wiki/Q368797#P1346",
+   "bidirectional": true,
+   "reverseType": "won_at_edition",
+   "reverseExplanation": "Rafael Nadal won 2008 Wimbledon Championships – men's singles. That was part of 2008 Wimbledon Championships, an edition of the Wimbledon Championships."
+  },
+  {
    "id": "wd-Q10132-P27-Q29",
    "source": "Q10132",
    "target": "Q29",
@@ -2934,6 +2945,17 @@
    "bidirectional": true,
    "reverseType": "partner_of",
    "reverseExplanation": "Cleopatra was in a relationship with Julius Caesar."
+  },
+  {
+   "id": "wd-Q10520-P1344-Q19317-edition",
+   "source": "Q10520",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "David Beckham took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q10520#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "David Beckham took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup."
   },
   {
    "id": "wd-Q10520-P19-Q84",
@@ -3112,6 +3134,17 @@
    "reverseExplanation": "The United Kingdom is home to Liverpool F.C."
   },
   {
+   "id": "wd-Q11459-P1346-Q41520-edition",
+   "source": "Q11459",
+   "target": "Q41520",
+   "type": "won_at_edition",
+   "explanation": "Serena Williams won 2009 Wimbledon Championships – women's singles. That was part of 2009 Wimbledon Championships, an edition of the Wimbledon Championships.",
+   "reference": "https://www.wikidata.org/wiki/Q752763#P1346",
+   "bidirectional": true,
+   "reverseType": "won_at_edition",
+   "reverseExplanation": "Serena Williams won 2009 Wimbledon Championships – women's singles. That was part of 2009 Wimbledon Championships, an edition of the Wimbledon Championships."
+  },
+  {
    "id": "wd-Q11459-P27-Q30",
    "source": "Q11459",
    "target": "Q30",
@@ -3132,6 +3165,17 @@
    "bidirectional": true,
    "reverseType": "father_of",
    "reverseExplanation": "Jupiter (god) is Mercury (god)'s father."
+  },
+  {
+   "id": "wd-Q11571-P1344-Q19317-edition",
+   "source": "Q11571",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "Cristiano Ronaldo took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q11571#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Cristiano Ronaldo took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup."
   },
   {
    "id": "wd-Q11571-P27-Q45",
@@ -3387,6 +3431,17 @@
    "reverseExplanation": "Italy is home to The Last Supper."
   },
   {
+   "id": "wd-Q12897-P1344-Q19317-edition",
+   "source": "Q12897",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "Pelé took part in 1958 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q12897#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Pelé took part in 1958 FIFA World Cup. That was an edition of the FIFA World Cup."
+  },
+  {
    "id": "wd-Q12897-P138-Q8743",
    "source": "Q12897",
    "target": "Q8743",
@@ -3596,6 +3651,17 @@
    "reverseExplanation": "Italy is home to Juventus FC."
   },
   {
+   "id": "wd-Q1426-P2522-Q41520-edition",
+   "source": "Q1426",
+   "target": "Q41520",
+   "type": "won_at_edition",
+   "explanation": "Roger Federer won 2006 Wimbledon Championships – men's singles. That was part of 2006 Wimbledon Championships, an edition of the Wimbledon Championships.",
+   "reference": "https://www.wikidata.org/wiki/Q1426#P2522",
+   "bidirectional": true,
+   "reverseType": "won_at_edition",
+   "reverseExplanation": "Roger Federer won 2006 Wimbledon Championships – men's singles. That was part of 2006 Wimbledon Championships, an edition of the Wimbledon Championships."
+  },
+  {
    "id": "wd-Q1426-P27-Q258",
    "source": "Q1426",
    "target": "Q258",
@@ -3616,6 +3682,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "Switzerland is the home country of Roger Federer."
+  },
+  {
+   "id": "wd-Q142794-P1344-Q19317-edition",
+   "source": "Q142794",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "Neymar took part in 2014 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q142794#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Neymar took part in 2014 FIFA World Cup. That was an edition of the FIFA World Cup."
   },
   {
    "id": "wd-Q142794-P27-Q155",
@@ -3728,14 +3805,14 @@
    "reverseExplanation": "Germany shares a border with the United Kingdom."
   },
   {
-   "id": "wd-Q145-Q174193-P710-Q361",
+   "id": "wd-Q145-P710-Q361-former_state",
    "source": "Q145",
    "target": "Q361",
-   "type": "featured_as_former_state",
+   "type": "participated_in_as_former_state",
    "explanation": "United Kingdom of Great Britain and Ireland took part in World War I. The United Kingdom succeeded United Kingdom of Great Britain and Ireland.",
    "reference": "https://www.wikidata.org/wiki/Q361#P710",
    "bidirectional": true,
-   "reverseType": "featured_as_former_state",
+   "reverseType": "participated_in_as_former_state",
    "reverseExplanation": "United Kingdom of Great Britain and Ireland took part in World War I. The United Kingdom succeeded United Kingdom of Great Britain and Ireland."
   },
   {
@@ -3794,14 +3871,14 @@
    "reverseExplanation": "South Korea shares a border with China."
   },
   {
-   "id": "wd-Q148-Q13426199-P710-Q362",
+   "id": "wd-Q148-P710-Q362-former_state",
    "source": "Q148",
    "target": "Q362",
-   "type": "featured_as_former_state",
+   "type": "participated_in_as_former_state",
    "explanation": "Republic of China took part in World War II. Republic of China covered land that is now part of China.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
-   "reverseType": "featured_as_former_state",
+   "reverseType": "participated_in_as_former_state",
    "reverseExplanation": "Republic of China took part in World War II. Republic of China covered land that is now part of China."
   },
   {
@@ -4212,6 +4289,17 @@
    "reverseExplanation": "Steven Spielberg directed Jurassic Park."
   },
   {
+   "id": "wd-Q169898-P1346-Q1968-edition",
+   "source": "Q169898",
+   "target": "Q1968",
+   "type": "won_at_edition",
+   "explanation": "Scuderia Ferrari won 1970 Canadian Grand Prix. That was part of 1970 Formula One season, an edition of Formula One.",
+   "reference": "https://www.wikidata.org/wiki/Q65341#P1346",
+   "bidirectional": true,
+   "reverseType": "won_at_edition",
+   "reverseExplanation": "Scuderia Ferrari won 1970 Canadian Grand Prix. That was part of 1970 Formula One season, an edition of Formula One."
+  },
+  {
    "id": "wd-Q169898-P17-Q38",
    "source": "Q169898",
    "target": "Q38",
@@ -4333,6 +4421,17 @@
    "reverseExplanation": "The United States is the home country of Madonna."
   },
   {
+   "id": "wd-Q17515-P1344-Q19317-edition",
+   "source": "Q17515",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "Diego Maradona took part in 1982 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q17515#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Diego Maradona took part in 1982 FIFA World Cup. That was an edition of the FIFA World Cup."
+  },
+  {
    "id": "wd-Q17515-P27-Q414",
    "source": "Q17515",
    "target": "Q414",
@@ -4410,7 +4509,7 @@
    "reverseExplanation": "The International Space Station featured Japan."
   },
   {
-   "id": "wd-Q17-Q188712-P1344-Q361",
+   "id": "wd-Q17-P1344-Q361-former_state",
    "source": "Q17",
    "target": "Q361",
    "type": "participated_in_as_former_state",
@@ -4487,6 +4586,17 @@
    "reverseExplanation": "Kingdom of England is home to Manchester."
   },
   {
+   "id": "wd-Q18233-P1344-Q276-edition",
+   "source": "Q18233",
+   "target": "Q276",
+   "type": "participated_in_at_edition",
+   "explanation": "ABBA took part in Eurovision Song Contest 1974. That was an edition of the Eurovision Song Contest.",
+   "reference": "https://www.wikidata.org/wiki/Q18233#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "ABBA took part in Eurovision Song Contest 1974. That was an edition of the Eurovision Song Contest."
+  },
+  {
    "id": "wd-Q18233-P495-Q34",
    "source": "Q18233",
    "target": "Q34",
@@ -4496,6 +4606,17 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "Sweden is where ABBA comes from."
+  },
+  {
+   "id": "wd-Q1835-P1344-Q19317-edition",
+   "source": "Q1835",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "Zinedine Zidane took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q1835#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Zinedine Zidane took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup."
   },
   {
    "id": "wd-Q1835-P27-Q142",
@@ -4608,14 +4729,14 @@
    "reverseExplanation": "The Netherlands shares a border with Germany."
   },
   {
-   "id": "wd-Q183-Q7318-P710-Q362",
+   "id": "wd-Q183-P710-Q362-former_state",
    "source": "Q183",
    "target": "Q362",
-   "type": "featured_as_former_state",
+   "type": "participated_in_as_former_state",
    "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Germany.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
-   "reverseType": "featured_as_former_state",
+   "reverseType": "participated_in_as_former_state",
    "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Germany."
   },
   {
@@ -4892,6 +5013,17 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "The United Kingdom is where Nineteen Eighty-Four comes from."
+  },
+  {
+   "id": "wd-Q21621995-P1344-Q19317-edition",
+   "source": "Q21621995",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "Kylian Mbappé took part in 2018 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q21621995#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Kylian Mbappé took part in 2018 FIFA World Cup. That was an edition of the FIFA World Cup."
   },
   {
    "id": "wd-Q21621995-P19-Q90",
@@ -6379,14 +6511,14 @@
    "reverseExplanation": "The European Space Agency counts Poland among its members."
   },
   {
-   "id": "wd-Q36-Q7318-P710-Q362",
+   "id": "wd-Q36-P710-Q362-former_state",
    "source": "Q36",
    "target": "Q362",
-   "type": "featured_as_former_state",
+   "type": "participated_in_as_former_state",
    "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Poland.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
-   "reverseType": "featured_as_former_state",
+   "reverseType": "participated_in_as_former_state",
    "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Poland."
   },
   {
@@ -6786,14 +6918,14 @@
    "reverseExplanation": "Jamaica is the home country of Bob Marley."
   },
   {
-   "id": "wd-Q40-Q7318-P710-Q362",
+   "id": "wd-Q40-P710-Q362-former_state",
    "source": "Q40",
    "target": "Q362",
-   "type": "featured_as_former_state",
+   "type": "participated_in_as_former_state",
    "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Austria.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
-   "reverseType": "featured_as_former_state",
+   "reverseType": "participated_in_as_former_state",
    "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Austria."
   },
   {
@@ -7686,6 +7818,17 @@
    "bidirectional": true,
    "reverseType": "employed",
    "reverseExplanation": "FC Barcelona employed Lionel Messi."
+  },
+  {
+   "id": "wd-Q615-P1344-Q19317-edition",
+   "source": "Q615",
+   "target": "Q19317",
+   "type": "participated_in_at_edition",
+   "explanation": "Lionel Messi took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup.",
+   "reference": "https://www.wikidata.org/wiki/Q615#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Lionel Messi took part in 2006 FIFA World Cup. That was an edition of the FIFA World Cup."
   },
   {
    "id": "wd-Q615-P27-Q29",
@@ -8821,6 +8964,17 @@
    "reverseExplanation": "The United Kingdom is home to Arsenal F.C."
   },
   {
+   "id": "wd-Q9671-P1344-Q1968-edition",
+   "source": "Q9671",
+   "target": "Q1968",
+   "type": "participated_in_at_edition",
+   "explanation": "Michael Schumacher took part in 1994 Formula One World Championship. That was an edition of Formula One.",
+   "reference": "https://www.wikidata.org/wiki/Q9671#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_at_edition",
+   "reverseExplanation": "Michael Schumacher took part in 1994 Formula One World Championship. That was an edition of Formula One."
+  },
+  {
    "id": "wd-Q9671-P27-Q183",
    "source": "Q9671",
    "target": "Q183",
@@ -8863,6 +9017,17 @@
    "bidirectional": true,
    "reverseType": "player",
    "reverseExplanation": "Scuderia Ferrari's players have included Lewis Hamilton."
+  },
+  {
+   "id": "wd-Q9673-P641-Q1968",
+   "source": "Q9673",
+   "target": "Q1968",
+   "type": "sport",
+   "explanation": "Formula One is the sport of Lewis Hamilton.",
+   "reference": "https://www.wikidata.org/wiki/Q9673#P641",
+   "bidirectional": true,
+   "reverseType": "sport_of",
+   "reverseExplanation": "Formula One is the sport of Lewis Hamilton."
   },
   {
    "id": "wd-Q9682-P19-Q84",
