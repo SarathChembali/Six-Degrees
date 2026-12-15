@@ -15,7 +15,15 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { DatasetInput, EntityInput } from '../src/core/types';
-import { ALLOWED_PROPERTY_IDS, COUNTED_STATEMENT_FILTER, FORMER_STATE_PROPERTIES, phrase, type FormerStateRelation } from '../src/core/wikidataRules';
+import {
+  ALLOWED_PROPERTY_IDS,
+  COUNTED_STATEMENT_FILTER,
+  EDITION_PROPERTIES,
+  FORMER_STATE_PROPERTIES,
+  phrase,
+  type EditionRelation,
+  type FormerStateRelation,
+} from '../src/core/wikidataRules';
 import { pickBest, toRelationships, type Fact, type SearchHit, type Seed } from './importLib';
 
 const DATA = resolve(import.meta.dirname, '../data');
@@ -196,7 +204,45 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
         s: id('s'),
         p: id('p'),
         o: id('o'),
-        via: { id: id('via'), label: b.viaLabel!.value, relation: b.rel!.value as FormerStateRelation, direction: b.dir!.value as 'forward' | 'reverse' },
+        link: {
+          property: id('p'),
+          direction: b.dir!.value as 'forward' | 'reverse',
+          via: { kind: 'former_state', side: 'from', id: id('via'), label: b.viaLabel!.value, relation: b.rel!.value as FormerStateRelation },
+        },
+      });
+    }
+    // Recurring events count for what happened at their editions (Federer → Wimbledon via his 2003 title),
+    // and an edition links to its event. Same rule as the live check; starts from each subject's own statements.
+    const editionOf =
+      `{ ?ed wdt:P3450 ?series . BIND("P3450" AS ?rel) } UNION { ?ed wdt:P179 ?series . BIND("P179" AS ?rel) } ` +
+      `UNION { ?ed wdt:P31 ?series . FILTER EXISTS { ?ed wdt:P155|wdt:P156 ?neighbour } BIND("P31" AS ?rel) } ` +
+      `${isKnown('?series')} FILTER(?ed != ?series && ?series != ?s)`;
+    const labels = `OPTIONAL { ?ev rdfs:label ?evLabel . FILTER(LANG(?evLabel) = "en") } OPTIONAL { ?ed rdfs:label ?edLabel . FILTER(LANG(?edLabel) = "en") }`;
+    const editions =
+      `SELECT DISTINCT ?s ?p ?dir ?ev ?evLabel ?ed ?edLabel ?rel ?series WHERE { hint:Query hint:optimizer "None" . VALUES ?s { ${subjects} } ` +
+      `{ VALUES ?p { ${EDITION_PROPERTIES.map((p) => `wdt:${p}`).join(' ')} } { ?s ?p ?ev . BIND("forward" AS ?dir) } UNION { ?ev ?p ?s . BIND("reverse" AS ?dir) } ` +
+      `?ev wdt:P361? ?ed . } UNION { ?s wdt:P361? ?ed . } ${editionOf} ${labels} }`; // second branch: ?s is itself (part of) an edition
+    const viaEdition = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(editions);
+    for (const b of viaEdition.results.bindings) {
+      const id = (k: string) => b[k]!.value.split('/').pop()!;
+      const statement = !!b.p;
+      const event = b.ev ? { id: id('ev'), label: b.evLabel?.value ?? id('ev') } : { id: id('s'), label: id('s') };
+      facts.push({
+        s: id('s'),
+        p: statement ? id('p') : id('rel'),
+        o: id('series'),
+        link: {
+          property: statement ? id('p') : id('rel'),
+          direction: statement ? (b.dir!.value as 'forward' | 'reverse') : 'forward',
+          via: {
+            kind: 'edition',
+            side: 'to',
+            statement,
+            event,
+            edition: { id: id('ed'), label: b.edLabel?.value ?? id('ed') },
+            relation: id('rel') as EditionRelation,
+          },
+        },
       });
     }
     console.log(`  facts: subjects ${i + 1}–${Math.min(i + 60, qids.length)} of ${qids.length}`);

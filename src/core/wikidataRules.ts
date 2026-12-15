@@ -6,7 +6,8 @@
  * A statement "Ronaldo —P54→ Real Madrid" read forwards uses `forward`; read from Real Madrid's side uses `reverse`.
  *
  * Deliberately NOT included: instance of (P31), subclass of (P279), sex or gender (P21), occupation (P106),
- * languages (P1412/P103), sport (P641), continent (P30), religion (P140). They link almost everything.
+ * languages (P1412/P103), continent (P30), religion (P140). They link almost everything.
+ * Sport (P641) is included: "tennis" is a hub like a country is, and Federer → tennis → Sinner reads naturally.
  */
 export interface PropertyRule {
   type: string;
@@ -39,6 +40,9 @@ export const ALLOWED_PROPERTIES: Readonly<Record<string, PropertyRule>> = {
   P115: { type: 'home_venue', reverseType: 'venue_of', forward: '{s} plays home games at {o}.', reverse: '{o} is the home venue of {s}.' },
   P1344: { type: 'participated_in', reverseType: 'featured', forward: '{s} took part in {o}.', reverse: '{o} featured {s}.' },
   P710: { type: 'featured', reverseType: 'participated_in', forward: '{o} took part in {s}.', reverse: '{o} took part in {s}.' },
+  P2522: { type: 'won', reverseType: 'won_by', forward: '{s} won {o}.', reverse: '{s} won {o}.' },
+  P1346: { type: 'won_by', reverseType: 'won', forward: '{o} won {s}.', reverse: '{o} won {s}.' },
+  P641: { type: 'sport', reverseType: 'sport_of', forward: '{o} is the sport of {s}.', reverse: '{o} is the sport of {s}.' },
   P1923: { type: 'featured', reverseType: 'participated_in', forward: '{o} took part in {s}.', reverse: '{o} took part in {s}.' },
   // Places
   P17: { type: 'located_in', reverseType: 'location_of', forward: '{s} is in {o}.', reverse: '{o} is home to {s}.' },
@@ -82,6 +86,40 @@ export const ALLOWED_PROPERTIES: Readonly<Record<string, PropertyRule>> = {
 };
 
 export const ALLOWED_PROPERTY_IDS: readonly string[] = Object.keys(ALLOWED_PROPERTIES);
+
+/**
+ * Editions. Each year of a recurring event is its own Wikidata item ("2003 Wimbledon Championships"),
+ * and results are recorded on those, often on a sub-event ("… – men's singles"). So an edition, or a
+ * part of one, counts as the event: Federer won the 2003 men's singles → Federer won at Wimbledon.
+ *
+ * How Wimbledon-style editions point at their event:
+ *  P3450 sports season of (2014 FIFA World Cup → FIFA World Cup), P179 part of the series, or
+ *  P31 instance of (2003 Wimbledon Championships → Wimbledon Championships), counted only when the item
+ *  also has a previous or next edition (P155/P156): otherwise "instance of" is just a type like "film".
+ */
+export const EDITION_RELATIONS = ['P3450', 'P179', 'P31'] as const;
+export type EditionRelation = (typeof EDITION_RELATIONS)[number];
+/** Facts that carry over from an edition to its event: winning and taking part. */
+export const EDITION_PROPERTIES: readonly string[] = ['P2522', 'P1346', 'P1344', 'P710', 'P1923'];
+
+/**
+ * "Roger Federer won 2003 Wimbledon Championships – men's singles. That was part of the 2003 Wimbledon
+ * Championships, an edition of the Wimbledon Championships."
+ * Without a statement, the item itself is the edition (or part of one): "2014 FIFA World Cup is an
+ * edition of the FIFA World Cup."
+ */
+export function explainViaEdition(
+  statement: { property: string; direction: 'forward' | 'reverse'; subjectName: string; objectName: string } | null,
+  eventName: string,
+  editionName: string,
+  seriesName: string,
+): { type: string; explanation: string } | null {
+  const ofSeries = eventName === editionName ? `an edition of ${seriesName}` : `part of ${editionName}, an edition of ${seriesName}`;
+  if (!statement) return { type: 'edition_of', explanation: capitalise(`${eventName} is ${ofSeries}.`) };
+  const base = explain(statement.property, statement.direction, statement.subjectName, statement.objectName);
+  if (!base) return null;
+  return { type: `${base.type}_at_edition`, explanation: `${base.explanation} That was ${ofSeries}.` };
+}
 
 /**
  * Qualifiers that hedge a statement: nature of statement (P5102: "de facto", "disputed", …) and

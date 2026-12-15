@@ -207,11 +207,12 @@ function FeedbackNote({
 }) {
   if (!feedback || feedback.result.ok) return null;
   const name = directory.name(feedback.id);
+  const problem = feedback.result.trace?.find((t) => t.outcome === 'unavailable')?.problem;
   const messages: Record<string, string> = {
     NO_RELATIONSHIP: `No known link between ${fromName} and ${name}.`,
     ALREADY_IN_PATH: `${name} is already on the board.`,
     TOO_BROAD: `${name} is too broad to count as a lead. No strike.`,
-    UNAVAILABLE: `Couldn't check that lead right now. Try again. No strike.`,
+    UNAVAILABLE: `Couldn't check that lead right now${problem ? ` (${problem})` : ''}. Try again. No strike.`,
     UNKNOWN_ENTITY: `Unknown entity.`,
   };
   const isStrike = feedback.result.reason === 'NO_RELATIONSHIP';

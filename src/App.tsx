@@ -4,13 +4,30 @@ import type { Graph } from './core/graph';
 import { dailyPuzzle, randomPuzzle, utcDateString } from './core/puzzles';
 import type { Difficulty, Entity, Puzzle } from './core/types';
 import { loadGraph } from './services/dataLoader';
+import { CheckLog, LoggingChecker } from './services/checkLog';
 import { ChainedChecker, CuratedChecker, WikidataChecker } from './services/linkCheckers';
 import { WikidataClient } from './services/wikidataClient';
 import { ImageLoaderProvider, type ImageLoader } from './ui/board/images';
+import { CheckLogPanel } from './ui/components/CheckLogPanel';
 import { PaperButton } from './ui/components/PaperButton';
 import { GameScreen } from './ui/screens/GameScreen';
 
 const DAILY_MAX_STRIKES = 5;
+
+/**
+ * Testing mode: the "Log" button and the "why not?" lookups after dead ends. On with `npm run dev`,
+ * or add ?debug to the address (it is remembered; ?debug=off turns it off again).
+ */
+function debugMode(): boolean {
+  const flag = new URLSearchParams(window.location.search).get('debug');
+  try {
+    if (flag === 'off' || flag === '0') localStorage.removeItem('six-degrees-debug');
+    else if (flag !== null) localStorage.setItem('six-degrees-debug', '1');
+    return import.meta.env.DEV || localStorage.getItem('six-degrees-debug') === '1';
+  } catch {
+    return import.meta.env.DEV || (flag !== null && flag !== 'off' && flag !== '0');
+  }
+}
 
 type Mode = { kind: 'home' } | { kind: 'daily'; puzzle: Puzzle } | { kind: 'endless'; puzzle: Puzzle };
 
@@ -26,13 +43,22 @@ export default function App() {
 
   const wikidata = useMemo(() => new WikidataClient(), []);
   const directory = useMemo(() => (graph ? new EntityDirectory(graph) : null), [graph]);
+  const [debug] = useState(debugMode);
+  const [logOpen, setLogOpen] = useState(false);
+  const checkLog = useMemo(() => new CheckLog(), []);
   // Curated graph first (instant), then a live Wikidata check for anything else (design §9.2).
+  // Every check is logged (console always; the panel and "why not?" lookups in testing mode).
   const checker = useMemo(
     () =>
       graph && directory
-        ? new ChainedChecker([new CuratedChecker(graph), new WikidataChecker(wikidata, graph, directory)])
+        ? new LoggingChecker(
+            new ChainedChecker([new CuratedChecker(graph), new WikidataChecker(wikidata, graph, directory)]),
+            checkLog,
+            (id) => directory.name(id),
+            debug ? (from, to) => wikidata.diagnose(from, to) : undefined,
+          )
         : null,
-    [graph, directory, wikidata],
+    [graph, directory, wikidata, checkLog, debug],
   );
   const searchRemote = useCallback(
     async (query: string): Promise<Entity[]> =>
@@ -70,15 +96,27 @@ export default function App() {
           >
             SIX DEGREES
           </button>
-          {mode.kind !== 'home' && (
-            <button
-              onClick={() => setMode({ kind: 'home' })}
-              className="paper rotate-1 bg-manila px-3 py-1.5 font-type text-sm tracking-wider text-ink uppercase"
-            >
-              Menu
-            </button>
-          )}
+          <div className="flex items-center gap-3">
+            {debug && (
+              <button
+                onClick={() => setLogOpen((o) => !o)}
+                aria-expanded={logOpen}
+                className="paper -rotate-1 bg-sticky px-3 py-1.5 font-type text-sm tracking-wider text-ink uppercase"
+              >
+                Log
+              </button>
+            )}
+            {mode.kind !== 'home' && (
+              <button
+                onClick={() => setMode({ kind: 'home' })}
+                className="paper rotate-1 bg-manila px-3 py-1.5 font-type text-sm tracking-wider text-ink uppercase"
+              >
+                Menu
+              </button>
+            )}
+          </div>
         </header>
+        {debug && logOpen && <CheckLogPanel log={checkLog} onClose={() => setLogOpen(false)} />}
 
         <main className="px-5 pb-16 sm:px-8">
           {error && <p className="paper mx-auto max-w-md p-4 text-center font-type text-string">Couldn't load the game data: {error}</p>}

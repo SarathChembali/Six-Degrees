@@ -3,8 +3,11 @@ import { cleanCredit, IMAGE_PROPERTIES, pickImageFile, type ImageProperty } from
 import {
   ALLOWED_PROPERTY_IDS,
   COUNTED_STATEMENT_FILTER,
+  EDITION_PROPERTIES,
+  EDITION_RELATIONS,
   FORMER_STATE_PROPERTIES,
   FORMER_STATE_RELATIONS,
+  type EditionRelation,
   type FormerStateRelation,
 } from '../core/wikidataRules';
 import type { Category, EntityId, EntityImage } from '../core/types';
@@ -19,12 +22,29 @@ export interface WikidataLink {
   property: string; // e.g. "P54"
   /** forward: the statement is `from —P→ to`. reverse: the statement is `to —P→ from`. */
   direction: 'forward' | 'reverse';
-  /**
-   * Set when the fact belongs to a former state of one of the two items (Nazi Germany for Germany).
-   * `side` says which item it stands in for; the statement then reads with the former state in that place.
-   */
-  via?: { id: EntityId; label: string; relation: FormerStateRelation; side: 'from' | 'to' };
+  /** Set when the fact is about something standing in for one of the two items; see LinkVia. */
+  via?: LinkVia;
 }
+
+/**
+ * What stands in for the item on `side` ('from' or 'to'):
+ * - former_state: a former state of that country (Nazi Germany for Germany). The statement reads
+ *   with the former state in that item's place.
+ * - edition: that item is a recurring event, and the statement is about `event`, an edition of it
+ *   or part of one (Federer won "2003 Wimbledon – men's singles", part of "2003 Wimbledon", an edition
+ *   of Wimbledon). With `statement: false` the other item is itself that event: there is no statement,
+ *   and `property` is the edition relation.
+ */
+export type LinkVia =
+  | { kind: 'former_state'; side: 'from' | 'to'; id: EntityId; label: string; relation: FormerStateRelation }
+  | {
+      kind: 'edition';
+      side: 'from' | 'to';
+      statement: boolean;
+      event: { id: EntityId; label: string };
+      edition: { id: EntityId; label: string };
+      relation: EditionRelation;
+    };
 
 export interface WikidataSearchResult {
   id: EntityId;
@@ -32,7 +52,23 @@ export interface WikidataSearchResult {
   description: string;
 }
 
-export class WikidataUnavailableError extends Error {}
+/** Wikidata couldn't answer. The message says how, in words fit for the check log. */
+export class WikidataUnavailableError extends Error {
+  constructor(
+    message: string,
+    readonly kind: 'timeout' | 'http' | 'network' | 'bad_reply' = 'network',
+  ) {
+    super(message);
+  }
+}
+
+const HTTP_MEANING: Record<number, string> = {
+  429: 'too many requests: Wikidata is rate-limiting this browser',
+  500: 'Wikidata server error, often a query that ran out of time on their side',
+  502: 'Wikidata is overloaded or restarting',
+  503: 'Wikidata is overloaded or down for maintenance',
+  504: 'Wikidata took too long to answer',
+};
 
 const QID = /^Q\d+$/;
 
@@ -67,6 +103,18 @@ function formerStatesOf(country: string): string {
   return `${branches} ?via wdt:P31 wd:${HISTORICAL_COUNTRY} . FILTER(?via != ${country})`;
 }
 
+/** ?ed is an edition of `series`: sports season of, part of the series, or an instance with a previous/next edition. */
+function editionOf(series: string): string {
+  const rel: Record<EditionRelation, string> = {
+    P3450: `?ed wdt:P3450 ${series} .`,
+    P179: `?ed wdt:P179 ${series} .`,
+    P31: `?ed wdt:P31 ${series} . FILTER EXISTS { ?ed wdt:P155|wdt:P156 ?neighbour }`,
+  };
+  return `${EDITION_RELATIONS.map((r) => `{ ${rel[r]} BIND("${r}" AS ?rel) }`).join(' UNION ')} FILTER(?ed != ${series})`;
+}
+
+const label = (v: string) => `OPTIONAL { ${v} rdfs:label ${v}Label . FILTER(LANG(${v}Label) = "en") }`;
+
 /**
  * Builds the one SPARQL query that finds approved facts between two items, in either direction.
  *
@@ -79,6 +127,9 @@ function formerStatesOf(country: string): string {
  *   everything located in it (thousands of places), which made checks like Germany → Auschwitz time out.
  * - A country also counts as taking part in what its former states took part in (Germany → World War II
  *   through Nazi Germany); see FORMER_STATE_PROPERTIES.
+ * - A recurring event counts for what happened at its editions (Federer → Wimbledon through his
+ *   2003 men's singles title); see EDITION_PROPERTIES. These parts start from the other item's own
+ *   statements and only then check the edition, so they never list every edition of something.
  */
 export function linkQuery(from: EntityId, to: EntityId, properties: readonly string[] = ALLOWED_PROPERTY_IDS): string {
   if (!QID.test(from) || !QID.test(to)) throw new Error(`Not a Wikidata ID: ${from} / ${to}`);
@@ -99,18 +150,67 @@ export function linkQuery(from: EntityId, to: EntityId, properties: readonly str
       parts.push(
         `{ ${formerStatesOf(side === 'from' ? f : t)} VALUES ?p { ${former.map((p) => `wdt:${p}`).join(' ')} } ` +
           `{ ${a} ?p ${b} . BIND("forward" AS ?dir) } UNION { ${b} ?p ${a} . BIND("reverse" AS ?dir) } ` +
-          `BIND("${side}" AS ?side) OPTIONAL { ?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") } }`,
+          `BIND("${side}" AS ?side) BIND("former_state" AS ?kind) ${label('?via')} }`,
       );
     }
-  return `SELECT DISTINCT ?p ?dir ?via ?viaLabel ?rel ?side WHERE { hint:Query hint:optimizer "None" . ${parts.join(' UNION ')} }`;
+  const edition = EDITION_PROPERTIES.filter((p) => properties.includes(p));
+  if (edition.length > 0)
+    for (const side of ['from', 'to'] as const) {
+      const [series, other] = side === 'from' ? [f, t] : [t, f];
+      const [a, b] = side === 'from' ? ['?ev', t] : [f, '?ev'];
+      // The other item's fact is about an edition of `series`, or about part of one.
+      parts.push(
+        `{ VALUES ?p { ${edition.map((p) => `wdt:${p}`).join(' ')} } ` +
+          `{ ${a} ?p ${b} . BIND("forward" AS ?dir) } UNION { ${b} ?p ${a} . BIND("reverse" AS ?dir) } ` +
+          `?ev wdt:P361? ?ed . ${editionOf(series)} BIND("${side}" AS ?side) BIND("edition" AS ?kind) ${label('?ev')} ${label('?ed')} }`,
+      );
+      // The other item is itself an edition of `series`, or part of one (2014 FIFA World Cup → FIFA World Cup).
+      parts.push(
+        `{ ${other} wdt:P361? ?ed . ${editionOf(series)} BIND(${other} AS ?ev) BIND("${side}" AS ?side) BIND("edition" AS ?kind) ` +
+          `BIND("${side === 'to' ? 'forward' : 'reverse'}" AS ?dir) ${label('?ev')} ${label('?ed')} }`,
+      );
+    }
+  return (
+    'SELECT DISTINCT ?kind ?p ?dir ?side ?rel ?via ?viaLabel ?ev ?evLabel ?ed ?edLabel WHERE { hint:Query hint:optimizer "None" . ' +
+    `${parts.join(' UNION ')} }`
+  );
 }
 
-interface SparqlResponse {
-  results: { bindings: Partial<Record<'p' | 'dir' | 'via' | 'viaLabel' | 'rel' | 'side', { value: string }>>[] };
+type SparqlVar = 'kind' | 'p' | 'dir' | 'side' | 'rel' | 'via' | 'viaLabel' | 'ev' | 'evLabel' | 'ed' | 'edLabel';
+export interface SparqlResponse {
+  results: { bindings: Partial<Record<SparqlVar, { value: string }>>[] };
 }
 
 interface SearchResponse {
   search?: { id: string; label?: string; description?: string; display?: { label?: { value: string } } }[];
+}
+
+/** What Wikidata records between two items in any property, approved or not: for the check log. */
+export interface LinkDiagnosis {
+  /** Statements directly between the two, any property, any rank. */
+  statements: { direction: 'forward' | 'reverse'; property: string; propertyLabel: string; rank: string }[];
+  /** Two-step paths `a —p1→ mid —p2→ b` (forward: from → to; reverse: to → from). A sample, not all. */
+  twoStep: {
+    direction: 'forward' | 'reverse';
+    first: { property: string; label: string };
+    mid: { id: EntityId; label: string };
+    second: { property: string; label: string };
+  }[];
+}
+
+/** The diagnosis query: direct statements in any property and rank, then a few two-step paths each way. */
+export function diagnosisQuery(from: EntityId, to: EntityId, sample = 8): string {
+  if (!QID.test(from) || !QID.test(to)) throw new Error(`Not a Wikidata ID: ${from} / ${to}`);
+  const direct = (a: string, b: string, dir: string) =>
+    `{ wd:${a} ?claim ?st . ?st ?ps wd:${b} . ?prop wikibase:claim ?claim ; wikibase:statementProperty ?ps . ?st wikibase:rank ?rank . BIND("${dir}" AS ?dir) }`;
+  const twoStep = (a: string, b: string, dir: string) =>
+    `{ SELECT ?prop ?mid ?prop2 ("${dir}" AS ?dir) WHERE { wd:${a} ?d1 ?mid . ?mid ?d2 wd:${b} . ` +
+    `?prop wikibase:directClaim ?d1 . ?prop2 wikibase:directClaim ?d2 . } LIMIT ${sample} }`;
+  return (
+    'SELECT ?dir ?prop ?propLabel ?rank ?mid ?midLabel ?prop2 ?prop2Label WHERE { ' +
+    `{ ${direct(from, to, 'forward')} UNION ${direct(to, from, 'reverse')} UNION ${twoStep(from, to, 'forward')} UNION ${twoStep(to, from, 'reverse')} } ` +
+    'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }'
+  );
 }
 
 /**
@@ -129,6 +229,11 @@ export class WikidataClient {
     this.timeoutMs = options.timeoutMs ?? 8000; // the query service is sometimes slow for a few seconds
   }
 
+  /** Whether a link lookup for this pair is already cached (answered or in flight) this session. */
+  hasLinks(from: EntityId, to: EntityId): boolean {
+    return this.linkCache.has(`${from}|${to}`);
+  }
+
   /** All approved facts linking `from` and `to`, best first. Throws WikidataUnavailableError on network trouble. */
   findLinks(from: EntityId, to: EntityId): Promise<WikidataLink[]> {
     const key = `${from}|${to}`;
@@ -142,6 +247,39 @@ export class WikidataClient {
       this.linkCache.set(key, pending);
     }
     return pending;
+  }
+
+  /**
+   * Why didn't these link? Everything Wikidata records between them, approved or not. Not cached and
+   * never used for play: the check log calls it after a dead end, when the log is switched on.
+   */
+  async diagnose(from: EntityId, to: EntityId): Promise<LinkDiagnosis> {
+    type B = Partial<Record<'dir' | 'prop' | 'propLabel' | 'rank' | 'mid' | 'midLabel' | 'prop2' | 'prop2Label', { value: string }>>;
+    const json = await this.getJson<{ results: { bindings: B[] } }>(
+      `${WIKIDATA_SPARQL}?format=json&query=${encodeURIComponent(diagnosisQuery(from, to))}`,
+      { Accept: 'application/sparql-results+json' },
+    );
+    const last = (v?: { value: string }) => v?.value.split('/').pop() ?? '';
+    const out: LinkDiagnosis = { statements: [], twoStep: [] };
+    for (const b of json.results.bindings) {
+      const direction = b.dir?.value === 'reverse' ? 'reverse' : 'forward';
+      const property = last(b.prop);
+      if (b.mid)
+        out.twoStep.push({
+          direction,
+          first: { property, label: b.propLabel?.value ?? property },
+          mid: { id: last(b.mid), label: b.midLabel?.value ?? last(b.mid) },
+          second: { property: last(b.prop2), label: b.prop2Label?.value ?? last(b.prop2) },
+        });
+      else
+        out.statements.push({
+          direction,
+          property,
+          propertyLabel: b.propLabel?.value ?? property,
+          rank: (b.rank?.value.split('#').pop() ?? '').replace('Rank', '').toLowerCase(),
+        });
+    }
+    return out;
   }
 
   /** Wikidata's own search (labels and aliases), English. */
@@ -230,41 +368,82 @@ export class WikidataClient {
   private async getJson<T>(url: string, headers: Record<string, string> = {}): Promise<T> {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), this.timeoutMs);
+    const host = new URL(url).host;
+    let res: Response;
     try {
-      const res = await this.fetchFn(url, { headers, signal: controller.signal });
-      if (!res.ok) throw new WikidataUnavailableError(`Wikidata returned HTTP ${res.status}`);
-      return (await res.json()) as T;
+      res = await this.fetchFn(url, { headers, signal: controller.signal });
     } catch (e) {
-      if (e instanceof WikidataUnavailableError) throw e;
-      throw new WikidataUnavailableError(e instanceof Error ? e.message : String(e));
+      clearTimeout(timer);
+      if (controller.signal.aborted)
+        throw new WikidataUnavailableError(`${host} timed out: no answer within ${this.timeoutMs / 1000} s`, 'timeout');
+      // Browsers say little here on purpose ("Failed to fetch"): offline, blocked by an extension or firewall, DNS, CORS.
+      throw new WikidataUnavailableError(`could not reach ${host}: ${e instanceof Error ? e.message : String(e)}`, 'network');
+    }
+    try {
+      if (!res.ok) {
+        const meaning = HTTP_MEANING[res.status];
+        throw new WikidataUnavailableError(`${host} answered HTTP ${res.status}${meaning ? ` (${meaning})` : ''}`, 'http');
+      }
+      try {
+        return (await res.json()) as T;
+      } catch (e) {
+        if (controller.signal.aborted)
+          throw new WikidataUnavailableError(`${host} timed out while sending its answer (over ${this.timeoutMs / 1000} s)`, 'timeout');
+        throw new WikidataUnavailableError(`${host} sent an unreadable answer: ${e instanceof Error ? e.message : String(e)}`, 'bad_reply');
+      }
     } finally {
       clearTimeout(timer);
     }
   }
 }
 
-/** Turns SPARQL bindings into links, ordered by the rule list (then forward before reverse), former states last. */
+/** Turns SPARQL bindings into links: direct facts first (by rule order, forward first), then editions, then former states. */
 export function parseLinks(json: SparqlResponse): WikidataLink[] {
   const links: WikidataLink[] = [];
-  const key = (l: WikidataLink) => `${l.property}|${l.direction}|${l.via?.side ?? ''}|${l.via?.id ?? ''}`;
+  const qid = (v?: { value: string }) => {
+    const id = v?.value.split('/').pop() ?? '';
+    return QID.test(id) ? id : null;
+  };
   for (const b of json.results.bindings) {
     const property = b.p?.value.split('/').pop() ?? '';
     const direction = b.dir?.value;
-    if (!ALLOWED_PROPERTY_IDS.includes(property)) continue;
+    const side = b.side?.value;
     if (direction !== 'forward' && direction !== 'reverse') continue;
-    const link: WikidataLink = { property, direction };
-    if (b.via) {
-      const id = b.via.value.split('/').pop() ?? '';
+    const kind = b.kind?.value;
+    let link: WikidataLink;
+    if (kind === 'former_state') {
+      const id = qid(b.via);
       const relation = b.rel?.value as FormerStateRelation;
-      const side = b.side?.value;
-      if (!QID.test(id) || !FORMER_STATE_RELATIONS.includes(relation) || (side !== 'from' && side !== 'to')) continue;
+      if (!id || !FORMER_STATE_RELATIONS.includes(relation) || (side !== 'from' && side !== 'to')) continue;
       if (!FORMER_STATE_PROPERTIES.includes(property)) continue;
-      link.via = { id, label: b.viaLabel?.value ?? id, relation, side };
+      link = { property, direction, via: { kind, side, id, label: b.viaLabel?.value ?? id, relation } };
+    } else if (kind === 'edition') {
+      const [ev, ed] = [qid(b.ev), qid(b.ed)];
+      const relation = b.rel?.value as EditionRelation;
+      if (!ev || !ed || !EDITION_RELATIONS.includes(relation) || (side !== 'from' && side !== 'to')) continue;
+      const statement = !!b.p;
+      if (statement && !EDITION_PROPERTIES.includes(property)) continue;
+      link = {
+        property: statement ? property : relation,
+        direction,
+        via: {
+          kind,
+          side,
+          statement,
+          event: { id: ev, label: b.evLabel?.value ?? ev },
+          edition: { id: ed, label: b.edLabel?.value ?? ed },
+          relation,
+        },
+      };
+    } else {
+      if (!ALLOWED_PROPERTY_IDS.includes(property)) continue;
+      link = { property, direction };
     }
-    if (links.some((l) => key(l) === key(link))) continue;
+    if (links.some((l) => JSON.stringify(l) === JSON.stringify(link))) continue;
     links.push(link);
   }
+  const group = (l: WikidataLink) => (l.via?.kind === 'edition' ? 1000 : l.via ? 2000 : 0);
   const rank = (l: WikidataLink) =>
-    (l.via ? 1000 : 0) + ALLOWED_PROPERTY_IDS.indexOf(l.property) * 2 + (l.direction === 'forward' ? 0 : 1);
+    group(l) + Math.max(0, ALLOWED_PROPERTY_IDS.indexOf(l.property)) * 2 + (l.direction === 'forward' ? 0 : 1);
   return links.sort((a, b) => rank(a) - rank(b));
 }

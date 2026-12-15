@@ -2,11 +2,29 @@ import type { Edge, EntityId, Puzzle } from './types';
 
 export type LinkFailure = 'NO_RELATIONSHIP' | 'TOO_BROAD' | 'UNAVAILABLE';
 
-export type LinkResult = { ok: true; edge: Edge } | { ok: false; reason: LinkFailure };
+/**
+ * What one checker did for one check, for the check log (players never see most of it).
+ * Plain data, so it can be printed, stored or copied as JSON.
+ */
+export interface CheckTrace {
+  checker: 'curated' | 'wikidata';
+  outcome: 'linked' | 'no_link' | 'too_broad' | 'unavailable';
+  ms: number;
+  /** Answered from this session's cache, without asking Wikidata again. */
+  cached?: boolean;
+  /** Why it couldn't answer or refused, in words: "timed out after 8 s", "HTTP 429 (too many requests)". */
+  problem?: string;
+  /** Every link found, in words, best first; the first one is used. */
+  found?: string[];
+  /** The query, ready to open and run on query.wikidata.org. */
+  queryUrl?: string;
+}
+
+export type LinkResult = ({ ok: true; edge: Edge } | { ok: false; reason: LinkFailure }) & { trace?: CheckTrace[] };
 
 export type StepFailure = LinkFailure | 'ALREADY_IN_PATH' | 'UNKNOWN_ENTITY';
 
-export type StepResult = { ok: true; edge: Edge } | { ok: false; reason: StepFailure };
+export type StepResult = ({ ok: true; edge: Edge } | { ok: false; reason: StepFailure }) & { trace?: CheckTrace[] };
 
 /**
  * Decides whether a direct link from → to exists.

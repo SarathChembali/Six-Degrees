@@ -3,7 +3,7 @@ import { EntityDirectory } from '../../src/core/directory';
 import { buildGraphData } from '../../src/core/dataset';
 import { Graph } from '../../src/core/graph';
 import { ALLOWED_PROPERTY_IDS, explain, phrase } from '../../src/core/wikidataRules';
-import { WikidataChecker } from '../../src/services/linkCheckers';
+import { edgeFromLink, WikidataChecker } from '../../src/services/linkCheckers';
 import { WikidataClient, linkQuery, parseLinks } from '../../src/services/wikidataClient';
 import multiple from '../fixtures/wikidata/sparql-multiple.json';
 import empty from '../fixtures/wikidata/sparql-empty.json';
@@ -38,7 +38,7 @@ function setup(fetchFn: typeof fetch) {
 
 describe('wikidataRules', () => {
   it('excludes over-broad properties', () => {
-    for (const p of ['P31', 'P279', 'P21', 'P106', 'P1412', 'P641', 'P30']) expect(ALLOWED_PROPERTY_IDS).not.toContain(p);
+    for (const p of ['P31', 'P279', 'P21', 'P106', 'P1412', 'P30']) expect(ALLOWED_PROPERTY_IDS).not.toContain(p);
   });
 
   it('does not double the full stop after a name that ends in one', () => {
@@ -100,6 +100,7 @@ describe('linkQuery / parseLinks', () => {
           {
             p: { value: 'http://www.wikidata.org/prop/direct/P710' },
             dir: { value: 'reverse' },
+            kind: { value: 'former_state' },
             via: { value: 'http://www.wikidata.org/entity/Q7318' },
             viaLabel: { value: 'Nazi Germany' },
             rel: { value: 'P3842' },
@@ -109,6 +110,7 @@ describe('linkQuery / parseLinks', () => {
           {
             p: { value: 'http://www.wikidata.org/prop/direct/P17' },
             dir: { value: 'forward' },
+            kind: { value: 'former_state' },
             via: { value: 'http://www.wikidata.org/entity/Q7318' },
             rel: { value: 'P3842' },
             side: { value: 'from' },
@@ -119,7 +121,11 @@ describe('linkQuery / parseLinks', () => {
     };
     expect(parseLinks(json)).toEqual([
       { property: 'P47', direction: 'forward' },
-      { property: 'P710', direction: 'reverse', via: { id: 'Q7318', label: 'Nazi Germany', relation: 'P3842', side: 'from' } },
+      {
+        property: 'P710',
+        direction: 'reverse',
+        via: { kind: 'former_state', id: 'Q7318', label: 'Nazi Germany', relation: 'P3842', side: 'from' },
+      },
     ]);
   });
 
@@ -137,6 +143,71 @@ describe('linkQuery / parseLinks', () => {
       { property: 'P27', direction: 'forward' },
       { property: 'P19', direction: 'reverse' },
     ]);
+  });
+});
+
+describe('editions of recurring events', () => {
+  const FEDERER = 'Q1426';
+  const WIMBLEDON = 'Q41520';
+  const names: Record<string, string> = { [FEDERER]: 'Roger Federer', [WIMBLEDON]: 'the Wimbledon Championships', Q79859: '2014 FIFA World Cup', Q19317: 'the FIFA World Cup' };
+  const phrase = (id: string) => names[id] ?? id;
+  const entity = (id: string) => ({ value: `http://www.wikidata.org/entity/${id}` });
+  // What Wikidata returns for Federer → Wimbledon: he won the 2003 men's singles, part of the 2003 edition.
+  const federerWimbledon = {
+    results: {
+      bindings: [
+        {
+          kind: { value: 'edition' },
+          p: { value: 'http://www.wikidata.org/prop/direct/P2522' },
+          dir: { value: 'forward' },
+          side: { value: 'to' },
+          rel: { value: 'P31' },
+          ev: entity('Q378627'),
+          evLabel: { value: "2003 Wimbledon Championships – men's singles" },
+          ed: entity('Q832484'),
+          edLabel: { value: '2003 Wimbledon Championships' },
+        },
+      ],
+    },
+  };
+
+  it('asks whether the other item is about an edition of the event, starting from its own statements', () => {
+    const q = linkQuery(FEDERER, WIMBLEDON);
+    expect(q).toContain(`{ wd:${FEDERER} ?p ?ev . BIND("forward" AS ?dir) }`);
+    expect(q).toContain('?ev wdt:P361? ?ed .');
+    expect(q).toContain(`?ed wdt:P3450 wd:${WIMBLEDON} .`);
+    expect(q).toContain(`?ed wdt:P31 wd:${WIMBLEDON} . FILTER EXISTS { ?ed wdt:P155|wdt:P156 ?neighbour }`);
+    // Never "every edition of" anything: no pattern lists editions before the statement narrows them down.
+    expect(q).not.toContain(`{ ?ed wdt:P31 wd:${WIMBLEDON} . FILTER EXISTS { ?ed wdt:P155|wdt:P156 ?neighbour } BIND("P31" AS ?rel) } UNION { ?ev`);
+  });
+
+  it('explains a win at an edition, whichever way the player goes', () => {
+    const [link] = parseLinks(federerWimbledon);
+    expect(edgeFromLink(FEDERER, WIMBLEDON, link!, phrase)).toMatchObject({
+      explanation:
+        "Roger Federer won 2003 Wimbledon Championships – men's singles. That was part of 2003 Wimbledon Championships, an edition of the Wimbledon Championships.",
+      reference: `https://www.wikidata.org/wiki/${FEDERER}#P2522`,
+    });
+    const reversed = { ...link!, direction: 'reverse' as const, via: { ...link!.via!, side: 'from' as const } };
+    expect(edgeFromLink(WIMBLEDON, FEDERER, reversed, phrase)!.explanation).toMatch(/^Roger Federer won 2003 Wimbledon/);
+  });
+
+  it('links an edition to its event directly', () => {
+    const [link] = parseLinks({
+      results: {
+        bindings: [
+          { kind: { value: 'edition' }, dir: { value: 'forward' }, side: { value: 'to' }, rel: { value: 'P3450' }, ev: entity('Q79859'), ed: entity('Q79859') },
+        ],
+      },
+    });
+    expect(link).toMatchObject({ property: 'P3450', via: { statement: false } });
+    expect(edgeFromLink('Q79859', 'Q19317', link!, phrase)!.explanation).toBe('2014 FIFA World Cup is an edition of the FIFA World Cup.');
+  });
+
+  it('ranks direct facts before editions', () => {
+    const direct = { p: { value: 'http://www.wikidata.org/prop/direct/P1344' }, dir: { value: 'forward' } };
+    const links = parseLinks({ results: { bindings: [...federerWimbledon.results.bindings, direct] } });
+    expect(links.map((l) => l.via?.kind ?? 'direct')).toEqual(['direct', 'edition']);
   });
 });
 
@@ -200,6 +271,7 @@ describe('WikidataChecker', () => {
           {
             p: { value: 'http://www.wikidata.org/prop/direct/P710' },
             dir: { value: 'reverse' },
+            kind: { value: 'former_state' },
             via: { value: 'http://www.wikidata.org/entity/Q7318' },
             viaLabel: { value: 'Nazi Germany' },
             rel: { value: 'P3842' },
@@ -230,22 +302,44 @@ describe('WikidataChecker', () => {
 
   it('returns NO_RELATIONSHIP when Wikidata has no approved fact', async () => {
     const { checker } = setup(fakeFetch(empty));
-    expect(await checker.check(RONALDO, 'Q405')).toEqual({ ok: false, reason: 'NO_RELATIONSHIP' });
+    expect(await checker.check(RONALDO, 'Q405')).toMatchObject({ ok: false, reason: 'NO_RELATIONSHIP' });
   });
 
   it('returns TOO_BROAD for blocked items without calling Wikidata', async () => {
     const f = fakeFetch(ronaldoRealMadrid);
     const { checker } = setup(f);
-    expect(await checker.check(RONALDO, HUMAN)).toEqual({ ok: false, reason: 'TOO_BROAD' });
+    expect(await checker.check(RONALDO, HUMAN)).toMatchObject({ ok: false, reason: 'TOO_BROAD' });
     expect(f).not.toHaveBeenCalled();
   });
 
+  it('says in the trace exactly why Wikidata could not answer', async () => {
+    const limited = await setup(fakeFetch({}, 429)).checker.check(RONALDO, REAL_MADRID);
+    expect(limited.trace?.[0]?.problem).toBe('query.wikidata.org answered HTTP 429 (too many requests: Wikidata is rate-limiting this browser)');
+    const hanging: typeof fetch = (_url, init) =>
+      new Promise((_resolve, reject) => init?.signal?.addEventListener('abort', () => reject(new Error('aborted'))));
+    const slow = await setup(hanging).checker.check(RONALDO, REAL_MADRID);
+    expect(slow.trace?.[0]?.problem).toBe('query.wikidata.org timed out: no answer within 0.05 s');
+    const offline: typeof fetch = async () => {
+      throw new TypeError('Failed to fetch');
+    };
+    expect((await setup(offline).checker.check(RONALDO, REAL_MADRID)).trace?.[0]?.problem).toBe(
+      'could not reach query.wikidata.org: Failed to fetch',
+    );
+  });
+
+  it('records what it found and how long it took', async () => {
+    const r = await setup(fakeFetch(ronaldoRealMadrid)).checker.check(REAL_MADRID, RONALDO);
+    expect(r.trace?.[0]).toMatchObject({ checker: 'wikidata', outcome: 'linked', cached: false });
+    expect(r.trace?.[0]?.found?.[0]).toBe("Real Madrid CF's players have included Cristiano Ronaldo.");
+    expect(r.trace?.[0]?.queryUrl).toMatch(/^https:\/\/query\.wikidata\.org\/#SELECT/);
+  });
+
   it('returns UNAVAILABLE on HTTP errors and timeouts (never a strike)', async () => {
-    expect(await setup(fakeFetch({}, 429)).checker.check(RONALDO, REAL_MADRID)).toEqual({ ok: false, reason: 'UNAVAILABLE' });
+    expect(await setup(fakeFetch({}, 429)).checker.check(RONALDO, REAL_MADRID)).toMatchObject({ ok: false, reason: 'UNAVAILABLE' });
 
     const hanging: typeof fetch = (_url, init) =>
       new Promise((_resolve, reject) => init?.signal?.addEventListener('abort', () => reject(new Error('aborted'))));
-    expect(await setup(hanging).checker.check(RONALDO, REAL_MADRID)).toEqual({ ok: false, reason: 'UNAVAILABLE' });
+    expect(await setup(hanging).checker.check(RONALDO, REAL_MADRID)).toMatchObject({ ok: false, reason: 'UNAVAILABLE' });
   });
 
   it('curated entities keep their curated data over live entries', () => {

@@ -18,11 +18,11 @@ describe('CuratedChecker (relationship checks)', () => {
   });
 
   it('rejects the reverse of a one-way edge', async () => {
-    expect(await curated.check(ID.A, ID.F)).toEqual({ ok: false, reason: 'NO_RELATIONSHIP' });
+    expect(await curated.check(ID.A, ID.F)).toMatchObject({ ok: false, reason: 'NO_RELATIONSHIP' });
   });
 
   it('rejects unrelated entities', async () => {
-    expect(await curated.check(ID.A, ID.D)).toEqual({ ok: false, reason: 'NO_RELATIONSHIP' });
+    expect(await curated.check(ID.A, ID.D)).toMatchObject({ ok: false, reason: 'NO_RELATIONSHIP' });
   });
 });
 
@@ -44,7 +44,7 @@ describe('ChainedChecker', () => {
 
   it('never turns a network failure into a strike', async () => {
     const r = await new ChainedChecker([curated, unavailable]).check(ID.A, ID.D);
-    expect(r).toEqual({ ok: false, reason: 'UNAVAILABLE' });
+    expect(r).toMatchObject({ ok: false, reason: 'UNAVAILABLE' });
   });
 });
 

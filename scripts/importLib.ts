@@ -1,5 +1,7 @@
 import type { Category, RelationshipInput } from '../src/core/types';
-import { ALLOWED_PROPERTY_IDS, explain, explainViaFormerState, type FormerStateRelation } from '../src/core/wikidataRules';
+import { ALLOWED_PROPERTY_IDS, explain } from '../src/core/wikidataRules';
+import { edgeFromLink } from '../src/services/linkCheckers';
+import type { WikidataLink } from '../src/services/wikidataClient';
 
 export interface Seed {
   name: string;
@@ -15,10 +17,10 @@ export interface Fact {
   p: string;
   o: string;
   /**
-   * Set when the fact is really about a former state of `s` (Nazi Germany for Germany). The
-   * statement is then `former —p→ o` (forward) or `o —p→ former` (reverse).
+   * Set when the fact goes through something standing in for `s` or `o` (a former state, an edition):
+   * the link exactly as the live check would report it for from = s, to = o.
    */
-  via?: { id: string; label: string; relation: FormerStateRelation; direction: 'forward' | 'reverse' };
+  link?: WikidataLink;
 }
 
 export interface SearchHit {
@@ -53,7 +55,8 @@ export function pickBest(seed: Seed, hits: SearchHit[]): { hit: SearchHit | unde
 /** One relationship per pair of entities: the highest-priority property wins. */
 export function toRelationships(facts: Fact[], names: Map<string, string>): RelationshipInput[] {
   // Direct facts first (in rule order); facts through a former state only when nothing direct links the pair.
-  const rank = (f: Fact) => (f.via ? 1000 : 0) + ALLOWED_PROPERTY_IDS.indexOf(f.p);
+  const group = (f: Fact) => (f.link?.via?.kind === 'edition' ? 1000 : f.link?.via ? 2000 : 0);
+  const rank = (f: Fact) => group(f) + Math.max(0, ALLOWED_PROPERTY_IDS.indexOf(f.p));
   const best = new Map<string, Fact>();
   for (const f of facts) {
     const key = [f.s, f.o].sort().join('|');
@@ -65,25 +68,19 @@ export function toRelationships(facts: Fact[], names: Map<string, string>): Rela
     .map((f) => {
       const sName = names.get(f.s) ?? f.s;
       const oName = names.get(f.o) ?? f.o;
-      if (f.via) {
-        const [subjectName, objectName] = f.via.direction === 'forward' ? [f.via.label, oName] : [oName, f.via.label];
-        const text = explainViaFormerState(
-          { property: f.p, direction: 'forward', subjectName, objectName },
-          f.via.relation,
-          f.via.label,
-          sName,
-        )!;
-        const subject = f.via.direction === 'forward' ? f.via.id : f.o;
+      if (f.link) {
+        // Worded by the live check's own code, so the two can't drift apart.
+        const edge = edgeFromLink(f.s, f.o, f.link, (id) => names.get(id) ?? id)!;
         return {
-          id: `wd-${f.s}-${f.via.id}-${f.p}-${f.o}`,
+          id: `wd-${f.s}-${f.p}-${f.o}-${f.link.via?.kind ?? 'direct'}`,
           source: f.s,
           target: f.o,
-          type: text.type,
-          explanation: text.explanation.slice(0, 200),
-          reference: `https://www.wikidata.org/wiki/${subject}#${f.p}`,
+          type: edge.type,
+          explanation: edge.explanation.slice(0, 200),
+          reference: edge.reference,
           bidirectional: true,
-          reverseType: text.type,
-          reverseExplanation: text.explanation.slice(0, 200),
+          reverseType: edge.type,
+          reverseExplanation: edge.explanation.slice(0, 200),
         };
       }
       const fwd = explain(f.p, 'forward', sName, oName)!;
