@@ -2859,6 +2859,17 @@
    "reverseExplanation": "Spain is the home country of Rafael Nadal."
   },
   {
+   "id": "wd-Q10285-P131-Q220",
+   "source": "Q10285",
+   "target": "Q220",
+   "type": "located_in",
+   "explanation": "The Colosseum is located in Rome.",
+   "reference": "https://www.wikidata.org/wiki/Q10285#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Rome contains the Colosseum."
+  },
+  {
    "id": "wd-Q10285-P17-Q38",
    "source": "Q10285",
    "target": "Q38",
@@ -2892,6 +2903,17 @@
    "reverseExplanation": "The United States is home to the Academy Award for Best Actor."
   },
   {
+   "id": "wd-Q1048-P19-Q220",
+   "source": "Q1048",
+   "target": "Q220",
+   "type": "born_in",
+   "explanation": "Julius Caesar was born in Rome.",
+   "reference": "https://www.wikidata.org/wiki/Q1048#P19",
+   "bidirectional": true,
+   "reverseType": "birthplace_of",
+   "reverseExplanation": "Rome is the birthplace of Julius Caesar."
+  },
+  {
    "id": "wd-Q1048-P27-Q1747689",
    "source": "Q1048",
    "target": "Q1747689",
@@ -2912,6 +2934,17 @@
    "bidirectional": true,
    "reverseType": "partner_of",
    "reverseExplanation": "Cleopatra was in a relationship with Julius Caesar."
+  },
+  {
+   "id": "wd-Q10520-P19-Q84",
+   "source": "Q10520",
+   "target": "Q84",
+   "type": "born_in",
+   "explanation": "David Beckham was born in London.",
+   "reference": "https://www.wikidata.org/wiki/Q10520#P19",
+   "bidirectional": true,
+   "reverseType": "birthplace_of",
+   "reverseExplanation": "London is the birthplace of David Beckham."
   },
   {
    "id": "wd-Q10520-P27-Q145",
@@ -3024,6 +3057,17 @@
    "reverseExplanation": "Mars (god) is the namesake of Mars."
   },
   {
+   "id": "wd-Q111-P138-Q40901",
+   "source": "Q111",
+   "target": "Q40901",
+   "type": "named_after",
+   "explanation": "Mars is named after Ares.",
+   "reference": "https://www.wikidata.org/wiki/Q111#P138",
+   "bidirectional": true,
+   "reverseType": "namesake_of",
+   "reverseExplanation": "Ares is the namesake of Mars."
+  },
+  {
    "id": "wd-Q111-P397-Q525",
    "source": "Q111",
    "target": "Q525",
@@ -3101,6 +3145,39 @@
    "reverseExplanation": "Portugal is the home country of Cristiano Ronaldo."
   },
   {
+   "id": "wd-Q11571-P54-Q1422",
+   "source": "Q11571",
+   "target": "Q1422",
+   "type": "played_for",
+   "explanation": "Cristiano Ronaldo played for Juventus FC.",
+   "reference": "https://www.wikidata.org/wiki/Q11571#P54",
+   "bidirectional": true,
+   "reverseType": "player",
+   "reverseExplanation": "Juventus FC's players have included Cristiano Ronaldo."
+  },
+  {
+   "id": "wd-Q11571-P54-Q18656",
+   "source": "Q11571",
+   "target": "Q18656",
+   "type": "played_for",
+   "explanation": "Cristiano Ronaldo played for Manchester United F.C..",
+   "reference": "https://www.wikidata.org/wiki/Q11571#P54",
+   "bidirectional": true,
+   "reverseType": "player",
+   "reverseExplanation": "Manchester United F.C.'s players have included Cristiano Ronaldo."
+  },
+  {
+   "id": "wd-Q11571-P54-Q8682",
+   "source": "Q11571",
+   "target": "Q8682",
+   "type": "played_for",
+   "explanation": "Cristiano Ronaldo played for Real Madrid CF.",
+   "reference": "https://www.wikidata.org/wiki/Q11571#P54",
+   "bidirectional": true,
+   "reverseType": "player",
+   "reverseExplanation": "Real Madrid CF's players have included Cristiano Ronaldo."
+  },
+  {
    "id": "wd-Q11768-P17-Q79",
    "source": "Q11768",
    "target": "Q79",
@@ -3121,6 +3198,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "Jamaica is the home country of Usain Bolt."
+  },
+  {
+   "id": "wd-Q1203-P19-Q24826",
+   "source": "Q1203",
+   "target": "Q24826",
+   "type": "born_in",
+   "explanation": "John Lennon was born in Liverpool.",
+   "reference": "https://www.wikidata.org/wiki/Q1203#P19",
+   "bidirectional": true,
+   "reverseType": "birthplace_of",
+   "reverseExplanation": "Liverpool is the birthplace of John Lennon."
   },
   {
    "id": "wd-Q1203-P20-Q60",
@@ -3220,6 +3308,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "France is home to the Mona Lisa."
+  },
+  {
+   "id": "wd-Q12418-P276-Q19675",
+   "source": "Q12418",
+   "target": "Q19675",
+   "type": "located_in",
+   "explanation": "The Mona Lisa is located at the Louvre.",
+   "reference": "https://www.wikidata.org/wiki/Q12418#P276",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "The Louvre is the location of the Mona Lisa."
   },
   {
    "id": "wd-Q12501-P17-Q148",
@@ -3453,6 +3552,17 @@
    "reverseExplanation": "The United States is where Forrest Gump comes from."
   },
   {
+   "id": "wd-Q13909-P19-Q65",
+   "source": "Q13909",
+   "target": "Q65",
+   "type": "born_in",
+   "explanation": "Angelina Jolie was born in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q13909#P19",
+   "bidirectional": true,
+   "reverseType": "birthplace_of",
+   "reverseExplanation": "Los Angeles is the birthplace of Angelina Jolie."
+  },
+  {
    "id": "wd-Q13909-P26-Q35332",
    "source": "Q13909",
    "target": "Q35332",
@@ -3486,6 +3596,17 @@
    "reverseExplanation": "Italy is home to Juventus FC."
   },
   {
+   "id": "wd-Q1426-P27-Q258",
+   "source": "Q1426",
+   "target": "Q258",
+   "type": "citizen_of",
+   "explanation": "Roger Federer is a citizen of South Africa.",
+   "reference": "https://www.wikidata.org/wiki/Q1426#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "South Africa is the home country of Roger Federer."
+  },
+  {
    "id": "wd-Q1426-P27-Q39",
    "source": "Q1426",
    "target": "Q39",
@@ -3508,6 +3629,28 @@
    "reverseExplanation": "Brazil is the home country of Neymar."
   },
   {
+   "id": "wd-Q142794-P54-Q483020",
+   "source": "Q142794",
+   "target": "Q483020",
+   "type": "played_for",
+   "explanation": "Neymar played for Paris Saint-Germain F.C..",
+   "reference": "https://www.wikidata.org/wiki/Q142794#P54",
+   "bidirectional": true,
+   "reverseType": "player",
+   "reverseExplanation": "Paris Saint-Germain F.C.'s players have included Neymar."
+  },
+  {
+   "id": "wd-Q142794-P54-Q7156",
+   "source": "Q142794",
+   "target": "Q7156",
+   "type": "played_for",
+   "explanation": "Neymar played for FC Barcelona.",
+   "reference": "https://www.wikidata.org/wiki/Q142794#P54",
+   "bidirectional": true,
+   "reverseType": "player",
+   "reverseExplanation": "FC Barcelona's players have included Neymar."
+  },
+  {
    "id": "wd-Q142-P1344-Q25271",
    "source": "Q142",
    "target": "Q25271",
@@ -3517,6 +3660,28 @@
    "bidirectional": true,
    "reverseType": "featured",
    "reverseExplanation": "The International Space Station featured France."
+  },
+  {
+   "id": "wd-Q142-P36-Q84",
+   "source": "Q142",
+   "target": "Q84",
+   "type": "capital",
+   "explanation": "London is the capital of France.",
+   "reference": "https://www.wikidata.org/wiki/Q142#P36",
+   "bidirectional": true,
+   "reverseType": "capital_of",
+   "reverseExplanation": "London is the capital of France."
+  },
+  {
+   "id": "wd-Q142-P47-Q145",
+   "source": "Q142",
+   "target": "Q145",
+   "type": "borders",
+   "explanation": "France shares a border with the United Kingdom.",
+   "reference": "https://www.wikidata.org/wiki/Q142#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "The United Kingdom shares a border with France."
   },
   {
    "id": "wd-Q142-P47-Q155",
@@ -3585,6 +3750,28 @@
    "reverseExplanation": "The International Space Station featured the United Kingdom."
   },
   {
+   "id": "wd-Q145-P47-Q183",
+   "source": "Q145",
+   "target": "Q183",
+   "type": "borders",
+   "explanation": "The United Kingdom shares a border with Germany.",
+   "reference": "https://www.wikidata.org/wiki/Q145#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Germany shares a border with the United Kingdom."
+  },
+  {
+   "id": "wd-Q145-Q174193-P710-Q361",
+   "source": "Q145",
+   "target": "Q361",
+   "type": "featured_as_former_state",
+   "explanation": "United Kingdom of Great Britain and Ireland took part in World War I. The United Kingdom succeeded United Kingdom of Great Britain and Ireland.",
+   "reference": "https://www.wikidata.org/wiki/Q361#P710",
+   "bidirectional": true,
+   "reverseType": "featured_as_former_state",
+   "reverseExplanation": "United Kingdom of Great Britain and Ireland took part in World War I. The United Kingdom succeeded United Kingdom of Great Britain and Ireland."
+  },
+  {
    "id": "wd-Q148-P47-Q159",
    "source": "Q148",
    "target": "Q159",
@@ -3640,6 +3827,17 @@
    "reverseExplanation": "South Korea shares a border with China."
   },
   {
+   "id": "wd-Q148-Q13426199-P710-Q362",
+   "source": "Q148",
+   "target": "Q362",
+   "type": "featured_as_former_state",
+   "explanation": "Republic of China took part in World War II. Republic of China covered land in present-day China.",
+   "reference": "https://www.wikidata.org/wiki/Q362#P710",
+   "bidirectional": true,
+   "reverseType": "featured_as_former_state",
+   "reverseExplanation": "Republic of China took part in World War II. Republic of China covered land in present-day China."
+  },
+  {
    "id": "wd-Q1490-P17-Q17",
    "source": "Q1490",
    "target": "Q17",
@@ -3662,15 +3860,15 @@
    "reverseExplanation": "Spain is home to Barcelona."
   },
   {
-   "id": "wd-Q15180-P36-Q649",
+   "id": "wd-Q15180-P3842-Q159",
    "source": "Q15180",
-   "target": "Q649",
-   "type": "capital",
-   "explanation": "Moscow is the capital of the Soviet Union.",
-   "reference": "https://www.wikidata.org/wiki/Q15180#P36",
+   "target": "Q159",
+   "type": "covered_present_day",
+   "explanation": "The Soviet Union covered land in present-day Russia.",
+   "reference": "https://www.wikidata.org/wiki/Q15180#P3842",
    "bidirectional": true,
-   "reverseType": "capital_of",
-   "reverseExplanation": "Moscow is the capital of the Soviet Union."
+   "reverseType": "former_state",
+   "reverseExplanation": "The Soviet Union covered land in present-day Russia."
   },
   {
    "id": "wd-Q15180-P47-Q148",
@@ -3737,6 +3935,17 @@
    "bidirectional": true,
    "reverseType": "namesake_of",
    "reverseExplanation": "Athena is the namesake of Athens."
+  },
+  {
+   "id": "wd-Q1524-P17-Q2277",
+   "source": "Q1524",
+   "target": "Q2277",
+   "type": "located_in",
+   "explanation": "Athens is in the Roman Empire.",
+   "reference": "https://www.wikidata.org/wiki/Q1524#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "The Roman Empire is home to Athens."
   },
   {
    "id": "wd-Q1524-P17-Q41",
@@ -3893,15 +4102,26 @@
    "reverseExplanation": "The United States is the home country of Neil Armstrong."
   },
   {
-   "id": "wd-Q161885-P36-Q84",
+   "id": "wd-Q161885-P1365-Q179876",
    "source": "Q161885",
-   "target": "Q84",
-   "type": "capital",
-   "explanation": "London is the capital of Kingdom of Great Britain.",
-   "reference": "https://www.wikidata.org/wiki/Q161885#P36",
+   "target": "Q179876",
+   "type": "replaced",
+   "explanation": "Kingdom of Great Britain replaced Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q161885#P1365",
    "bidirectional": true,
-   "reverseType": "capital_of",
-   "reverseExplanation": "London is the capital of Kingdom of Great Britain."
+   "reverseType": "replaced_by",
+   "reverseExplanation": "Kingdom of England was replaced by Kingdom of Great Britain."
+  },
+  {
+   "id": "wd-Q161885-P3842-Q145",
+   "source": "Q161885",
+   "target": "Q145",
+   "type": "covered_present_day",
+   "explanation": "Kingdom of Great Britain covered land in present-day the United Kingdom.",
+   "reference": "https://www.wikidata.org/wiki/Q161885#P3842",
+   "bidirectional": true,
+   "reverseType": "former_state",
+   "reverseExplanation": "Kingdom of Great Britain covered land in present-day the United Kingdom."
   },
   {
    "id": "wd-Q162797-P22-Q41127",
@@ -4047,6 +4267,28 @@
    "reverseExplanation": "The International Space Station featured Canada."
   },
   {
+   "id": "wd-Q16-P35-Q9439",
+   "source": "Q16",
+   "target": "Q9439",
+   "type": "led_by",
+   "explanation": "Queen Victoria is or was head of state of Canada.",
+   "reference": "https://www.wikidata.org/wiki/Q16#P35",
+   "bidirectional": true,
+   "reverseType": "leads",
+   "reverseExplanation": "Queen Victoria is or was head of state of Canada."
+  },
+  {
+   "id": "wd-Q16-P35-Q9682",
+   "source": "Q16",
+   "target": "Q9682",
+   "type": "led_by",
+   "explanation": "Elizabeth II is or was head of state of Canada.",
+   "reference": "https://www.wikidata.org/wiki/Q16#P35",
+   "bidirectional": true,
+   "reverseType": "leads",
+   "reverseExplanation": "Elizabeth II is or was head of state of Canada."
+  },
+  {
    "id": "wd-Q16-P47-Q30",
    "source": "Q16",
    "target": "Q30",
@@ -4179,17 +4421,6 @@
    "reverseExplanation": "Italy is where Pizza comes from."
   },
   {
-   "id": "wd-Q179876-P36-Q84",
-   "source": "Q179876",
-   "target": "Q84",
-   "type": "capital",
-   "explanation": "London is the capital of Kingdom of England.",
-   "reference": "https://www.wikidata.org/wiki/Q179876#P36",
-   "bidirectional": true,
-   "reverseType": "capital_of",
-   "reverseExplanation": "London is the capital of Kingdom of England."
-  },
-  {
    "id": "wd-Q17-P1344-Q25271",
    "source": "Q17",
    "target": "Q25271",
@@ -4199,6 +4430,17 @@
    "bidirectional": true,
    "reverseType": "featured",
    "reverseExplanation": "The International Space Station featured Japan."
+  },
+  {
+   "id": "wd-Q17-Q188712-P1344-Q361",
+   "source": "Q17",
+   "target": "Q361",
+   "type": "participated_in_as_former_state",
+   "explanation": "Empire of Japan took part in World War I. Japan succeeded Empire of Japan.",
+   "reference": "https://www.wikidata.org/wiki/Q188712#P1344",
+   "bidirectional": true,
+   "reverseType": "participated_in_as_former_state",
+   "reverseExplanation": "Empire of Japan took part in World War I. Japan succeeded Empire of Japan."
   },
   {
    "id": "wd-Q17-P47-Q30",
@@ -4243,6 +4485,28 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "The United Kingdom is home to Manchester."
+  },
+  {
+   "id": "wd-Q18125-P17-Q161885",
+   "source": "Q18125",
+   "target": "Q161885",
+   "type": "located_in",
+   "explanation": "Manchester is in Kingdom of Great Britain.",
+   "reference": "https://www.wikidata.org/wiki/Q18125#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Kingdom of Great Britain is home to Manchester."
+  },
+  {
+   "id": "wd-Q18125-P17-Q179876",
+   "source": "Q18125",
+   "target": "Q179876",
+   "type": "located_in",
+   "explanation": "Manchester is in Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q18125#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Kingdom of England is home to Manchester."
   },
   {
    "id": "wd-Q18233-P495-Q34",
@@ -4311,6 +4575,17 @@
    "reverseExplanation": "The European Space Agency counts Germany among its members."
   },
   {
+   "id": "wd-Q183-P47-Q34",
+   "source": "Q183",
+   "target": "Q34",
+   "type": "borders",
+   "explanation": "Germany shares a border with Sweden.",
+   "reference": "https://www.wikidata.org/wiki/Q183#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Sweden shares a border with Germany."
+  },
+  {
    "id": "wd-Q183-P47-Q36",
    "source": "Q183",
    "target": "Q36",
@@ -4353,6 +4628,17 @@
    "bidirectional": true,
    "reverseType": "borders",
    "reverseExplanation": "The Netherlands shares a border with Germany."
+  },
+  {
+   "id": "wd-Q183-Q7318-P710-Q362",
+   "source": "Q183",
+   "target": "Q362",
+   "type": "featured_as_former_state",
+   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Germany.",
+   "reference": "https://www.wikidata.org/wiki/Q362#P710",
+   "bidirectional": true,
+   "reverseType": "featured_as_former_state",
+   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Germany."
   },
   {
    "id": "wd-Q186447-P495-Q30",
@@ -4652,6 +4938,17 @@
    "reverseExplanation": "France is the home country of Kylian Mbappé."
   },
   {
+   "id": "wd-Q21621995-P54-Q483020",
+   "source": "Q21621995",
+   "target": "Q483020",
+   "type": "played_for",
+   "explanation": "Kylian Mbappé played for Paris Saint-Germain F.C..",
+   "reference": "https://www.wikidata.org/wiki/Q21621995#P54",
+   "bidirectional": true,
+   "reverseType": "player",
+   "reverseExplanation": "Paris Saint-Germain F.C.'s players have included Kylian Mbappé."
+  },
+  {
    "id": "wd-Q21621995-P54-Q8682",
    "source": "Q21621995",
    "target": "Q8682",
@@ -4694,6 +4991,61 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "The United Kingdom is home to England."
+  },
+  {
+   "id": "wd-Q21-P17-Q161885",
+   "source": "Q21",
+   "target": "Q161885",
+   "type": "located_in",
+   "explanation": "England is in Kingdom of Great Britain.",
+   "reference": "https://www.wikidata.org/wiki/Q21#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Kingdom of Great Britain is home to England."
+  },
+  {
+   "id": "wd-Q21-P17-Q179876",
+   "source": "Q21",
+   "target": "Q179876",
+   "type": "located_in",
+   "explanation": "England is in Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q21#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Kingdom of England is home to England."
+  },
+  {
+   "id": "wd-Q220-P131-Q1747689",
+   "source": "Q220",
+   "target": "Q1747689",
+   "type": "located_in",
+   "explanation": "Rome is located in Ancient Rome.",
+   "reference": "https://www.wikidata.org/wiki/Q220#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Ancient Rome contains Rome."
+  },
+  {
+   "id": "wd-Q220-P17-Q2277",
+   "source": "Q220",
+   "target": "Q2277",
+   "type": "located_in",
+   "explanation": "Rome is in the Roman Empire.",
+   "reference": "https://www.wikidata.org/wiki/Q220#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "The Roman Empire is home to Rome."
+  },
+  {
+   "id": "wd-Q220-P17-Q237",
+   "source": "Q220",
+   "target": "Q237",
+   "type": "located_in",
+   "explanation": "Rome is in Vatican City.",
+   "reference": "https://www.wikidata.org/wiki/Q220#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Vatican City is home to Rome."
   },
   {
    "id": "wd-Q220-P17-Q38",
@@ -4771,28 +5123,6 @@
    "bidirectional": true,
    "reverseType": "includes",
    "reverseExplanation": "Ancient Rome includes the Roman Empire."
-  },
-  {
-   "id": "wd-Q2277-P36-Q220",
-   "source": "Q2277",
-   "target": "Q220",
-   "type": "capital",
-   "explanation": "Rome is the capital of the Roman Empire.",
-   "reference": "https://www.wikidata.org/wiki/Q2277#P36",
-   "bidirectional": true,
-   "reverseType": "capital_of",
-   "reverseExplanation": "Rome is the capital of the Roman Empire."
-  },
-  {
-   "id": "wd-Q2283-P112-Q5284",
-   "source": "Q2283",
-   "target": "Q5284",
-   "type": "founded_by",
-   "explanation": "Microsoft was founded by Bill Gates.",
-   "reference": "https://www.wikidata.org/wiki/Q2283#P112",
-   "bidirectional": true,
-   "reverseType": "founded",
-   "reverseExplanation": "Bill Gates founded Microsoft."
   },
   {
    "id": "wd-Q2283-P17-Q30",
@@ -5070,6 +5400,17 @@
    "reverseExplanation": "Vienna is where Wolfgang Amadeus Mozart died."
   },
   {
+   "id": "wd-Q254-P27-Q40",
+   "source": "Q254",
+   "target": "Q40",
+   "type": "citizen_of",
+   "explanation": "Wolfgang Amadeus Mozart is a citizen of Austria.",
+   "reference": "https://www.wikidata.org/wiki/Q254#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "Austria is the home country of Wolfgang Amadeus Mozart."
+  },
+  {
    "id": "wd-Q255-P20-Q1741",
    "source": "Q255",
    "target": "Q1741",
@@ -5235,6 +5576,17 @@
    "reverseExplanation": "The United States is home to Coca-Cola."
   },
   {
+   "id": "wd-Q2831-P20-Q65",
+   "source": "Q2831",
+   "target": "Q65",
+   "type": "died_in",
+   "explanation": "Michael Jackson died in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q2831#P20",
+   "bidirectional": true,
+   "reverseType": "deathplace_of",
+   "reverseExplanation": "Los Angeles is where Michael Jackson died."
+  },
+  {
    "id": "wd-Q2831-P27-Q30",
    "source": "Q2831",
    "target": "Q30",
@@ -5266,6 +5618,17 @@
    "bidirectional": true,
    "reverseType": "featured",
    "reverseExplanation": "The International Space Station featured Spain."
+  },
+  {
+   "id": "wd-Q29-P47-Q145",
+   "source": "Q29",
+   "target": "Q145",
+   "type": "borders",
+   "explanation": "Spain shares a border with the United Kingdom.",
+   "reference": "https://www.wikidata.org/wiki/Q29#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "The United Kingdom shares a border with Spain."
   },
   {
    "id": "wd-Q29-P47-Q45",
@@ -5741,6 +6104,17 @@
    "reverseExplanation": "The International Space Station featured Sweden."
   },
   {
+   "id": "wd-Q34-P47-Q36",
+   "source": "Q34",
+   "target": "Q36",
+   "type": "borders",
+   "explanation": "Sweden shares a border with Poland.",
+   "reference": "https://www.wikidata.org/wiki/Q34#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Poland shares a border with Sweden."
+  },
+  {
    "id": "wd-Q35160-P495-Q11772",
    "source": "Q35160",
    "target": "Q11772",
@@ -6027,6 +6401,17 @@
    "reverseExplanation": "The European Space Agency counts Poland among its members."
   },
   {
+   "id": "wd-Q36-Q7318-P710-Q362",
+   "source": "Q36",
+   "target": "Q362",
+   "type": "featured_as_former_state",
+   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Poland.",
+   "reference": "https://www.wikidata.org/wiki/Q362#P710",
+   "bidirectional": true,
+   "reverseType": "featured_as_former_state",
+   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Poland."
+  },
+  {
    "id": "wd-Q37064-P20-Q84",
    "source": "Q37064",
    "target": "Q84",
@@ -6179,6 +6564,17 @@
    "bidirectional": true,
    "reverseType": "birthplace_of",
    "reverseExplanation": "Hollywood is the birthplace of Leonardo DiCaprio."
+  },
+  {
+   "id": "wd-Q38111-P19-Q65",
+   "source": "Q38111",
+   "target": "Q65",
+   "type": "born_in",
+   "explanation": "Leonardo DiCaprio was born in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q38111#P19",
+   "bidirectional": true,
+   "reverseType": "birthplace_of",
+   "reverseExplanation": "Los Angeles is the birthplace of Leonardo DiCaprio."
   },
   {
    "id": "wd-Q38111-P27-Q30",
@@ -6346,6 +6742,17 @@
    "reverseExplanation": "World War II featured Australia."
   },
   {
+   "id": "wd-Q408-P35-Q9682",
+   "source": "Q408",
+   "target": "Q9682",
+   "type": "led_by",
+   "explanation": "Elizabeth II is or was head of state of Australia.",
+   "reference": "https://www.wikidata.org/wiki/Q408#P35",
+   "bidirectional": true,
+   "reverseType": "leads",
+   "reverseExplanation": "Elizabeth II is or was head of state of Australia."
+  },
+  {
    "id": "wd-Q40901-P1441-Q8275",
    "source": "Q40901",
    "target": "Q8275",
@@ -6401,6 +6808,17 @@
    "reverseExplanation": "Jamaica is the home country of Bob Marley."
   },
   {
+   "id": "wd-Q40-Q7318-P710-Q362",
+   "source": "Q40",
+   "target": "Q362",
+   "type": "featured_as_former_state",
+   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Austria.",
+   "reference": "https://www.wikidata.org/wiki/Q362#P710",
+   "bidirectional": true,
+   "reverseType": "featured_as_former_state",
+   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Austria."
+  },
+  {
    "id": "wd-Q41127-P1441-Q35160",
    "source": "Q41127",
    "target": "Q35160",
@@ -6432,6 +6850,17 @@
    "bidirectional": true,
    "reverseType": "sibling_of",
    "reverseExplanation": "Poseidon and Hades are siblings."
+  },
+  {
+   "id": "wd-Q41254-P131-Q60",
+   "source": "Q41254",
+   "target": "Q60",
+   "type": "located_in",
+   "explanation": "The Grammy Award is located in New York City.",
+   "reference": "https://www.wikidata.org/wiki/Q41254#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "New York City contains the Grammy Award."
   },
   {
    "id": "wd-Q41254-P131-Q65",
@@ -7094,6 +7523,17 @@
    "reverseExplanation": "France is the home country of Napoleon."
   },
   {
+   "id": "wd-Q5284-P108-Q2283",
+   "source": "Q5284",
+   "target": "Q2283",
+   "type": "worked_for",
+   "explanation": "Bill Gates worked for Microsoft.",
+   "reference": "https://www.wikidata.org/wiki/Q5284#P108",
+   "bidirectional": true,
+   "reverseType": "employed",
+   "reverseExplanation": "Microsoft employed Bill Gates."
+  },
+  {
    "id": "wd-Q5284-P19-Q5083",
    "source": "Q5284",
    "target": "Q5083",
@@ -7226,6 +7666,17 @@
    "reverseExplanation": "Japan is home to Sony."
   },
   {
+   "id": "wd-Q60-P138-Q727",
+   "source": "Q60",
+   "target": "Q727",
+   "type": "named_after",
+   "explanation": "New York City is named after Amsterdam.",
+   "reference": "https://www.wikidata.org/wiki/Q60#P138",
+   "bidirectional": true,
+   "reverseType": "namesake_of",
+   "reverseExplanation": "Amsterdam is the namesake of New York City."
+  },
+  {
    "id": "wd-Q60-P17-Q30",
    "source": "Q60",
    "target": "Q30",
@@ -7235,6 +7686,28 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "The United States is home to New York City."
+  },
+  {
+   "id": "wd-Q615-P108-Q483020",
+   "source": "Q615",
+   "target": "Q483020",
+   "type": "worked_for",
+   "explanation": "Lionel Messi worked for Paris Saint-Germain F.C..",
+   "reference": "https://www.wikidata.org/wiki/Q615#P108",
+   "bidirectional": true,
+   "reverseType": "employed",
+   "reverseExplanation": "Paris Saint-Germain F.C. employed Lionel Messi."
+  },
+  {
+   "id": "wd-Q615-P108-Q7156",
+   "source": "Q615",
+   "target": "Q7156",
+   "type": "worked_for",
+   "explanation": "Lionel Messi worked for FC Barcelona.",
+   "reference": "https://www.wikidata.org/wiki/Q615#P108",
+   "bidirectional": true,
+   "reverseType": "employed",
+   "reverseExplanation": "FC Barcelona employed Lionel Messi."
   },
   {
    "id": "wd-Q615-P27-Q29",
@@ -7268,6 +7741,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "Argentina is the home country of Lionel Messi."
+  },
+  {
+   "id": "wd-Q649-P17-Q15180",
+   "source": "Q649",
+   "target": "Q15180",
+   "type": "located_in",
+   "explanation": "Moscow is in the Soviet Union.",
+   "reference": "https://www.wikidata.org/wiki/Q649#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "The Soviet Union is home to Moscow."
   },
   {
    "id": "wd-Q649-P17-Q159",
@@ -7435,6 +7919,17 @@
    "reverseExplanation": "Stockholm is the location of the Nobel Prize."
   },
   {
+   "id": "wd-Q71-P17-Q142",
+   "source": "Q71",
+   "target": "Q142",
+   "type": "located_in",
+   "explanation": "Geneva is in France.",
+   "reference": "https://www.wikidata.org/wiki/Q71#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "France is home to Geneva."
+  },
+  {
    "id": "wd-Q71-P17-Q39",
    "source": "Q71",
    "target": "Q39",
@@ -7479,6 +7974,17 @@
    "reverseExplanation": "University of Cambridge employed Alan Turing."
   },
   {
+   "id": "wd-Q7251-P19-Q84",
+   "source": "Q7251",
+   "target": "Q84",
+   "type": "born_in",
+   "explanation": "Alan Turing was born in London.",
+   "reference": "https://www.wikidata.org/wiki/Q7251#P19",
+   "bidirectional": true,
+   "reverseType": "birthplace_of",
+   "reverseExplanation": "London is the birthplace of Alan Turing."
+  },
+  {
    "id": "wd-Q7251-P27-Q145",
    "source": "Q7251",
    "target": "Q145",
@@ -7488,6 +7994,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "The United Kingdom is the home country of Alan Turing."
+  },
+  {
+   "id": "wd-Q727-P17-Q142",
+   "source": "Q727",
+   "target": "Q142",
+   "type": "located_in",
+   "explanation": "Amsterdam is in France.",
+   "reference": "https://www.wikidata.org/wiki/Q727#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "France is home to Amsterdam."
   },
   {
    "id": "wd-Q727-P17-Q55",
@@ -7567,6 +8084,17 @@
    "reverseExplanation": "The Last Supper is a notable work of Leonardo da Vinci."
   },
   {
+   "id": "wd-Q766-P35-Q9682",
+   "source": "Q766",
+   "target": "Q9682",
+   "type": "led_by",
+   "explanation": "Elizabeth II is or was head of state of Jamaica.",
+   "reference": "https://www.wikidata.org/wiki/Q766#P35",
+   "bidirectional": true,
+   "reverseType": "leads",
+   "reverseExplanation": "Elizabeth II is or was head of state of Jamaica."
+  },
+  {
    "id": "wd-Q766-P47-Q145",
    "source": "Q766",
    "target": "Q145",
@@ -7631,6 +8159,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "Brazil is home to Christ the Redeemer."
+  },
+  {
+   "id": "wd-Q8016-P20-Q84",
+   "source": "Q8016",
+   "target": "Q84",
+   "type": "died_in",
+   "explanation": "Winston Churchill died in London.",
+   "reference": "https://www.wikidata.org/wiki/Q8016#P20",
+   "bidirectional": true,
+   "reverseType": "deathplace_of",
+   "reverseExplanation": "London is where Winston Churchill died."
   },
   {
    "id": "wd-Q8016-P27-Q145",
@@ -7785,6 +8324,39 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "The United Kingdom is home to London."
+  },
+  {
+   "id": "wd-Q84-P17-Q161885",
+   "source": "Q84",
+   "target": "Q161885",
+   "type": "located_in",
+   "explanation": "London is in Kingdom of Great Britain.",
+   "reference": "https://www.wikidata.org/wiki/Q84#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Kingdom of Great Britain is home to London."
+  },
+  {
+   "id": "wd-Q84-P17-Q179876",
+   "source": "Q84",
+   "target": "Q179876",
+   "type": "located_in",
+   "explanation": "London is in Kingdom of England.",
+   "reference": "https://www.wikidata.org/wiki/Q84#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Kingdom of England is home to London."
+  },
+  {
+   "id": "wd-Q84-P17-Q2277",
+   "source": "Q84",
+   "target": "Q2277",
+   "type": "located_in",
+   "explanation": "London is in the Roman Empire.",
+   "reference": "https://www.wikidata.org/wiki/Q84#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "The Roman Empire is home to London."
   },
   {
    "id": "wd-Q8678-P17-Q155",
@@ -8062,6 +8634,17 @@
    "reverseExplanation": "The United States is home to the Statue of Liberty."
   },
   {
+   "id": "wd-Q9202-P276-Q142",
+   "source": "Q9202",
+   "target": "Q142",
+   "type": "located_in",
+   "explanation": "The Statue of Liberty is located at France.",
+   "reference": "https://www.wikidata.org/wiki/Q9202#P276",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "France is the location of the Statue of Liberty."
+  },
+  {
    "id": "wd-Q92764-P19-Q649",
    "source": "Q92764",
    "target": "Q649",
@@ -8071,6 +8654,17 @@
    "bidirectional": true,
    "reverseType": "birthplace_of",
    "reverseExplanation": "Moscow is the birthplace of Sergey Brin."
+  },
+  {
+   "id": "wd-Q92764-P27-Q15180",
+   "source": "Q92764",
+   "target": "Q15180",
+   "type": "citizen_of",
+   "explanation": "Sergey Brin is a citizen of the Soviet Union.",
+   "reference": "https://www.wikidata.org/wiki/Q92764#P27",
+   "bidirectional": true,
+   "reverseType": "home_country_of",
+   "reverseExplanation": "The Soviet Union is the home country of Sergey Brin."
   },
   {
    "id": "wd-Q92764-P27-Q30",
