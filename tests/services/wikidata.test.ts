@@ -4,7 +4,7 @@ import { buildGraphData } from '../../src/core/dataset';
 import { Graph } from '../../src/core/graph';
 import { ALLOWED_PROPERTY_IDS, explain, phrase } from '../../src/core/wikidataRules';
 import { edgeFromLink, WikidataChecker } from '../../src/services/linkCheckers';
-import { WikidataClient, linkQuery, parseLinks } from '../../src/services/wikidataClient';
+import { errorText, WikidataClient, linkQuery, parseLinks } from '../../src/services/wikidataClient';
 import multiple from '../fixtures/wikidata/sparql-multiple.json';
 import empty from '../fixtures/wikidata/sparql-empty.json';
 import ronaldoRealMadrid from '../fixtures/wikidata/sparql-ronaldo-realmadrid.json';
@@ -212,6 +212,26 @@ describe('editions of recurring events', () => {
 });
 
 describe('WikidataClient', () => {
+  it('sends the link query as a POST form: it is too long for an address', async () => {
+    const f = fakeFetch(ronaldoRealMadrid);
+    await setup(f).client.findLinks(RONALDO, REAL_MADRID);
+    const [url, init] = f.mock.calls[0]!;
+    expect(url).toBe('https://query.wikidata.org/sparql');
+    expect(init?.method).toBe('POST');
+    expect((init?.body as URLSearchParams).get('query')).toBe(linkQuery(RONALDO, REAL_MADRID));
+    expect(linkQuery(RONALDO, REAL_MADRID).length).toBeGreaterThan(4000); // why: see WikidataClient.sparql
+  });
+
+  it('pulls the gist out of an error reply', () => {
+    expect(errorText('java.util.concurrent.ExecutionException: java.util.concurrent.TimeoutException\n\tat java...')).toBe(
+      'java.util.concurrent.ExecutionException: java.util.concurrent.TimeoutException',
+    );
+    expect(errorText('<!DOCTYPE html><title>Wikimedia Error</title><style>* {}</style><p>Our servers are currently under maintenance.</p>')).toBe(
+      'Our servers are currently under maintenance.',
+    );
+    expect(errorText('{}')).toBe('');
+  });
+
   it('caches link lookups', async () => {
     const f = fakeFetch(ronaldoRealMadrid);
     const { client } = setup(f);

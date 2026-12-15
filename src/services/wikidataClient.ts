@@ -239,10 +239,7 @@ export class WikidataClient {
     const key = `${from}|${to}`;
     let pending = this.linkCache.get(key);
     if (!pending) {
-      pending = this.getJson<SparqlResponse>(
-        `${WIKIDATA_SPARQL}?format=json&query=${encodeURIComponent(linkQuery(from, to))}`,
-        { Accept: 'application/sparql-results+json' },
-      ).then(parseLinks);
+      pending = this.sparql<SparqlResponse>(linkQuery(from, to)).then(parseLinks);
       pending.catch(() => this.linkCache.delete(key)); // don't cache failures
       this.linkCache.set(key, pending);
     }
@@ -255,10 +252,7 @@ export class WikidataClient {
    */
   async diagnose(from: EntityId, to: EntityId): Promise<LinkDiagnosis> {
     type B = Partial<Record<'dir' | 'prop' | 'propLabel' | 'rank' | 'mid' | 'midLabel' | 'prop2' | 'prop2Label', { value: string }>>;
-    const json = await this.getJson<{ results: { bindings: B[] } }>(
-      `${WIKIDATA_SPARQL}?format=json&query=${encodeURIComponent(diagnosisQuery(from, to))}`,
-      { Accept: 'application/sparql-results+json' },
-    );
+    const json = await this.sparql<{ results: { bindings: B[] } }>(diagnosisQuery(from, to));
     const last = (v?: { value: string }) => v?.value.split('/').pop() ?? '';
     const out: LinkDiagnosis = { statements: [], twoStep: [] };
     for (const b of json.results.bindings) {
@@ -365,13 +359,22 @@ export class WikidataClient {
     return isValidImage(image) ? image : null;
   }
 
-  private async getJson<T>(url: string, headers: Record<string, string> = {}): Promise<T> {
+  /**
+   * Runs a SPARQL query. Sent as a POST form, not in the address: the link query is about 10,000
+   * characters once encoded, and Wikimedia's front servers turn away addresses that long with a bare
+   * "503" before the query service ever sees them. (A form POST needs no CORS preflight.)
+   */
+  private sparql<T>(query: string): Promise<T> {
+    return this.getJson<T>(WIKIDATA_SPARQL, { Accept: 'application/sparql-results+json' }, new URLSearchParams({ query, format: 'json' }));
+  }
+
+  private async getJson<T>(url: string, headers: Record<string, string> = {}, body?: URLSearchParams): Promise<T> {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), this.timeoutMs);
     const host = new URL(url).host;
     let res: Response;
     try {
-      res = await this.fetchFn(url, { headers, signal: controller.signal });
+      res = await this.fetchFn(url, { method: body ? 'POST' : 'GET', headers, signal: controller.signal, ...(body ? { body } : {}) });
     } catch (e) {
       clearTimeout(timer);
       if (controller.signal.aborted)
@@ -382,7 +385,11 @@ export class WikidataClient {
     try {
       if (!res.ok) {
         const meaning = HTTP_MEANING[res.status];
-        throw new WikidataUnavailableError(`${host} answered HTTP ${res.status}${meaning ? ` (${meaning})` : ''}`, 'http');
+        const said = errorText(await res.text().catch(() => ''));
+        throw new WikidataUnavailableError(
+          `${host} answered HTTP ${res.status}${meaning ? ` (${meaning})` : ''}${said ? `. It said: "${said}"` : ''}`,
+          'http',
+        );
       }
       try {
         return (await res.json()) as T;
@@ -395,6 +402,22 @@ export class WikidataClient {
       clearTimeout(timer);
     }
   }
+}
+
+/**
+ * The gist of an error reply, for the log. The query service answers with a Java stack trace
+ * ("java.util.concurrent.TimeoutException" = the query was too slow); Wikimedia's front servers
+ * with an HTML page. Either way, the first meaningful words.
+ */
+export function errorText(body: string): string {
+  const exception = body.match(/\b((?:[a-z]+\.)+\w*(?:Exception|Error)\b[^\n]{0,120})/)?.[1]; // java.util.concurrent.TimeoutException
+  if (exception) return exception.trim();
+  const text = body
+    .replace(/<(style|script|title)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return /[a-z]{3}/i.test(text) ? text.slice(0, 160) : '';
 }
 
 /** Turns SPARQL bindings into links: direct facts first (by rule order, forward first), then editions, then former states. */

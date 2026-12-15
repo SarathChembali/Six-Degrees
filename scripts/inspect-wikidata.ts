@@ -7,7 +7,11 @@
  * own live-check query for every pair and reports what it finds and how long it takes.
  * Also runnable from GitHub: Actions → Inspect Wikidata.
  */
-import { linkQuery, parseLinks } from "../src/services/wikidataClient";
+import {
+  errorText,
+  linkQuery,
+  parseLinks,
+} from "../src/services/wikidataClient";
 
 const API = "https://www.wikidata.org/w/api.php";
 const SPARQL = "https://query.wikidata.org/sparql";
@@ -131,13 +135,16 @@ for (const [id, e] of Object.entries(json.entities)) {
 
 console.log("\n== Live check (the game’s own query)");
 // One attempt per pair, so the timing is real: no silent retries here.
+// Sent exactly as the game sends it: a POST form (see WikidataClient.sparql).
 async function once(
-  url: string,
+  query: string,
 ): Promise<{ status: number; ms: number; body: string }> {
   const started = Date.now();
   try {
-    const res = await fetch(url, {
+    const res = await fetch(SPARQL, {
+      method: "POST",
       headers,
+      body: new URLSearchParams({ query, format: "json" }),
       signal: AbortSignal.timeout(70_000),
     });
     return {
@@ -153,20 +160,18 @@ async function once(
     };
   }
 }
-const sparqlUrl = (q: string) =>
-  `${SPARQL}?format=json&query=${encodeURIComponent(q)}`;
 // Health check first: if even this fails, the query service is down, not our query.
-const health = await once(sparqlUrl("SELECT ?x WHERE { wd:Q42 wdt:P31 ?x }"));
+const health = await once("SELECT ?x WHERE { wd:Q42 wdt:P31 ?x }");
 console.log(
-  `  health check (trivial query): HTTP ${health.status} in ${health.ms} ms${health.status === 200 ? "" : ` — ${health.body.slice(0, 300)}`}`,
+  `  health check (trivial query): HTTP ${health.status} in ${health.ms} ms${health.status === 200 ? "" : ` — ${errorText(health.body)}`}`,
 );
 console.log(
-  `  query length: ${sparqlUrl(linkQuery(ids[0]!, ids[1] ?? ids[0]!)).length} characters in the URL`,
+  `  query length: ${linkQuery(ids[0]!, ids[1] ?? ids[0]!).length} characters`,
 );
 for (let i = 0; i < ids.length; i++)
   for (let j = i + 1; j < ids.length; j++) {
     const [a, b] = [ids[i]!, ids[j]!];
-    const r = await once(sparqlUrl(linkQuery(a, b)));
+    const r = await once(linkQuery(a, b));
     let outcome: string;
     if (r.status === 200) {
       const found = parseLinks(
@@ -181,10 +186,7 @@ for (let i = 0; i < ids.length; i++)
           .join(", ") || "no link";
     } else {
       // Wikidata's own error text: a Java exception name usually says it (TimeoutException = too slow).
-      const why =
-        r.body.match(/(\w+(Exception|Error)[^\n]{0,160})/)?.[1] ??
-        r.body.slice(0, 200).replace(/\s+/g, " ");
-      outcome = `FAILED — ${why}`;
+      outcome = `FAILED — ${errorText(r.body) || "(no explanation)"}`;
     }
     console.log(
       `  ${name(a)} ↔ ${name(b)}: HTTP ${r.status} in ${r.ms} ms → ${outcome}`,
