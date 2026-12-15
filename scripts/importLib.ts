@@ -124,8 +124,9 @@ export function commonsFileName(value: string): string {
 
 /**
  * Fallback pictures: when an item has none of its own, show a closely related item's picture,
- * best relation first. 'edition' is the reverse of "part of the series" (P179): the latest
- * edition of a contest or ceremony, e.g. "Eurovision Song Contest 2025".
+ * best relation first. 'edition' is a dated item that is "part of the series" (P179) or an
+ * "instance of" (P31) the entity: the latest edition of a contest or ceremony wins,
+ * e.g. "Eurovision Song Contest 2025".
  */
 export const RELATED_PICTURE_PROPERTIES = [
   'P179',

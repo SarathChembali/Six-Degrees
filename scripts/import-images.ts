@@ -216,9 +216,11 @@ if (missing().length) {
     .map((p) => `wdt:${p}`)
     .join(' ');
   const json = await sparql(
-    `SELECT ?item ?p ?label ?file ?date WHERE { VALUES ?item { ${values} } ` +
+    // hint:optimizer "None" keeps the written order: start from our few items, not from every picture on Wikidata.
+    `SELECT ?item ?p ?label ?file ?date WHERE { hint:Query hint:optimizer "None" . VALUES ?item { ${values} } ` +
       `{ VALUES ?p { ${rel} } ?item ?p ?other . } ` +
       `UNION { ?other wdt:P179 ?item . BIND("edition" AS ?p) OPTIONAL { ?other wdt:P585 ?date } } ` +
+      `UNION { ?other wdt:P31 ?item ; wdt:P585 ?date . BIND("edition" AS ?p) } ` +
       `?other wdt:P18 ?file ; rdfs:label ?label . FILTER(LANG(?label) = "en") }`,
   );
   const options = new Map<string, RelatedPicture[]>();
