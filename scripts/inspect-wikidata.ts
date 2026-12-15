@@ -130,19 +130,64 @@ for (const [id, e] of Object.entries(json.entities)) {
 }
 
 console.log("\n== Live check (the game’s own query)");
+// One attempt per pair, so the timing is real: no silent retries here.
+async function once(
+  url: string,
+): Promise<{ status: number; ms: number; body: string }> {
+  const started = Date.now();
+  try {
+    const res = await fetch(url, {
+      headers,
+      signal: AbortSignal.timeout(70_000),
+    });
+    return {
+      status: res.status,
+      ms: Date.now() - started,
+      body: await res.text(),
+    };
+  } catch (e) {
+    return {
+      status: 0,
+      ms: Date.now() - started,
+      body: e instanceof Error ? e.message : String(e),
+    };
+  }
+}
+const sparqlUrl = (q: string) =>
+  `${SPARQL}?format=json&query=${encodeURIComponent(q)}`;
+// Health check first: if even this fails, the query service is down, not our query.
+const health = await once(sparqlUrl("SELECT ?x WHERE { wd:Q42 wdt:P31 ?x }"));
+console.log(
+  `  health check (trivial query): HTTP ${health.status} in ${health.ms} ms${health.status === 200 ? "" : ` — ${health.body.slice(0, 300)}`}`,
+);
+console.log(
+  `  query length: ${sparqlUrl(linkQuery(ids[0]!, ids[1] ?? ids[0]!)).length} characters in the URL`,
+);
 for (let i = 0; i < ids.length; i++)
   for (let j = i + 1; j < ids.length; j++) {
     const [a, b] = [ids[i]!, ids[j]!];
-    const started = Date.now();
-    const res = await get(
-      `${SPARQL}?format=json&query=${encodeURIComponent(linkQuery(a, b))}`,
-    );
-    const ms = Date.now() - started;
-    const found = res.ok
-      ? parseLinks((await res.json()) as Parameters<typeof parseLinks>[0])
-      : [];
-    await sleep(500);
+    const r = await once(sparqlUrl(linkQuery(a, b)));
+    let outcome: string;
+    if (r.status === 200) {
+      const found = parseLinks(
+        JSON.parse(r.body) as Parameters<typeof parseLinks>[0],
+      );
+      outcome =
+        found
+          .map(
+            (l) =>
+              `${l.property} ${l.direction}${l.via ? ` via ${l.via.kind}` : ""}`,
+          )
+          .join(", ") || "no link";
+    } else {
+      // Wikidata's own error text: a Java exception name usually says it (TimeoutException = too slow).
+      const why =
+        r.body.match(/(\w+(Exception|Error)[^\n]{0,160})/)?.[1] ??
+        r.body.slice(0, 200).replace(/\s+/g, " ");
+      outcome = `FAILED — ${why}`;
+    }
     console.log(
-      `  ${name(a)} ↔ ${name(b)}: HTTP ${res.status} in ${ms} ms → ${found.map((l) => `${l.property} ${l.direction}`).join(", ") || "no link"}`,
+      `  ${name(a)} ↔ ${name(b)}: HTTP ${r.status} in ${r.ms} ms → ${outcome}`,
     );
+    await sleep(r.status === 429 ? 30_000 : 500);
   }
