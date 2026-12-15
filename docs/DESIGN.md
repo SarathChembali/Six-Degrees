@@ -136,7 +136,7 @@ flowchart LR
 | Rule | Why |
 |---|---|
 | Start and end are both non-hub entities | Avoids trivial puzzles (G9) |
-| Difficulty follows the weekday: Mon–Tue easy (2), Wed–Fri medium (3–4), Sat–Sun hard (5–6) | A predictable weekly rhythm |
+| Difficulty follows the weekday: Mon–Tue easy (par 3), Wed–Fri medium (par 4), Sat–Sun hard (par 5–7); par 2 is never used | A predictable weekly rhythm |
 | Same pair never repeats within 365 days | Freshness |
 | Same entity isn't an endpoint twice within 14 days | Variety |
 | Seeded PRNG (`seed = hash(date)`) | Re-running gives identical output, so it's reproducible and testable |
@@ -523,7 +523,7 @@ dailyPuzzle(schedule, dateUTC): Puzzle
 randomPuzzle(g, seed, difficulty): Puzzle
 ```
 
-**Difficulty = curated BFS distance (par):** easy = 2, medium = 3–4, hard = 5–6.
+**Difficulty = curated BFS distance (par):** easy = 3, medium = 4, hard = 5–7. Par 2 is never used: with hubs like the UK almost any pair is "X → country → Y", which is too easy. Place links also count through chains of "located in" (P131), both in the live check and in the import, so a city counts as in its region and country.
 
 `randomPuzzle` loop: seeded PRNG → pick a non-hub start → run `distancesFrom(start)` once → collect non-hub nodes whose distance falls in the difficulty band → pick one with the PRNG. If none qualify, try the next start. This always terminates, because the build guarantees a large connected component.
 

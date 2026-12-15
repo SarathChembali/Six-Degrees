@@ -13,7 +13,7 @@ describe('randomPuzzle', () => {
   it('respects the difficulty band and stores the real par', () => {
     for (let seed = 0; seed < 50; seed++) {
       const p = randomPuzzle(g, seed, 'easy')!;
-      expect(p.par).toBe(2);
+      expect(p.par).toBe(3);
       expect(distance(g, p.startId, p.endId)).toBe(p.par);
     }
   });

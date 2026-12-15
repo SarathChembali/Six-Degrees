@@ -2,7 +2,8 @@
 import { distancesFrom } from '../src/core/bfs';
 import { buildGraphData } from '../src/core/dataset';
 import { Graph } from '../src/core/graph';
-import { difficultyFor } from '../src/core/puzzles';
+import { DIFFICULTY_BANDS } from '../src/core/puzzles';
+import type { Difficulty } from '../src/core/types';
 import { loadDataset } from './loadDataset';
 
 const { data, errors } = buildGraphData(loadDataset());
@@ -23,16 +24,25 @@ for (const e of byDegree.slice(0, 10)) console.log(`  ${String(e.degree).padStar
 console.log('\nLeast connected:');
 for (const e of byDegree.slice(-8)) console.log(`  ${String(e.degree).padStart(3)}  ${e.name}`);
 
-const counts = { easy: 0, medium: 0, hard: 0, tooFar: 0 };
+const counts: Record<string, number> = { tooClose: 0, easy: 0, medium: 0, hard: 0, tooFar: 0 };
 const endpoints = entities.filter((e) => !e.hub);
 for (const a of endpoints) {
   const dist = distancesFrom(g, a.id);
   for (const b of endpoints) {
     const d = dist.get(b.id);
-    if (a.id === b.id || d === undefined || d < 2) continue;
-    if (d > 6) counts.tooFar++;
-    else counts[difficultyFor(d)]++;
+    if (a.id === b.id || d === undefined) continue;
+    const band = (Object.keys(DIFFICULTY_BANDS) as Difficulty[]).find(
+      (k) => d >= DIFFICULTY_BANDS[k].min && d <= DIFFICULTY_BANDS[k].max,
+    );
+    if (band) counts[band]!++;
+    else if (d < DIFFICULTY_BANDS.easy.min) counts.tooClose!++;
+    else counts.tooFar!++;
   }
 }
+const label = (k: Difficulty) => {
+  const { min, max } = DIFFICULTY_BANDS[k];
+  return `${k} (par ${min === max ? min : `${min}–${max}`}): ${counts[k]}`;
+};
 console.log('\nPossible puzzles (ordered pairs, hubs excluded):');
-console.log(`  easy (2): ${counts.easy}   medium (3–4): ${counts.medium}   hard (5–6): ${counts.hard}   >6: ${counts.tooFar}`);
+console.log(`  ${label('easy')}   ${label('medium')}   ${label('hard')}`);
+console.log(`  not used: ${counts.tooClose} too close, ${counts.tooFar} too far`);

@@ -3,11 +3,15 @@ import type { Graph } from './graph';
 import { hashString, mulberry32 } from './random';
 import type { Difficulty, Puzzle } from './types';
 
-/** Difficulty is the curated-graph BFS distance (par) between start and end. */
+/**
+ * Difficulty is the curated-graph BFS distance (par) between start and end.
+ * Par 2 is never used: with hubs like the UK almost any two entities are "X → country → Y",
+ * which is too easy to be fun.
+ */
 export const DIFFICULTY_BANDS: Record<Difficulty, { min: number; max: number }> = {
-  easy: { min: 2, max: 2 },
-  medium: { min: 3, max: 4 },
-  hard: { min: 5, max: 6 },
+  easy: { min: 3, max: 3 },
+  medium: { min: 4, max: 4 },
+  hard: { min: 5, max: 7 },
 };
 
 export function difficultyFor(par: number): Difficulty {

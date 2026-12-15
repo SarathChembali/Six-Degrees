@@ -152,6 +152,16 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
       if (id('s') !== id('o')) facts.push({ s: id('s'), p: id('p'), o: id('o') });
     }
+    // Places also count as "in" everything further up their chain of P131 (located in), e.g.
+    // Manchester → Greater Manchester → North West England → England. Same rule as the live check.
+    const chain = `SELECT DISTINCT ?s ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } ?s wdt:P131/wdt:P131+ ?o . }`;
+    const chained = await getJson<{ results: { bindings: Record<string, { value: string }>[] } }>(
+      `${SPARQL}?format=json&query=${encodeURIComponent(chain)}`,
+    );
+    for (const b of chained.results.bindings) {
+      const id = (k: string) => b[k]!.value.split('/').pop()!;
+      if (id('s') !== id('o')) facts.push({ s: id('s'), p: 'P131', o: id('o') });
+    }
     console.log(`  facts: subjects ${i + 1}–${Math.min(i + 60, qids.length)} of ${qids.length}`);
     await sleep(1000);
   }
