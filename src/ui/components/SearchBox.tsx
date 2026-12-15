@@ -12,12 +12,14 @@ interface Props {
   /** A new object here (e.g. the latest failed guess) shakes the input. */
   shakeOn?: object | null;
   onPick: (entity: Entity) => void;
+  /** For a <label htmlFor>. */
+  inputId?: string;
 }
 
 const REMOTE_DELAY_MS = 250;
 
 /** Searches ALL entities (design G2). Keyboard-first: type, arrows, Enter. */
-export function SearchBox({ entities, searchRemote, disabled, shakeOn, onPick }: Props) {
+export function SearchBox({ entities, searchRemote, disabled, shakeOn, onPick, inputId }: Props) {
   const [query, setQuery] = useState('');
   const [active, setActive] = useState(0);
   const [remote, setRemote] = useState<{ query: string; results: Entity[] }>({ query: '', results: [] });
@@ -81,6 +83,7 @@ export function SearchBox({ entities, searchRemote, disabled, shakeOn, onPick }:
     <div className="relative w-full">
       <input
         ref={inputRef}
+        id={inputId}
         autoFocus
         disabled={disabled}
         value={query}
@@ -101,18 +104,18 @@ export function SearchBox({ entities, searchRemote, disabled, shakeOn, onPick }:
             setQuery('');
           }
         }}
-        placeholder="Type the next connection…"
-        aria-label="Search for the next entity"
+        placeholder="Type your next lead…"
+        aria-label={inputId ? undefined : 'Search for the next entity'}
         role="combobox"
         aria-expanded={showList}
         aria-controls="search-results"
-        className="w-full rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 text-base text-white placeholder-white/30 outline-none transition focus:border-violet-400/60 focus:bg-white/[0.07] disabled:opacity-50"
+        className="w-full border-0 border-b-2 border-dashed border-transparent bg-transparent py-1 font-type text-lg text-ink placeholder-ink-soft/60 outline-none transition focus:border-ink-soft/40 disabled:opacity-50 sm:text-xl"
       />
       {showList && (
         <ul
           id="search-results"
           role="listbox"
-          className="absolute z-10 mt-2 max-h-96 w-full overflow-auto rounded-xl border border-white/10 bg-[#141823] p-1 shadow-2xl"
+          className="index-card absolute bottom-full left-0 z-40 mb-4 max-h-80 w-full overflow-auto p-1 sm:-left-4 sm:w-[calc(100%+2rem)]"
         >
           {results.map((entity, i) => {
             const isRemote = i >= local.length;
@@ -120,7 +123,7 @@ export function SearchBox({ entities, searchRemote, disabled, shakeOn, onPick }:
             return (
               <li key={entity.id} role="option" aria-selected={i === active}>
                 {isRemote && i === local.length && (
-                  <div className="px-3 pb-1 pt-2 text-[10px] uppercase tracking-widest text-white/30">From Wikidata</div>
+                  <div className="px-3 pt-2 pb-1 font-type text-[10px] tracking-[0.2em] text-string uppercase">Also on Wikidata</div>
                 )}
                 <div
                   onMouseEnter={() => setActive(i)}
@@ -128,20 +131,20 @@ export function SearchBox({ entities, searchRemote, disabled, shakeOn, onPick }:
                     e.preventDefault();
                     choose(entity);
                   }}
-                  className={`flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 ${i === active ? 'bg-white/10' : ''}`}
+                  className={`flex cursor-pointer items-baseline gap-3 px-3 py-1.5 font-type text-ink ${i === active ? 'bg-sticky/70' : ''}`}
                 >
-                  <span className={`h-2 w-2 shrink-0 rounded-full ${isRemote ? 'bg-white/30' : style.dot}`} />
-                  <span className="shrink-0 text-white">{entity.name}</span>
-                  <span className="truncate text-xs text-white/40">{entity.description}</span>
+                  <span className={`h-2 w-2 shrink-0 self-center rounded-full ${isRemote ? 'bg-ink-soft/50' : style.dot}`} />
+                  <span className="shrink-0">{entity.name}</span>
+                  <span className="truncate text-xs text-ink-soft">{entity.description}</span>
                 </div>
               </li>
             );
           })}
           {remoteState === 'loading' && remoteResults.length === 0 && (
-            <li className="px-3 py-2 text-xs text-white/30">Searching Wikidata…</li>
+            <li className="px-3 py-2 font-type text-xs text-ink-soft">Searching Wikidata…</li>
           )}
           {remoteState === 'error' && remoteResults.length === 0 && (
-            <li className="px-3 py-2 text-xs text-white/30">Wikidata search unavailable right now.</li>
+            <li className="px-3 py-2 font-type text-xs text-ink-soft">Wikidata search unavailable right now.</li>
           )}
         </ul>
       )}

@@ -183,3 +183,42 @@ describe('sentence phrasing', () => {
     );
   });
 });
+
+describe('WikidataClient.image', () => {
+  const TACHY = 'Q1145218';
+  const claims = { entities: { [TACHY]: { claims: { P18: [{ mainsnak: { datavalue: { value: 'Sinus tachycardia ECG.svg' } } }] } } } };
+  const commons = {
+    query: {
+      pages: [
+        {
+          imageinfo: [
+            {
+              thumburl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Sinus.svg/330px-Sinus.svg.png?utm_source=x',
+              descriptionurl: 'https://commons.wikimedia.org/wiki/File:Sinus_tachycardia_ECG.svg',
+              extmetadata: { Artist: { value: '<a href="x">Jane&nbsp;Doe</a>' }, LicenseShortName: { value: 'CC BY-SA 3.0' } },
+            },
+          ],
+        },
+      ],
+    },
+  };
+
+  it('finds the photo on Wikidata, then its thumbnail and credit on Commons', async () => {
+    const f = vi.fn<typeof fetch>(async (url) => jsonResponse(String(url).includes('wikidata.org') ? claims : commons));
+    const { client } = setup(f);
+    expect(await client.image(TACHY)).toEqual({
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Sinus.svg/330px-Sinus.svg.png',
+      page: 'https://commons.wikimedia.org/wiki/File:Sinus_tachycardia_ECG.svg',
+      credit: 'Jane Doe',
+      license: 'CC BY-SA 3.0',
+      kind: 'photo',
+    });
+    await client.image(TACHY);
+    expect(f).toHaveBeenCalledTimes(2); // cached
+  });
+
+  it('returns null, never throws, when there is no picture or Wikimedia is down', async () => {
+    expect(await setup(fakeFetch({ entities: { [TACHY]: { claims: {} } } })).client.image(TACHY)).toBeNull();
+    expect(await setup(fakeFetch({}, 503)).client.image(TACHY)).toBeNull();
+  });
+});
