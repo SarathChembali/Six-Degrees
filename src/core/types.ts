@@ -15,13 +15,26 @@ export const CATEGORIES = [
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
 
+/** A free-licensed picture from Wikimedia Commons, with the credit its licence asks for. */
+export interface EntityImage {
+  /** Thumbnail on upload.wikimedia.org. */
+  url: string;
+  /** The file's page on Wikimedia Commons (author, licence, full size). */
+  page: string;
+  /** Author or source, as plain text. */
+  credit: string;
+  /** Short licence name, e.g. "CC BY-SA 4.0" or "Public domain". */
+  license: string;
+  kind: 'photo' | 'logo' | 'flag';
+}
+
 export interface Entity {
   id: EntityId;
   name: string;
   aliases: string[];
   category: Category;
   description: string;
-  image?: string;
+  image?: EntityImage;
   /** Hubs (e.g. "United States") are valid steps but never puzzle endpoints. */
   hub: boolean;
   /** Takes "the" in a sentence ("the United Kingdom", "the Moon"). */
@@ -59,7 +72,7 @@ export interface EntityInput {
   aliases?: string[];
   category: Category;
   description: string;
-  image?: string;
+  image?: EntityImage;
   hub?: boolean;
   the?: boolean;
 }

@@ -46,3 +46,8 @@ const label = (k: Difficulty) => {
 console.log('\nPossible puzzles (ordered pairs, hubs excluded):');
 console.log(`  ${label('easy')}   ${label('medium')}   ${label('hard')}`);
 console.log(`  not used: ${counts.tooClose} too close, ${counts.tooFar} too far`);
+
+const withPicture = entities.filter((e) => e.image);
+console.log(`\nPictures: ${withPicture.length} of ${entities.length} entities`);
+const noPicture = entities.filter((e) => !e.image).map((e) => e.name);
+if (noPicture.length && noPicture.length < entities.length) console.log(`  none for: ${noPicture.join(', ')}`);

@@ -1,7 +1,7 @@
 import { Graph } from './graph';
 import { distancesFrom } from './bfs';
 import { hashString } from './random';
-import { CATEGORIES, type DatasetInput, type Edge, type Entity, type GraphData } from './types';
+import { CATEGORIES, type DatasetInput, type Edge, type Entity, type EntityImage, type GraphData } from './types';
 
 export const MAX_EXPLANATION_LENGTH = 200;
 
@@ -24,6 +24,7 @@ export function buildGraphData(input: DatasetInput): BuildResult {
     if (!/^Q\d+$/.test(e.id)) errors.push(`Entity id must be a Wikidata ID (Q123): ${e.id}`);
     if (!e.name.trim()) errors.push(`Entity ${e.id} has no name`);
     if (!CATEGORIES.includes(e.category)) errors.push(`Entity ${e.id} has unknown category: ${e.category}`);
+    if (e.image && !isValidImage(e.image)) errors.push(`Entity ${e.id} has an image that is not a Wikimedia Commons file with a credit`);
     entities.push({
       id: e.id,
       name: e.name,
@@ -106,4 +107,15 @@ function connectivityWarnings(g: Graph): string[] {
     if (!best.has(e.id)) warnings.push(`${e.name} (${e.id}) is not in the largest connected component`);
   }
   return warnings;
+}
+
+/** Pictures may only come from Wikimedia Commons, and must carry their credit and licence. */
+export function isValidImage(image: EntityImage): boolean {
+  return (
+    /^https:\/\/upload\.wikimedia\.org\//.test(image.url) &&
+    /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(image.page) &&
+    image.credit.trim().length > 0 &&
+    image.license.trim().length > 0 &&
+    ['photo', 'logo', 'flag'].includes(image.kind)
+  );
 }

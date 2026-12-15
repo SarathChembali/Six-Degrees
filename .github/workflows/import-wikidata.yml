@@ -1,6 +1,6 @@
 name: Import from Wikidata
 # Run by hand from the Actions tab ("Run workflow"). Resolves data/seeds.json, pulls approved facts,
-# and commits data/seeds.json + data/imported/dataset.json if the build and tests still pass.
+# finds pictures on Wikimedia Commons, and commits data/seeds.json + data/imported/*.json if the build and tests still pass.
 on:
   workflow_dispatch:
 
@@ -22,6 +22,10 @@ jobs:
         env:
           # Optional: set a repository variable WIKIDATA_CONTACT (email or URL) to identify the client to Wikimedia.
           WIKIDATA_CONTACT: ${{ vars.WIKIDATA_CONTACT }}
+      - name: Pictures
+        run: npm run import:images 2>&1 | tee -a import-log.txt
+        env:
+          WIKIDATA_CONTACT: ${{ vars.WIKIDATA_CONTACT }}
       - run: npm run data
       - run: npm test
       - run: npm run report | tee -a import-log.txt
@@ -33,7 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/seeds.json data/imported/dataset.json
+          git add data/seeds.json data/imported/dataset.json data/imported/images.json
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Data: import from Wikidata"
           git push

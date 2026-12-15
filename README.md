@@ -58,13 +58,14 @@ Use **Undo** to remove your last link, and **Give up** to see the par path.
 | `npm run data` | Validate `data/` and write `public/graph.json`; fails on bad data |
 | `npm run report` | Dataset health: most/least connected entities, puzzles per difficulty |
 | `npm run import` | Import entities in `data/seeds.json` and their links from Wikidata (needs internet) |
+| `npm run import:images` | Find a free picture (photo, logo or flag) for every entity on Wikimedia Commons (needs internet) |
 | `npm run verify-qids` | Check every Wikidata ID against Wikidata's labels (needs internet) |
 
 ## Layout
 
 ```
 data/            seeds.json (what to import), imported/ (generated), manual.json (hand-written), blocked.json
-scripts/         build-graph, graph-report, import-wikidata, verify-qids
+scripts/         build-graph, graph-report, import-wikidata, import-images, verify-qids
 src/core/        pure game logic: graph, BFS, validation, scoring, game reducer, puzzles, search
 src/services/    I/O: loading graph.json, link checkers
 src/ui/          React screens, components and hooks
@@ -79,7 +80,7 @@ tests/           Vitest unit tests
 - on GitHub: **Actions → Import from Wikidata → Run workflow** (it commits the result if tests pass), or
 - locally: `npm run import`, then `npm run data && npm run report`.
 
-The import keeps only approved kinds of facts (`src/core/wikidataRules.ts`) between entities we know, and writes an explanation for each.
+The import keeps only approved kinds of facts (`src/core/wikidataRules.ts`) between entities we know, and writes an explanation for each. The workflow also finds each entity's picture on Wikimedia Commons (`data/imported/images.json`: thumbnail, author and licence; the game loads the thumbnails straight from Wikimedia).
 
 **By hand:** for fun links Wikidata doesn't have, add to `data/manual.json` (entity `id` = its Wikidata ID, plus a one-sentence `explanation` per relationship). Hand-written links replace imported ones for the same pair.
 

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { pickBest, toRelationships } from '../scripts/importLib';
+import { cleanCredit, commonsFileName, pickBest, pickImageFile, toRelationships } from '../scripts/importLib';
+import { isValidImage } from '../src/core/dataset';
 
 describe('import: pickBest', () => {
   const hits = [
@@ -52,5 +53,41 @@ describe('import: toRelationships', () => {
       bidirectional: true,
       reverseType: 'father_of',
     });
+  });
+});
+
+describe('import: pictures', () => {
+  const files = { P18: 'Old Trafford.jpg', P154: 'Manchester United FC crest.svg', P41: 'Flag.svg' };
+
+  it('prefers the logo for clubs and companies, the photo for everything else', () => {
+    expect(pickImageFile('sports_team', files)).toEqual({ file: 'Manchester United FC crest.svg', kind: 'logo' });
+    expect(pickImageFile('person', files)).toEqual({ file: 'Old Trafford.jpg', kind: 'photo' });
+    expect(pickImageFile('place', { P41: 'Flag of France.svg' })).toEqual({ file: 'Flag of France.svg', kind: 'flag' });
+    expect(pickImageFile('concept', {})).toBeNull();
+  });
+
+  it('turns Commons HTML credits into short plain text', () => {
+    expect(cleanCredit('<a href="//commons.wikimedia.org/wiki/User:X">Jane&nbsp;Doe</a> &amp; friends')).toBe('Jane Doe & friends');
+    expect(cleanCredit(undefined)).toBe('');
+    expect(cleanCredit('x'.repeat(300))).toHaveLength(100);
+  });
+
+  it('reads file names from Wikidata image values', () => {
+    expect(commonsFileName('http://commons.wikimedia.org/wiki/Special:FilePath/Tour%20Eiffel_Wikimedia.jpg')).toBe(
+      'Tour Eiffel Wikimedia.jpg',
+    );
+  });
+
+  it('accepts only Commons pictures that carry a credit and licence', () => {
+    const ok = {
+      url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel.jpg/330px-Tour_Eiffel.jpg',
+      page: 'https://commons.wikimedia.org/wiki/File:Tour_Eiffel.jpg',
+      credit: 'Benh LIEU SONG',
+      license: 'CC BY-SA 3.0',
+      kind: 'photo' as const,
+    };
+    expect(isValidImage(ok)).toBe(true);
+    expect(isValidImage({ ...ok, url: 'https://example.com/a.jpg' })).toBe(false);
+    expect(isValidImage({ ...ok, license: '' })).toBe(false);
   });
 });
