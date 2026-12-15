@@ -116,6 +116,7 @@ export function isValidImage(image: EntityImage): boolean {
     /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(image.page) &&
     image.credit.trim().length > 0 &&
     image.license.trim().length > 0 &&
-    ['photo', 'logo', 'flag'].includes(image.kind)
+    ['photo', 'logo', 'flag'].includes(image.kind) &&
+    (image.pictured === undefined || image.pictured.trim().length > 0)
   );
 }

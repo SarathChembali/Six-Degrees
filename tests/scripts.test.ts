@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { cleanCredit, commonsFileName, pickBest, pickImageFile, toRelationships } from '../scripts/importLib';
+import {
+  cleanCredit,
+  commonsFileName,
+  pickBest,
+  pickImageFile,
+  pickRelatedPicture,
+  toRelationships,
+} from '../scripts/importLib';
 import { isValidImage } from '../src/core/dataset';
 
 describe('import: pickBest', () => {
@@ -69,6 +76,7 @@ describe('import: pictures', () => {
   it('turns Commons HTML credits into short plain text', () => {
     expect(cleanCredit('<a href="//commons.wikimedia.org/wiki/User:X">Jane&nbsp;Doe</a> &amp; friends')).toBe('Jane Doe & friends');
     expect(cleanCredit(undefined)).toBe('');
+    expect(cleanCredit('Unknown author Unknown author')).toBe('Unknown author');
     expect(cleanCredit('x'.repeat(300))).toHaveLength(100);
   });
 
@@ -90,5 +98,12 @@ describe('import: pictures', () => {
     expect(isValidImage({ ...ok, url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/J.jpg/330px-J.jpg' })).toBe(true);
     expect(isValidImage({ ...ok, url: 'https://example.com/a.jpg' })).toBe(false);
     expect(isValidImage({ ...ok, license: '' })).toBe(false);
+  });
+
+  it('falls back to the most closely related item: franchise before director, never unlisted relations', () => {
+    const director = { property: 'P57', label: 'Christopher Nolan', file: 'Nolan.jpg' };
+    const series = { property: 'P179', label: 'The Dark Knight Trilogy', file: 'Trilogy.jpg' };
+    expect(pickRelatedPicture([director, series])).toEqual(series);
+    expect(pickRelatedPicture([{ property: 'P31', label: 'film', file: 'Film.jpg' }])).toBeNull();
   });
 });

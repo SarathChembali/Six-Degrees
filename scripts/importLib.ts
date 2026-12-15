@@ -112,11 +112,32 @@ export function cleanCredit(html: string | undefined): string {
     .replace(/&nbsp;/g, ' ')
     .replace(/&#?\w+;/g, ' ')
     .replace(/\s+/g, ' ')
-    .trim();
+    .trim()
+    .replace(/^(.+) \1$/, '$1'); // "Unknown author Unknown author"
   return text.length > 100 ? `${text.slice(0, 99)}…` : text;
 }
 
 /** File name from a Wikidata image value ("http://commons.wikimedia.org/wiki/Special:FilePath/Eiffel%20Tower.jpg"). */
 export function commonsFileName(value: string): string {
   return decodeURIComponent(value.split('/').pop() ?? '').replace(/_/g, ' ');
+}
+
+/**
+ * Fallback pictures: when an item has none of its own, show a closely related item's picture,
+ * best relation first (a film's franchise before its director, an award's ceremony before its category).
+ */
+export const RELATED_PICTURE_PROPERTIES = ['P179', 'P144', 'P361', 'P1027', 'P8345', 'P170', 'P57', 'P50', 'P86', 'P279'] as const;
+
+export interface RelatedPicture {
+  property: string;
+  label: string;
+  file: string;
+}
+
+export function pickRelatedPicture(options: RelatedPicture[]): RelatedPicture | null {
+  const rank = (o: RelatedPicture) => {
+    const i = (RELATED_PICTURE_PROPERTIES as readonly string[]).indexOf(o.property);
+    return i === -1 ? Infinity : i;
+  };
+  return [...options].filter((o) => rank(o) !== Infinity).sort((a, b) => rank(a) - rank(b))[0] ?? null;
 }

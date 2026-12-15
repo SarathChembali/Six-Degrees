@@ -5,7 +5,9 @@
  *
  * 1. Asks Wikidata for each entity's photo (P18), logo (P154) and flag (P41).
  * 2. Asks Wikimedia Commons for a thumbnail, the author and the licence of the chosen file.
- * 3. Writes data/imported/images.json, keyed by entity ID. Files without a known licence are skipped.
+ * 3. For entities with none: the free lead image of their English Wikipedia article, else the
+ *    picture of a closely related item (franchise, parent, creator…), captioned "pictured: …".
+ * 4. Writes data/imported/images.json, keyed by entity ID. Files without a known licence are skipped.
  *
  * Pictures are not downloaded: the game loads the thumbnails from Wikimedia's servers.
  * Like import-wikidata.ts this runs in the "Import from Wikidata" GitHub Actions workflow.
@@ -14,12 +16,22 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { isValidImage } from '../src/core/dataset';
 import type { EntityImage } from '../src/core/types';
-import { cleanCredit, commonsFileName, IMAGE_PROPERTIES, pickImageFile, type ImageProperty } from './importLib';
+import {
+  cleanCredit,
+  commonsFileName,
+  IMAGE_PROPERTIES,
+  pickImageFile,
+  pickRelatedPicture,
+  RELATED_PICTURE_PROPERTIES,
+  type ImageProperty,
+  type RelatedPicture,
+} from './importLib';
 import { loadDataset } from './loadDataset';
 
 const OUT_FILE = resolve(import.meta.dirname, '../data/imported/images.json');
 const SPARQL = 'https://query.wikidata.org/sparql';
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
+const WIKIPEDIA = 'https://en.wikipedia.org/w/api.php';
 /** A standard Wikimedia thumbnail width (other widths may be refused). */
 const THUMB_WIDTH = 330;
 const contact = process.env.WIKIDATA_CONTACT;
@@ -108,42 +120,115 @@ for (let i = 0; i < ids.length; i += 100) {
   await sleep(1000);
 }
 
-const chosen = new Map<string, { file: string; kind: EntityImage['kind'] }>();
-for (const e of entities) {
-  const pick = pickImageFile(e.category, files.get(e.id) ?? {});
-  if (pick) chosen.set(e.id, pick);
+interface Candidate {
+  file: string;
+  kind: EntityImage['kind'];
+  pictured?: string;
 }
-console.log(`  ${chosen.size} of ${ids.length} have a picture on Wikidata.`);
+type Bindings = { results: { bindings: Record<string, { value: string }>[] } };
+const sparql = (query: string) => getJson<Bindings>(`${SPARQL}?format=json&query=${encodeURIComponent(query)}`);
+const qid = (uri: string) => uri.split('/').pop()!;
 
-// ---------- 2. Thumbnail, author and licence on Commons ----------
 const infoByTitle = new Map<string, ImageInfo>();
-const titles = [...new Set([...chosen.values()].map((c) => `File:${c.file}`))];
-for (let i = 0; i < titles.length; i += 25) {
-  for (const [title, info] of await fetchImageInfo(titles.slice(i, i + 25))) infoByTitle.set(title, info);
-  console.log(`  commons: files ${i + 1}–${Math.min(i + 25, titles.length)} of ${titles.length}`);
-  await sleep(1000);
+/** Fetches Commons info for any files not looked up yet. */
+async function lookUp(files: string[]): Promise<void> {
+  const titles = [...new Set(files.map((f) => `File:${f}`))].filter((t) => !infoByTitle.has(t));
+  for (let i = 0; i < titles.length; i += 25) {
+    for (const [title, info] of await fetchImageInfo(titles.slice(i, i + 25))) infoByTitle.set(title, info);
+    console.log(`  commons: files ${i + 1}–${Math.min(i + 25, titles.length)} of ${titles.length}`);
+    await sleep(1000);
+  }
 }
 
-const images: Record<string, EntityImage> = {};
-const skipped: string[] = [];
-for (const e of entities) {
-  const c = chosen.get(e.id);
-  if (!c) continue;
+function toImage(c: Candidate): EntityImage {
   const info = infoByTitle.get(`File:${c.file}`);
   const meta = info?.extmetadata ?? {};
-  const image: EntityImage = {
+  return {
     url: cleanUrl(info?.thumburl),
     page: info?.descriptionurl ?? '',
     credit: cleanCredit(meta.Artist?.value) || cleanCredit(meta.Credit?.value) || 'Wikimedia Commons',
     license: cleanCredit(meta.LicenseShortName?.value),
     kind: c.kind,
+    ...(c.pictured ? { pictured: c.pictured } : {}),
   };
-  if (isValidImage(image)) images[e.id] = image;
-  else {
-    skipped.push(`${e.name} (${c.file})`);
-    // Show what Commons sent for the first few misses, so a failed run explains itself.
-    if (skipped.length <= 3) console.warn(`  no usable info for ${c.file}:`, JSON.stringify(info ?? null).slice(0, 400));
+}
+
+const images: Record<string, EntityImage> = {};
+const skipped: string[] = [];
+/** Tries one candidate per entity; keeps the ones Commons can serve with a credit and licence. */
+async function tryCandidates(candidates: Map<string, Candidate>, label: string): Promise<void> {
+  await lookUp([...candidates.values()].map((c) => c.file));
+  let found = 0;
+  for (const [id, c] of candidates) {
+    if (images[id]) continue;
+    const image = toImage(c);
+    if (isValidImage(image)) {
+      images[id] = image;
+      found++;
+    } else {
+      skipped.push(`${entities.find((e) => e.id === id)?.name} (${c.file})`);
+      if (skipped.length <= 3) console.warn(`  no usable info for ${c.file}:`, JSON.stringify(infoByTitle.get(`File:${c.file}`) ?? null).slice(0, 400));
+    }
   }
+  console.log(`  ${label}: ${found} pictures.`);
+}
+const missing = () => entities.filter((e) => !images[e.id]);
+
+// ---------- 2. The entity's own photo, logo or flag ----------
+const own = new Map<string, Candidate>();
+for (const e of entities) {
+  const pick = pickImageFile(e.category, files.get(e.id) ?? {});
+  if (pick) own.set(e.id, pick);
+}
+console.log(`  ${own.size} of ${ids.length} have a picture on Wikidata.`);
+await tryCandidates(own, 'own pictures');
+
+// ---------- 3. Fallback: the lead image of the English Wikipedia article (free files only) ----------
+if (missing().length) {
+  const values = missing().map((e) => `wd:${e.id}`).join(' ');
+  const titles = await sparql(
+    `SELECT ?item ?title WHERE { VALUES ?item { ${values} } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title . }`,
+  );
+  const idByTitle = new Map(titles.results.bindings.map((b) => [b.title!.value, qid(b.item!.value)]));
+  const lead = new Map<string, Candidate>();
+  const all = [...idByTitle.keys()];
+  for (let i = 0; i < all.length; i += 40) {
+    const json = await getJson<{
+      query?: { normalized?: { from: string; to: string }[]; pages?: Record<string, { title: string; pageimage?: string }> };
+    }>(
+      `${WIKIPEDIA}?action=query&format=json&formatversion=1&prop=pageimages&piprop=name&pilicense=free&redirects=1` +
+        `&titles=${encodeURIComponent(all.slice(i, i + 40).join('|'))}`,
+    );
+    const from = new Map((json.query?.normalized ?? []).map((n) => [n.to, n.from]));
+    for (const page of Object.values(json.query?.pages ?? {})) {
+      const id = idByTitle.get(page.title) ?? idByTitle.get(from.get(page.title) ?? '');
+      if (id && page.pageimage) lead.set(id, { file: page.pageimage.replace(/_/g, ' '), kind: 'photo' });
+    }
+    await sleep(1000);
+  }
+  await tryCandidates(lead, 'Wikipedia lead images');
+}
+
+// ---------- 4. Fallback: a closely related item's picture, captioned "pictured: …" ----------
+if (missing().length) {
+  const values = missing().map((e) => `wd:${e.id}`).join(' ');
+  const rel = RELATED_PICTURE_PROPERTIES.map((p) => `wdt:${p}`).join(' ');
+  const json = await sparql(
+    `SELECT ?item ?p ?label ?file WHERE { VALUES ?item { ${values} } VALUES ?p { ${rel} } ?item ?p ?other . ?other wdt:P18 ?file ; rdfs:label ?label . FILTER(LANG(?label) = "en") }`,
+  );
+  const options = new Map<string, RelatedPicture[]>();
+  for (const b of json.results.bindings) {
+    const id = qid(b.item!.value);
+    const list = options.get(id) ?? [];
+    list.push({ property: qid(b.p!.value), label: b.label!.value, file: commonsFileName(b.file!.value) });
+    options.set(id, list);
+  }
+  const related = new Map<string, Candidate>();
+  for (const [id, list] of options) {
+    const pick = pickRelatedPicture(list);
+    if (pick) related.set(id, { file: pick.file, kind: 'photo', pictured: pick.label });
+  }
+  await tryCandidates(related, 'related pictures');
 }
 
 mkdirSync(resolve(OUT_FILE, '..'), { recursive: true });
@@ -153,6 +238,6 @@ writeFileSync(OUT_FILE, `${JSON.stringify(sorted, null, 1)}\n`);
 const count = (k: EntityImage['kind']) => Object.values(images).filter((i) => i.kind === k).length;
 const without = entities.filter((e) => !images[e.id]).map((e) => e.name);
 console.log(`\n✅ Wrote data/imported/images.json: ${Object.keys(images).length} of ${ids.length} entities have a picture`);
-console.log(`   (${count('photo')} photos, ${count('logo')} logos, ${count('flag')} flags).`);
+console.log(`   (${count('photo')} photos, ${count('logo')} logos, ${count('flag')} flags; ${Object.values(images).filter((i) => i.pictured).length} show something related).`);
 if (skipped.length) console.log(`\n⚠️  Skipped (no thumbnail or licence on Commons): ${skipped.join(', ')}`);
-if (without.length) console.log(`\n📷 No picture (will show a sketch): ${without.join(', ')}`);
+if (without.length) console.log(`\n📷 Still no picture: ${without.join(', ')}`);

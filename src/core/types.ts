@@ -26,6 +26,8 @@ export interface EntityImage {
   /** Short licence name, e.g. "CC BY-SA 4.0" or "Public domain". */
   license: string;
   kind: 'photo' | 'logo' | 'flag';
+  /** Set when the picture shows something closely related rather than the entity itself. */
+  pictured?: string;
 }
 
 export interface Entity {
