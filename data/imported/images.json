@@ -1,8 +1,715 @@
 {
+ "Q1001": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/330px-Mahatma-Gandhi%2C_studio%2C_1931.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+  "credit": "Elliott & Fry",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q10132": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg/330px-Rafael_Nadal_en_2024_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
+  "credit": "Barcex",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q10285": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/330px-Colosseo_2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+  "credit": "FeaturedPics",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q1035": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Charles_Darwin_portrait.jpg/330px-Charles_Darwin_portrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_portrait.jpg",
+  "credit": "Herbert Rose Barraud",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q1048": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg/330px-Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg",
+  "credit": "Ángel M. Felicísimo from Mérida, España",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q10520": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/David_Beckham_UNICEF_%28cropped%29.jpg/330px-David_Beckham_UNICEF_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped).jpg",
+  "credit": "Soccer Aid for Unicef",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q10993": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tiger_Woods_in_May_2019.jpg/330px-Tiger_Woods_in_May_2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tiger_Woods_in_May_2019.jpg",
+  "credit": "The White House from Washington, DC",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q11036": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg/330px-The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg",
+  "credit": "Jim Pietryga",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q111": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/330px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+  "credit": "Kevin Gill from Los Angeles, CA, United States",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q112": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Berlin_-_Brandenburger_Tor_-_Mars_cropped.jpg/330px-Berlin_-_Brandenburger_Tor_-_Mars_cropped.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlin_-_Brandenburger_Tor_-_Mars_cropped.jpg",
+  "credit": "derivative work: QuartierLatin1968 ( talk ) Berlin_-_Brandenburger_Tor_-_Mars.jpg : Oliver Abels ( …",
+  "license": "CC BY 2.5",
+  "kind": "photo"
+ },
+ "Q1130849": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Logo_Liverpool_FC_%282024%29.png/330px-Logo_Liverpool_FC_%282024%29.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Logo_Liverpool_FC_(2024).png",
+  "credit": "Liverpool FC",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q11459": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Serena_Williams_at_2013_US_Open.jpg/330px-Serena_Williams_at_2013_US_Open.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Serena_Williams_at_2013_US_Open.jpg",
+  "credit": "Edwin Martinez",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q1150": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mercure_by_Augustin_Pajou.jpg/330px-Mercure_by_Augustin_Pajou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercure_by_Augustin_Pajou.jpg",
+  "credit": "Augustin Pajou (French, 1730–1809)",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q11571": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/330px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+  "credit": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q11768": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Egypt.Giza.Sphinx.02_%28cropped%29.jpg/330px-Egypt.Giza.Sphinx.02_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt.Giza.Sphinx.02_(cropped).jpg",
+  "credit": "Most likely Hamish2k, the first uploader",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q11772": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sicily_Selinunte_Temple_E_%28Hera%29.JPG/330px-Sicily_Selinunte_Temple_E_%28Hera%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sicily_Selinunte_Temple_E_(Hera).JPG",
+  "credit": "AdiJapan",
+  "license": "CC BY 2.5",
+  "kind": "photo"
+ },
+ "Q1189": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Usain_Bolt_Rio_100m_final_2016k.jpg/330px-Usain_Bolt_Rio_100m_final_2016k.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_Rio_100m_final_2016k.jpg",
+  "credit": "Fernando Frazão/Agência Brasil",
+  "license": "CC BY 3.0 br",
+  "kind": "photo"
+ },
+ "Q1203": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/John_Lennon%2C_1974_%28cropped%29.jpg/330px-John_Lennon%2C_1974_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Lennon,_1974_(cropped).jpg",
+  "credit": "Tony Barnard, Los Angeles Times",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q121783": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Los_Angeles_Lakers_logo.svg/330px-Los_Angeles_Lakers_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Lakers_logo.svg",
+  "credit": "The original uploader was Tkgd2007 at English Wikipedia .",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q12190": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Benzylpenicillin-3D-balls.png/330px-Benzylpenicillin-3D-balls.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Benzylpenicillin-3D-balls.png",
+  "credit": "Benjah-bmm27",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q122248": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg/330px-Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg",
+  "credit": "Glycon of Athens (copy), Lysippos (original type)",
+  "license": "CC BY 2.5",
+  "kind": "photo"
+ },
+ "Q12418": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/330px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+  "credit": "Leonardo da Vinci",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q12501": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/330px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+  "credit": "Severin.stalder",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q12508": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/330px-Pyramids_of_the_Giza_Necropolis.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+  "credit": "KennyOMG",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q1252904": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ra_Enthroned_in_the_Tomb_of_Roy.jpg/330px-Ra_Enthroned_in_the_Tomb_of_Roy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ra_Enthroned_in_the_Tomb_of_Roy.jpg",
+  "credit": "Anonymous Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q12557": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_Mongol_Empire_3.svg/330px-Flag_of_the_Mongol_Empire_3.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Mongol_Empire_3.svg",
+  "credit": "RblxFunkyGamer",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q127216": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bald_Eagle_%28Haliaeetus_leucocephalus%29_Kachemak_Bay%2C_Alaska.jpg/330px-Bald_Eagle_%28Haliaeetus_leucocephalus%29_Kachemak_Bay%2C_Alaska.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_(Haliaeetus_leucocephalus)_Kachemak_Bay,_Alaska.jpg",
+  "credit": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q128109": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Logo_of_Chicago_Bulls.svg/330px-Logo_of_Chicago_Bulls.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Logo_of_Chicago_Bulls.svg",
+  "credit": "Dean Perry Wessel (1920-2004) or Ted Drake (1927-2000)",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q128910": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg/330px-Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+  "credit": "Leonardo da Vinci",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q12897": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/330px-Pele_con_brasil_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q1297": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2010-02-19_3000x2000_chicago_skyline.jpg/330px-2010-02-19_3000x2000_chicago_skyline.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2010-02-19_3000x2000_chicago_skyline.jpg",
+  "credit": "J. Crocker",
+  "license": "Attribution",
+  "kind": "photo"
+ },
+ "Q129866": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tondo_Minotaur_London_E4_MAN.jpg/330px-Tondo_Minotaur_London_E4_MAN.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tondo_Minotaur_London_E4_MAN.jpg",
+  "credit": "Painter of London E 4",
+  "license": "CC BY 2.5",
+  "kind": "photo"
+ },
+ "Q1299": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Beatles_logo.svg/330px-Beatles_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Beatles_logo.svg",
+  "credit": "Inductiveload",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q130832": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Anton_Raphael_Mengs_-_Perseus_and_Andromeda_-_WGA15037.jpg/330px-Anton_Raphael_Mengs_-_Perseus_and_Andromeda_-_WGA15037.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anton_Raphael_Mengs_-_Perseus_and_Andromeda_-_WGA15037.jpg",
+  "credit": "Anton Raphael Mengs",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q133147": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Gosforth_Cross_Loki_and_Sigyn.jpg/330px-Gosforth_Cross_Loki_and_Sigyn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gosforth_Cross_Loki_and_Sigyn.jpg",
+  "credit": "The original artist who made the Gosforth Cross is unknown. Reproduction by Julius Magnus Petersen …",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q13371": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Harvard_University_logo.svg/330px-Harvard_University_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Harvard_University_logo.svg",
+  "credit": "Pierre la Rose",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q13417189": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Interstellar-logo.jpg/330px-Interstellar-logo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Interstellar-logo.jpg",
+  "credit": "Super Galaxy II",
+  "license": "CC0",
+  "kind": "logo"
+ },
+ "Q134773": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Snap_from_Wax_Museum_at_Innovative_Film_city_Bangalore_144344.jpg/330px-Snap_from_Wax_Museum_at_Innovative_Film_city_Bangalore_144344.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Snap_from_Wax_Museum_at_Innovative_Film_city_Bangalore_144344.jpg",
+  "credit": "Rameshng",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q13909": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Angelina_Jolie-643531_%28cropped%29.jpg/330px-Angelina_Jolie-643531_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_(cropped).jpg",
+  "credit": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q140": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/PZ_lion_pride.jpg/330px-PZ_lion_pride.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PZ_lion_pride.jpg",
+  "credit": "GinaFranchi",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q142": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg/330px-Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_from_the_Arc_de_Triomphe,_17_October_2019.jpg",
+  "credit": "Pierre Blaché from Paris, France",
+  "license": "CC0",
+  "kind": "photo"
+ },
+ "Q1422": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/330px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+  "credit": "Interbrand – Global Brand Consultancy / Juventus Football Club SpA",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q1426": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Federer_WM16_%2837%29_%2828136155830%29.jpg/330px-Federer_WM16_%2837%29_%2828136155830%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Federer_WM16_(37)_(28136155830).jpg",
+  "credit": "si.robi",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q142794": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/330px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+  "credit": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q145": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/330px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+  "credit": "Colin",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q148": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Badaling_China_Great-Wall-of-China-01.jpg/330px-Badaling_China_Great-Wall-of-China-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+  "credit": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q1490": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Skyscrapers_of_Shinjuku_2009_January_%28revised%29.jpg/330px-Skyscrapers_of_Shinjuku_2009_January_%28revised%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg",
+  "credit": "Morio",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q1492": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aerial_view_of_La_Sagrada_Familia%2C_Barcelona%2C_Spain_%2851227006134%29.jpg/330px-Aerial_view_of_La_Sagrada_Familia%2C_Barcelona%2C_Spain_%2851227006134%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_La_Sagrada_Familia,_Barcelona,_Spain_(51227006134).jpg",
+  "credit": "dronepicr",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q15180": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/330px-Flag_of_the_Soviet_Union.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union.svg",
+  "credit": "СССР",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q15228": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/El_Se%C3%B1or_de_los_Anillos_lectura.jpg/330px-El_Se%C3%B1or_de_los_Anillos_lectura.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Se%C3%B1or_de_los_Anillos_lectura.jpg",
+  "credit": "Zanastardust",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q1524": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Akropolis_2015.jpg/330px-Akropolis_2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akropolis_2015.jpg",
+  "credit": "Thomas Wolf , www.foto-tw.de",
+  "license": "CC BY-SA 3.0 de",
+  "kind": "photo"
+ },
+ "Q155": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/330px-Cidade_Maravilhosa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+  "credit": "Rafael Rabello de Barros",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q15862": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Queen_logo.svg/330px-Queen_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Queen_logo.svg",
+  "credit": "Original Queen Crest design by Freddie Mercury .",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q15869": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Freddie_Mercury_at_Sheraton_Hotel_Buenos_Aires.jpg/330px-Freddie_Mercury_at_Sheraton_Hotel_Buenos_Aires.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_at_Sheraton_Hotel_Buenos_Aires.jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q159": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kremlin_Moscow.jpg/330px-Kremlin_Moscow.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+  "credit": "Pavel Kazachkov",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q16": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Canada_-_Location_Map_%282013%29_-_CAN_-_UNOCHA.svg/330px-Canada_-_Location_Map_%282013%29_-_CAN_-_UNOCHA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Canada_-_Location_Map_(2013)_-_CAN_-_UNOCHA.svg",
+  "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q160730": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Medusa_by_Carvaggio.jpg/330px-Medusa_by_Carvaggio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Medusa_by_Carvaggio.jpg",
+  "credit": "Caravaggio",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q1615": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/330px-Neil_Armstrong_pose.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q161885": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/330px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Great_Britain_(1707%E2%80%931800).svg",
+  "credit": "Hoshie",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q162797": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pegasus_-_Johann_Bayer.jpg/330px-Pegasus_-_Johann_Bayer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pegasus_-_Johann_Bayer.jpg",
+  "credit": "Johann Bayer",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q165219": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/330px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+  "credit": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q167726": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Jurassic_Park_wordmark.svg/330px-Jurassic_Park_wordmark.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Jurassic_Park_wordmark.svg",
+  "credit": "Universal City Studios LLC and Amblin Entertainment, Inc.",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q169898": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/GESTIONE_SPORTIVA_FERRARI_%2836309430764%29.jpg/330px-GESTIONE_SPORTIVA_FERRARI_%2836309430764%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GESTIONE_SPORTIVA_FERRARI_(36309430764).jpg",
+  "credit": "nimame",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q17": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Satellite_image_of_Japan_in_May_2003.jpg/330px-Satellite_image_of_Japan_in_May_2003.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Japan_in_May_2003.jpg",
+  "credit": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q170583": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/PrideAndPrejudiceTitlePage.jpg/330px-PrideAndPrejudiceTitlePage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PrideAndPrejudiceTitlePage.jpg",
+  "credit": "Jane Austen (1775-1817)",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q1726": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stadtbild_M%C3%BCnchen.jpg/330px-Stadtbild_M%C3%BCnchen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stadtbild_M%C3%BCnchen.jpg",
+  "credit": "Thomas Wolf , www.foto-tw.de",
+  "license": "CC BY-SA 3.0 de",
+  "kind": "photo"
+ },
+ "Q173643": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/330px-The_Beatles_Abbey_Road_album_cover.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Beatles_Abbey_Road_album_cover.jpg",
+  "credit": "John Kosh / Iain Macmillan",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q1741": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg/330px-Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg",
+  "credit": "Andrzej Otrębski",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q1744": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg/330px-MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
+  "credit": "Raph_PH",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q1747689": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/330px-Colosseo_2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+  "credit": "FeaturedPics",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q175036": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mural_del_%22Guernica%22_de_Picasso.jpg/330px-Mural_del_%22Guernica%22_de_Picasso.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mural_del_%22Guernica%22_de_Picasso.jpg",
+  "credit": "Jules Verne Times Two",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q17515": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Argentina_celebrando_copa_%28cropped%29.jpg/330px-Argentina_celebrando_copa_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q1754": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Stockholm_gamlastan_etc.jpg/330px-Stockholm_gamlastan_etc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stockholm_gamlastan_etc.jpg",
+  "credit": "JZ",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q177": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eq_it-na_pizza-margherita_sep2005_sml.jpg/330px-Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+  "credit": "Valerio Capello at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q17714": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Relative_time_%282886233692%29_%28Stephen_Hawking_cropped%29.jpg/330px-Relative_time_%282886233692%29_%28Stephen_Hawking_cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Relative_time_(2886233692)_(Stephen_Hawking_cropped).jpg",
+  "credit": "Tanya Hart",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q179876": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/330px-Flag_of_England.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_England.svg",
+  "credit": "Original: traditional Vector: Nicholas Shanks",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q18125": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Manchester_from_the_Sky%2C_2008.jpg/330px-Manchester_from_the_Sky%2C_2008.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchester_from_the_Sky,_2008.jpg",
+  "credit": "Daniel Nisbet from Manchester, United Kingdom",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q18233": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/ABBA_logo.svg/330px-ABBA_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:ABBA_logo.svg",
+  "credit": "by GeMet",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q183": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Aerial_view_of_Berlin_%2832881394137%29.jpg/330px-Aerial_view_of_Berlin_%2832881394137%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Berlin_(32881394137).jpg",
+  "credit": "dronepicr",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q1835": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg/330px-Zinedine_Zidane_by_Tasnim_03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+  "credit": "Hadi Abyar",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q186447": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/JWST_spacecraft_model_2.png/330px-JWST_spacecraft_model_2.png",
+  "page": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_2.png",
+  "credit": "NASA",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q18656": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg/330px-Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Tottenham_Hotspur,_12_March_2022_(05).jpg",
+  "credit": "Ardfern",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q186587": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%C3%87anakkale_kolaj.jpg/330px-%C3%87anakkale_kolaj.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%87anakkale_kolaj.jpg",
+  "credit": "1- Nedim Ardoğa 2- Edal Anton Lefterov 3- Panoramio upload bot 4- Julian Nyča 5- Selçuk Bağrışen 6-…",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q188740": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Museum_of_Modern_Art_logo.svg/330px-Museum_of_Modern_Art_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Modern_Art_logo.svg",
+  "credit": "Museum of Modern Art Matthew Carter",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q19020": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Red_carpet_Academy_Awards_2009.jpg/330px-Red_carpet_Academy_Awards_2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_carpet_Academy_Awards_2009.jpg",
+  "credit": "Greg in Hollywood (Greg Hernandez)",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q190804": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Logo_Rijksmuseum.svg/330px-Logo_Rijksmuseum.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Logo_Rijksmuseum.svg",
+  "credit": "Original: Irma Boom (designer) & Paul van der Laan (lettering) Vector: ReneeWrites",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q192724": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Iron_Man_-_2008_movie_logo.svg/330px-Iron_Man_-_2008_movie_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Iron_Man_-_2008_movie_logo.svg",
+  "credit": "Versedi",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q193": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/8423_20181_1saturn2016.jpg/330px-8423_20181_1saturn2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:8423_20181_1saturn2016.jpg",
+  "credit": "Credit: NASA/JPL-Caltech/SSI",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q19317": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg",
+  "credit": "Djuradj Vujcic",
+  "license": "CC BY 2.0",
+  "kind": "logo"
+ },
+ "Q193701": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/SpaceX_logo_black.svg/330px-SpaceX_logo_black.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+  "credit": "SpaceX",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q195": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg/330px-Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg",
+  "credit": "formulatehealth",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q19675": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Cour_Napol%C3%A9on_at_night_-_Louvre.jpg/330px-Cour_Napol%C3%A9on_at_night_-_Louvre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cour_Napol%C3%A9on_at_night_-_Louvre.jpg",
+  "credit": "Benh LIEU SONG",
+  "license": "CC BY 2.5",
+  "kind": "photo"
+ },
+ "Q1968": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Opening_lap_of_the_2025_Canadian_Grand_Prix_%28cropped%29.jpg/330px-Opening_lap_of_the_2025_Canadian_Grand_Prix_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Opening_lap_of_the_2025_Canadian_Grand_Prix_(cropped).jpg",
+  "credit": "Bassfish22",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q19837": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Steve_Jobs_with_red_shawl_edit.jpg/330px-Steve_Jobs_with_red_shawl_edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_with_red_shawl_edit.jpg",
+  "credit": "File:ProjectRED Grouppicture.jpg : Steve Jurvetson from Menlo Park, USA",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q2": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Meteosat-12-fci-march-equinox-2025-noon.jpg/330px-Meteosat-12-fci-march-equinox-2025-noon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg",
+  "credit": "EUMETSAT",
+  "license": "Attribution",
+  "kind": "photo"
+ },
+ "Q20718": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Samsung_wordmark.svg/330px-Samsung_wordmark.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+  "credit": "Samsung",
+  "license": "Public domain",
+  "kind": "logo"
+ },
  "Q208460": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1984_first_edition_cover.jpg",
   "credit": "Michael Kennard",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q21": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/England_satellite_image.png/330px-England_satellite_image.png",
+  "page": "https://commons.wikimedia.org/wiki/File:England_satellite_image.png",
+  "credit": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q21621995": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/330px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+  "credit": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q217020": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Thor_2011_png_logo.png/330px-Thor_2011_png_logo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Thor_2011_png_logo.png",
+  "credit": "Marvel Studios",
+  "license": "CC BY-SA 4.0",
+  "kind": "logo"
+ },
+ "Q220": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rome_Skyline_%288012016319%29.jpg/330px-Rome_Skyline_%288012016319%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_Skyline_(8012016319).jpg",
+  "credit": "Bert Kaufmann from Roermond, Netherlands",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q2252": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Buzz_Aldrin.jpg/330px-Buzz_Aldrin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin.jpg",
+  "credit": "NASA",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -13,6 +720,692 @@
   "license": "CC BY-SA 2.0",
   "kind": "photo"
  },
+ "Q2277": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Inscription_Theatre_Leptis_Magna_Libya.JPG/330px-Inscription_Theatre_Leptis_Magna_Libya.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Inscription_Theatre_Leptis_Magna_Libya.JPG",
+  "credit": "Papageizichta",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q2283": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Microsoft_logo_%282012%29.svg/330px-Microsoft_logo_%282012%29.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg",
+  "credit": "Microsoft Corporation — Jason Wells",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q23": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/330px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+  "credit": "Gilbert Stuart",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q23054": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/330px-Lspn_comet_halley.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg",
+  "credit": "NASA/W. Liller",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q23215": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/330px-Adele_2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg",
+  "credit": "Marc E.",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q23548": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/330px-NASA_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:NASA_logo.svg",
+  "credit": "National Aeronautics and Space Administration",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q23572": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Game_of_Thrones_2011_logo.svg/330px-Game_of_Thrones_2011_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Game_of_Thrones_2011_logo.svg",
+  "credit": "Uploaded to Commons by Xeworlebi , self created",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q237": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/0_Basilique_Saint-Pierre_-_Rome_%281%29.JPG/330px-0_Basilique_Saint-Pierre_-_Rome_%281%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Basilique_Saint-Pierre_-_Rome_(1).JPG",
+  "credit": "Jean-Pol GRANDMONT",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q243": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/330px-Tour_Eiffel_Wikimedia_Commons.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+  "credit": "Benh LIEU SONG",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q24826": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Royal_Liver_Building_above_Dale_Street_-_Liverpool_-_2005-06-27.jpg/330px-Royal_Liver_Building_above_Dale_Street_-_Liverpool_-_2005-06-27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Liver_Building_above_Dale_Street_-_Liverpool_-_2005-06-27.jpg",
+  "credit": "No machine-readable author provided. Tagishsimon assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q24871": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Avatar_Flight_of_Passage_%2833825582954%29.jpg/330px-Avatar_Flight_of_Passage_%2833825582954%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avatar_Flight_of_Passage_(33825582954).jpg",
+  "credit": "Theme Park Tourist",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q2513": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hubble_2009_close-up.jpg/330px-Hubble_2009_close-up.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up.jpg",
+  "credit": "NASA",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q25188": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/InceptionCast2July10.jpg/330px-InceptionCast2July10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:InceptionCast2July10.jpg",
+  "credit": "Craig Grobler at http://www.theestablishingshot.com/",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q25191": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Christopher_Nolan_August_2026.jpg/330px-Christopher_Nolan_August_2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christopher_Nolan_August_2026.jpg",
+  "credit": "Republic of Korea",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q25271": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/330px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
+  "credit": "NASA",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q254": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/330px-Wolfgang-amadeus-mozart_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg",
+  "credit": "Barbara Krafft",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q255": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/330px-Beethoven.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+  "credit": "Joseph Karl Stieler",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q2562640": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Bullwhip_and_IJ_hat.jpg/330px-Bullwhip_and_IJ_hat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bullwhip_and_IJ_hat.jpg",
+  "credit": "Gary Stewart Gary2880",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q258": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/South_Africa_-_Location_Map_%282013%29_-_ZAF_-_UNOCHA.svg/330px-South_Africa_-_Location_Map_%282013%29_-_ZAF_-_UNOCHA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:South_Africa_-_Location_Map_(2013)_-_ZAF_-_UNOCHA.svg",
+  "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q2599": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Paul_McCartney_in_October_2018.jpg/330px-Paul_McCartney_in_October_2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_in_October_2018.jpg",
+  "credit": "Raph_PH",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q265852": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tim_Cook_in_New_York_City_-_2026_%28cropped%29.jpg/330px-Tim_Cook_in_New_York_City_-_2026_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tim_Cook_in_New_York_City_-_2026_(cropped).jpg",
+  "credit": "Dati Bendo / European Union",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q26876": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/330px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+  "credit": "iHeartRadioCA",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q27586": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ferrari_wordmark.svg/330px-Ferrari_wordmark.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
+  "credit": "Ferrari",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q2766": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_17_Pro_Vector.svg/330px-IPhone_17_Pro_Vector.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_Vector.svg",
+  "credit": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q2807": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Madrid_%2838624991251%29.jpg/330px-Madrid_%2838624991251%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Madrid_(38624991251).jpg",
+  "credit": "Dmitry Dzhus from London",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q2813": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/330px-Coca-Cola_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg",
+  "credit": "The Coca-Cola Company",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q2831": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/330px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
+  "credit": "Matthew Rolston; Distributed by Epic Records",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q29": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Spain_-_Location_Map_%282013%29_-_ESP_-_UNOCHA.svg/330px-Spain_-_Location_Map_%282013%29_-_ESP_-_UNOCHA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Spain_-_Location_Map_(2013)_-_ESP_-_UNOCHA.svg",
+  "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q30": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/330px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+  "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q303": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Elvis_Presley_Publicity_Photo_for_The_Trouble_with_Girls_1968.jpg/330px-Elvis_Presley_Publicity_Photo_for_The_Trouble_with_Girls_1968.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo_for_The_Trouble_with_Girls_1968.jpg",
+  "credit": "MGM",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q307": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Galileo.arp.300pix.jpg/330px-Galileo.arp.300pix.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Galileo.arp.300pix.jpg",
+  "credit": "Justus Sustermans",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q308": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/330px-Mercury_in_color_-_Prockter07_centered.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+  "credit": "NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington . E…",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q312": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/330px-Apple_logo_black.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+  "credit": "Original: Rob Janoff",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q312556": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_%2839074799225%29_%28cropped%29.jpg/330px-Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_%2839074799225%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_(39074799225)_(cropped).jpg",
+  "credit": "Seattle City Council from Seattle",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q313": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg/330px-PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+  "credit": "NASA/JPL-Caltech",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q317521": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg/330px-Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(54816836217)_(cropped_2)_(b).jpg",
+  "credit": "Gage Skidmore",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q319": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/330px-Jupiter_OPAL_2024.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+  "credit": "NASA/STSCI (S.T.A.R.S)",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q321": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Artist%E2%80%99s_impression_of_the_Milky_Way.jpg/330px-Artist%E2%80%99s_impression_of_the_Milky_Way.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_Milky_Way.jpg",
+  "credit": "NASA/JPL-Caltech/ESO/R. Hurt",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q332": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/330px-Neptune_Voyager2_color_calibrated.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+  "credit": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+  "license": "CC0",
+  "kind": "photo"
+ },
+ "Q3335": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/George_Orwell%2C_c._1940_%2841928180381%29.jpg/330px-George_Orwell%2C_c._1940_%2841928180381%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Orwell,_c._1940_(41928180381).jpg",
+  "credit": "Cassowary Colorizations",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q33602": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/330px-Grosser_Panda.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+  "credit": "J. Patrick Fischer",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q339": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/330px-Pluto_in_True_Color_-_High-Res.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+  "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q34": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sweden_-_Location_Map_%282013%29_-_SWE_-_UNOCHA.svg/330px-Sweden_-_Location_Map_%282013%29_-_SWE_-_UNOCHA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweden_-_Location_Map_(2013)_-_SWE_-_UNOCHA.svg",
+  "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q34006": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Hollywood_sign_hill_view.jpg/330px-Hollywood_sign_hill_view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_hill_view.jpg",
+  "credit": "Caleb George ( https://unsplash.com/seemoris )",
+  "license": "CC0",
+  "kind": "photo"
+ },
+ "Q34201": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jupiter_J1a.jpg/330px-Jupiter_J1a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jupiter_J1a.jpg",
+  "credit": "Jamain",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q34286": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Alexander_Graham_Bell_by_Harris_%26_Ewing.jpg/330px-Alexander_Graham_Bell_by_Harris_%26_Ewing.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_by_Harris_%26_Ewing.jpg",
+  "credit": "Harris & Ewing",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q34433": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/University_of_Oxford.svg/330px-University_of_Oxford.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:University_of_Oxford.svg",
+  "credit": "University of Oxford",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q34660": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/J._K._Rowling_2010.jpg/330px-J._K._Rowling_2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg",
+  "credit": "Daniel Ogren",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q35160": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Fragment_Odyssee_2245_2.jpg/330px-Fragment_Odyssee_2245_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fragment_Odyssee_2245_2.jpg",
+  "credit": "Zunkir",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q35332": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/330px-Brad_Pitt-69858.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+  "credit": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q355": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2023_Facebook_icon.svg/330px-2023_Facebook_icon.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Facebook_icon.svg",
+  "credit": "Facebook",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q35500": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Aphrodite8.jpg/330px-Aphrodite8.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aphrodite8.jpg",
+  "credit": "Ricardo André Frantz ( User:Tetraktys )",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q35610": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png/330px-Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png",
+  "credit": "Walter Benington",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q35794": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/University_of_Cambridge_logo.png/330px-University_of_Cambridge_logo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:University_of_Cambridge_logo.png",
+  "credit": "Dm980cam",
+  "license": "CC BY-SA 4.0",
+  "kind": "logo"
+ },
+ "Q36": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Warsaw_Old_Town_Market_Square_10.JPG/330px-Warsaw_Old_Town_Market_Square_10.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town_Market_Square_10.JPG",
+  "credit": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "kind": "photo"
+ },
+ "Q361": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/WWImontage.jpg/330px-WWImontage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WWImontage.jpg",
+  "credit": "User:Hohum",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q36107": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Muhammad_Ali%2C_gtfy.00140.jpg/330px-Muhammad_Ali%2C_gtfy.00140.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali,_gtfy.00140.jpg",
+  "credit": "Bernard Gotfryd",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q36153": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/330px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+  "credit": "Raph_PH",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q36159": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/330px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
+  "credit": "Erik Drost",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q362": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Infobox_collage_for_WWII.PNG/330px-Infobox_collage_for_WWII.PNG",
+  "page": "https://commons.wikimedia.org/wiki/File:Infobox_collage_for_WWII.PNG",
+  "credit": "User:Staberinde",
+  "license": "CC BY-SA 3.0 de",
+  "kind": "photo"
+ },
+ "Q36215": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mark_Zuckerberg_%282025%29_%28cropped%29.jpg/330px-Mark_Zuckerberg_%282025%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped).jpg",
+  "credit": "Jeff Sainlar; Social Producer and Editor, Meta",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q36322": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/330px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+  "credit": "Cassandra Austen",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q367466": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Marvel_Studios_2016_logo.svg/330px-Marvel_Studios_2016_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Marvel_Studios_2016_logo.svg",
+  "credit": "Marvel",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q37064": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Synthetic_Production_of_Penicillin_TR1468.jpg/330px-Synthetic_Production_of_Penicillin_TR1468.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg",
+  "credit": "Official photographer",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q37122": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bust_Athena_Velletri_Glyptothek_Munich_213.jpg/330px-Bust_Athena_Velletri_Glyptothek_Munich_213.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bust_Athena_Velletri_Glyptothek_Munich_213.jpg",
+  "credit": "Unknown (Greek original by Kresilas)",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q37340": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Apollo_of_the_Belvedere.jpg/330px-Apollo_of_the_Belvedere.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apollo_of_the_Belvedere.jpg",
+  "credit": "Livioandronico2013",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q38": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Satellite_image_of_Italy_in_March_2003.jpg/330px-Satellite_image_of_Italy_in_March_2003.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Italy_in_March_2003.jpg",
+  "credit": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q38012": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hera_Campana_Louvre_Ma2283.jpg/330px-Hera_Campana_Louvre_Ma2283.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hera_Campana_Louvre_Ma2283.jpg",
+  "credit": "Marie-Lan Nguyen",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q38076": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/McDonald%27s_with_slogan_2020.svg/330px-McDonald%27s_with_slogan_2020.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_with_slogan_2020.svg",
+  "credit": "ProTheGoodGuy",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q38111": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Leonardo_DiCaprio_-_BFI_Southbank_3_%28crop%29.jpg/330px-Leonardo_DiCaprio_-_BFI_Southbank_3_%28crop%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_-_BFI_Southbank_3_(crop).jpg",
+  "credit": "Raph_PH",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q38222": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/George_Lucas_2024.jpg/330px-George_Lucas_2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Lucas_2024.jpg",
+  "credit": "Kevin Payravi",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q3884": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Amazon_2024.svg/330px-Amazon_2024.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+  "credit": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q39": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/330px-Flag_of_Switzerland.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg",
+  "credit": "Original: Unknown Vector: User:Marc Mongenet Credits: User:-xfi- User:Zscout370",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q3954": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Neptune%2C_1er_si%C3%A8cle_apr%C3%A8s_J.-C.jpg/330px-Neptune%2C_1er_si%C3%A8cle_apr%C3%A8s_J.-C.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neptune,_1er_si%C3%A8cle_apr%C3%A8s_J.-C.jpg",
+  "credit": "Riad Salih",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q40": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Austria_-_Location_Map_%282019%29_-_AUT_-_UNOCHA.svg/330px-Austria_-_Location_Map_%282019%29_-_AUT_-_UNOCHA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Austria_-_Location_Map_(2019)_-_AUT_-_UNOCHA.svg",
+  "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q405": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/330px-FullMoon2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+  "credit": "Gregory H. Revera",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q408": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Australia_satellite_plane.jpg/330px-Australia_satellite_plane.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Australia_satellite_plane.jpg",
+  "credit": "Reto Stöckl / NASA Goddard Space Flight Center",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q409": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bob_Marley_%281976%29.jpg/330px-Bob_Marley_%281976%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_(1976).jpg",
+  "credit": "Dennis Morris; Distributed by Island Records",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q40901": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%CE%9F_%CE%86%CF%81%CE%B7%CF%82_%28Borghese-%CE%9B%CE%BF%CF%8D%CE%B2%CF%81%CE%BF%CF%85%29.jpg/330px-%CE%9F_%CE%86%CF%81%CE%B7%CF%82_%28Borghese-%CE%9B%CE%BF%CF%8D%CE%B2%CF%81%CE%BF%CF%85%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%CE%9F_%CE%86%CF%81%CE%B7%CF%82_(Borghese-%CE%9B%CE%BF%CF%8D%CE%B2%CF%81%CE%BF%CF%85).jpg",
+  "credit": "Wikipedia Commons",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q41": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Acropolis_and_Mount_Hymettus_from_Philopappos_Hill_on_July_18%2C_2019.jpg/330px-The_Acropolis_and_Mount_Hymettus_from_Philopappos_Hill_on_July_18%2C_2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Acropolis_and_Mount_Hymettus_from_Philopappos_Hill_on_July_18,_2019.jpg",
+  "credit": "George E. Koronaios",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q41127": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Poseidon_sculpture_Copenhagen_2005.jpg/330px-Poseidon_sculpture_Copenhagen_2005.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Poseidon_sculpture_Copenhagen_2005.jpg",
+  "credit": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q41254": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2003_Technical_Grammy_award.jpg/330px-2003_Technical_Grammy_award.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2003_Technical_Grammy_award.jpg",
+  "credit": "\"Member of a zZounds, but they are not sure about who took it\" (Mason Souza - Copy Editor from ther…",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q414": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/330px-Flag_of_Argentina.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+  "credit": "Manuel Belgrano",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q41410": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Detail_of_Pluto-Serapis%2C_Statue_group_of_Persephone_%28as_Isis%29_and_Pluto_%28as_Serapis%29%2C_from_the_Sanctuary_of_the_Egyptian_Gods_at_Gortyna%2C_mid-2nd_century_AD%2C_Heraklion_Archaeological_Museum_%2830305313721%29.jpg/330px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Detail_of_Pluto-Serapis,_Statue_group_of_Persephone_(as_Isis)_and_Pluto_(as_Serapis),_from_the_Sanctuary_of_the_Egyptian_Gods_at_Gortyna,_mid-2nd_century_AD,_Heraklion_Archaeological_Museum_(30305313721).jpg",
+  "credit": "Carole Raddato from Frankfurt, Germany",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q41421": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Michael_Jordan_in_2014.jpg/330px-Michael_Jordan_in_2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg",
+  "credit": "DOD photo by D. Myles Cullen",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q41484": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hermes_Logios_Altemps_Inv8624_n2bb.jpg/330px-Hermes_Logios_Altemps_Inv8624_n2bb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermes_Logios_Altemps_Inv8624_n2bb.jpg",
+  "credit": "Phidias (?)",
+  "license": "CC BY 2.5",
+  "kind": "photo"
+ },
+ "Q41506": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Stanford_wordmark_%282012%29.svg/330px-Stanford_wordmark_%282012%29.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Stanford_wordmark_(2012).svg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q41520": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Wimbledon_Court_1.jpg/330px-Wimbledon_Court_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wimbledon_Court_1.jpg",
+  "credit": "Matt Morelli from Bedford, United Kingdom",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q41567": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Hamlet_Q2_TP_1604.jpg/330px-Hamlet_Q2_TP_1604.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamlet_Q2_TP_1604.jpg",
+  "credit": "William Shakespeare",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q41746": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Achilles_by_Lycomedes_Louvre_Ma2120.jpg/330px-Achilles_by_Lycomedes_Louvre_Ma2120.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Achilles_by_Lycomedes_Louvre_Ma2120.jpg",
+  "credit": "Jastrow (2007)",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q42262": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/European_Space_Agency_logo.svg/330px-European_Space_Agency_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:European_Space_Agency_logo.svg",
+  "credit": "European Space Agency",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q42574": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/James_Cameron_at_53rd_Saturn_Awards_2026-01_%28cropped%29.jpg/330px-James_Cameron_at_53rd_Saturn_Awards_2026-01_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Cameron_at_53rd_Saturn_Awards_2026-01_(cropped).jpg",
+  "credit": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q42937": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg/330px-Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg",
+  "credit": "Giovanni Domenico Tiepolo",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q42944": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/CERN_logo_badge.svg/330px-CERN_logo_badge.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:CERN_logo_badge.svg",
+  "credit": "European Organization for Nuclear Research Organisation européenne pour la recherche nucléaire",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q42952": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Thor_%28Walhall%29.png/330px-Thor_%28Walhall%29.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Thor_(Walhall).png",
+  "credit": "Johannes Gehrts (1855–1921)",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q43514": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/World_line.svg/330px-World_line.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:World_line.svg",
+  "credit": "SVG version: K. Aainsqatsi at en.wikipedia Original PNG version: Stib at en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q43610": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/NKS_1867_4to%2C_97v%2C_Odin_on_Sleipnir.jpg/330px-NKS_1867_4to%2C_97v%2C_Odin_on_Sleipnir.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NKS_1867_4to,_97v,_Odin_on_Sleipnir.jpg",
+  "credit": "Ólafur Brynjúlfsson [2]",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q43653": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Apollo_11_Crew.jpg/330px-Apollo_11_Crew.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg",
+  "credit": "NASA",
+  "license": "Public domain",
+  "kind": "photo"
+ },
  "Q44320": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Thrillerlog.png",
   "page": "https://commons.wikimedia.org/wiki/File:Thrillerlog.png",
@@ -20,10 +1413,745 @@
   "license": "CC BY-SA 4.0",
   "kind": "logo"
  },
+ "Q44578": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Titanic.png/330px-Titanic.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Titanic.png",
+  "credit": "20th Century Fox",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q45": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Carte_du_Portugal.png/330px-Carte_du_Portugal.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carte_du_Portugal.png",
+  "credit": "CIA",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q45178": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sydney_Opera_House_Sails.jpg/330px-Sydney_Opera_House_Sails.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+  "credit": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q45585": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/330px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+  "credit": "Vincent van Gogh",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q45772": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Christian_Bale-7837.jpg/330px-Christian_Bale-7837.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg",
+  "credit": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q462": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Star_Wars_characters_at_Madame_Tussaud.jpg/330px-Star_Wars_characters_at_Madame_Tussaud.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Star_Wars_characters_at_Madame_Tussaud.jpg",
+  "credit": "Mirko Toller",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q46383": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Various_sushi%2C_beautiful_October_night_at_midnight.jpg/330px-Various_sushi%2C_beautiful_October_night_at_midnight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Various_sushi,_beautiful_October_night_at_midnight.jpg",
+  "credit": "Yumi Kimura",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q4649": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/0_Jupiter_-_Louvre_MR_254_-_Louvre-Lens_%282%29.JPG/330px-0_Jupiter_-_Louvre_MR_254_-_Louvre-Lens_%282%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Jupiter_-_Louvre_MR_254_-_Louvre-Lens_(2).JPG",
+  "credit": "Jean-Pol GRANDMONT",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q46491": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Standing_Osiris.svg/330px-Standing_Osiris.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Standing_Osiris.svg",
+  "credit": "Jeff Dahl",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q4653": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Statue_of_Sherlock_Holmes_in_Edinburgh.jpg/330px-Statue_of_Sherlock_Holmes_in_Edinburgh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Sherlock_Holmes_in_Edinburgh.jpg",
+  "credit": "Siddharth Krish. The original uploader was Siddharthkrish at English Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q47231": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%28Venice%29_Ancient_Roman_statues_in_the_Museo_archeologico_nazionale_-_Ulysses.jpg/330px-%28Venice%29_Ancient_Roman_statues_in_the_Museo_archeologico_nazionale_-_Ulysses.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Ancient_Roman_statues_in_the_Museo_archeologico_nazionale_-_Ulysses.jpg",
+  "credit": "Didier Descouens",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q47447": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ed_Sheeran-6886_%28cropped%29.jpg/330px-Ed_Sheeran-6886_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran-6886_(cropped).jpg",
+  "credit": "Harald Krichel",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q47534": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Anubis_standing.svg/330px-Anubis_standing.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Anubis_standing.svg",
+  "credit": "Jeff Dahl",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q47616": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Gluehlampe_01_KMJ.jpg/330px-Gluehlampe_01_KMJ.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ.jpg",
+  "credit": "KMJ",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q47652": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Venus_Arles.jpg/330px-Venus_Arles.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Venus_Arles.jpg",
+  "credit": "Eric Gaba ( User:Sting ), July 2005.",
+  "license": "CC BY-SA 2.5",
+  "kind": "photo"
+ },
+ "Q478214": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Motors.svg/330px-Tesla_Motors.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+  "credit": "Tesla",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q483020": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/600px_Blu_scuro_con_fascia_verticale_bianco_rossa.png/330px-600px_Blu_scuro_con_fascia_verticale_bianco_rossa.png",
+  "page": "https://commons.wikimedia.org/wiki/File:600px_Blu_scuro_con_fascia_verticale_bianco_rossa.png",
+  "credit": "Kanchelskis",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q4934": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Larry_Page_in_the_European_Parliament%2C_17.06.2009.jpg/330px-Larry_Page_in_the_European_Parliament%2C_17.06.2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Larry_Page_in_the_European_Parliament,_17.06.2009.jpg",
+  "credit": "Marcin Mycielski, European Parliament ( Stansfield )",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q5070208": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Kangaroo_and_joey03.jpg/330px-Kangaroo_and_joey03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kangaroo_and_joey03.jpg",
+  "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L",
+  "license": "GFDL 1.2",
+  "kind": "photo"
+ },
+ "Q5083": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Seattle_aerial_2%2C_May_2023.png/330px-Seattle_aerial_2%2C_May_2023.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Seattle_aerial_2,_May_2023.png",
+  "credit": "Spicypepper999",
+  "license": "CC0",
+  "kind": "photo"
+ },
+ "Q513": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg/330px-Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+  "credit": "Mount_Everest_as_seen_from_Drukair2.jpg : shrimpo1967 derivative work: Papa Lima Whiskey 2 ( talk )",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q517": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/330px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+  "credit": "Jacques-Louis David",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q525": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/330px-The_Sun_in_white_light.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
+  "credit": "Matúš Motlo",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q5284": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg/330px-Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_(cropped).jpg",
+  "credit": "Bogdan Hoyaux / European Union",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q5389": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Olympic_flag.svg/330px-Olympic_flag.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Olympic_flag.svg",
+  "credit": "Original author: Pierre de Coubertin (1863-1937)",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q54314": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Hemsworth_-_Crime_101.jpg/330px-Chris_Hemsworth_-_Crime_101.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+  "credit": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q55": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/330px-Flag_of_the_Netherlands.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg",
+  "credit": "Zscout370",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q5577": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/330px-Salvador_Dal%C3%AD_1939.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg",
+  "credit": "Van Vechten, Carl, 1880-1964.",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q5582": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Self-portrait_-_Vincent_van_Gogh.jpg/330px-Self-portrait_-_Vincent_van_Gogh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Self-portrait_-_Vincent_van_Gogh.jpg",
+  "credit": "Vincent van Gogh",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q5592": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg/330px-Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg",
+  "credit": "Attributed to Daniele da Volterra",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q5593": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Modigliani%2C_Picasso_and_Andr%C3%A9_Salmon.jpg/330px-Modigliani%2C_Picasso_and_Andr%C3%A9_Salmon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Modigliani,_Picasso_and_Andr%C3%A9_Salmon.jpg",
+  "credit": "Jean Cocteau",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q5686": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dickens_Gurney_head.jpg/330px-Dickens_Gurney_head.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg",
+  "credit": "Jeremiah Gurney",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q60": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_%28cropped%29.jpg/330px-NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg",
+  "credit": "Fred Hsu on en.wikipedia",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q6014034": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sony_logo.svg/330px-Sony_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Sony_logo.svg",
+  "credit": "Yasuo Kuroki, Sony",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q6097": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tea_in_different_grade_of_fermentation.jpg/330px-Tea_in_different_grade_of_fermentation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tea_in_different_grade_of_fermentation.jpg",
+  "credit": "Haneburger",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q615": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/330px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+  "credit": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q635": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kleopatra-VII.-Altes-Museum-Berlin1.jpg/330px-Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+  "credit": "Louis le Grand",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q64": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cityscape_Berlin.jpg/330px-Cityscape_Berlin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cityscape_Berlin.jpg",
+  "credit": "Thomas Wolf , www.foto-tw.de",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q649": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
+  "credit": "U.S. Department of State",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q65": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Los_Angeles_with_Mount_Baldy.jpg/330px-Los_Angeles_with_Mount_Baldy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_with_Mount_Baldy.jpg",
+  "credit": "Alek Leckszas",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q6534": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/LouisXVIExecutionBig.jpg/330px-LouisXVIExecutionBig.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LouisXVIExecutionBig.jpg",
+  "credit": "Isidore Stanislas Helman / After Charles Monnet",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q668": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/India-locator-map-blank.svg/330px-India-locator-map-blank.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:India-locator-map-blank.svg",
+  "credit": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q6691": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Homer_bust%2C_Farnese_collection_%28Naples%29.jpg/330px-Homer_bust%2C_Farnese_collection_%28Naples%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Homer_bust,_Farnese_collection_(Naples).jpg",
+  "credit": "NikonZ7II",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q692": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Shakespeare.jpg/330px-Shakespeare.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg",
+  "credit": "Attributed to John Taylor",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q71": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Geneva_from_Mount_Sal%C3%A8ve.jpg/330px-Geneva_from_Mount_Sal%C3%A8ve.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Geneva_from_Mount_Sal%C3%A8ve.jpg",
+  "credit": "Yann ( talk )",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q7156": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/FCBarcelona_Camp_Nou_541DSC_0418_%2849954815131%29.jpg/330px-FCBarcelona_Camp_Nou_541DSC_0418_%2849954815131%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FCBarcelona_Camp_Nou_541DSC_0418_(49954815131).jpg",
+  "credit": "János Korom Dr. >17 Million views from Wien, Austria",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q7186": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Marie_Curie_%281900%29_%28cropped%29.jpg/330px-Marie_Curie_%281900%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_(1900)_(cropped).jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q7191": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Marie_Sk%C5%82odowska-Curie%27s_Nobel_Prize_in_Chemistry_1911.jpg/330px-Marie_Sk%C5%82odowska-Curie%27s_Nobel_Prize_in_Chemistry_1911.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marie_Sk%C5%82odowska-Curie%27s_Nobel_Prize_in_Chemistry_1911.jpg",
+  "credit": "Nobel Foundation, diploma by Sofia Gisberg [ 1 ]",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q720": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/YuanEmperorAlbumGenghisPortrait.jpg/330px-YuanEmperorAlbumGenghisPortrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q7245": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MarkTwain.LOC.jpg/330px-MarkTwain.LOC.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MarkTwain.LOC.jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q7251": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Alan_Turing_%281951%29_%28crop%29.jpg/330px-Alan_Turing_%281951%29_%28crop%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951)_(crop).jpg",
+  "credit": "Elliott & Fry",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q727": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Amsterdam_airphoto.jpg/330px-Amsterdam_airphoto.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_airphoto.jpg",
+  "credit": "Amsterdam Municipal Department for the Preservation and Restoration of Historic Buildings and Sites…",
+  "license": "Attribution",
+  "kind": "photo"
+ },
+ "Q7322": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_%281520%29.jpg/330px-Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_%281520%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_(1520).jpg",
+  "credit": "Ridolfo del Ghirlandaio",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q7327": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Yuri_Gagarin_portrait.png/330px-Yuri_Gagarin_portrait.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_portrait.png",
+  "credit": "В. Жихаренко / ТАСС Обработка: Roman Kubanskiy",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q7414": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/The_Walt_Disney_Company_Logo.svg/330px-The_Walt_Disney_Company_Logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Walt_Disney_Company_Logo.svg",
+  "credit": "Disney Enterprises, Inc.",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q74287": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Hobbit_-_title_page_of_first_American_print.jpg/330px-The_Hobbit_-_title_page_of_first_American_print.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Hobbit_-_title_page_of_first_American_print.jpg",
+  "credit": "Strebe at English Wikipedia",
+  "license": "Public domain",
+  "kind": "photo"
+ },
  "Q7430": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/DNA_animation.gif",
   "page": "https://commons.wikimedia.org/wiki/File:DNA_animation.gif",
   "credit": "brian0918",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q76": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/330px-President_Barack_Obama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+  "credit": "Official White House Photo by Pete Souza",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q762": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Francesco_Melzi_-_Portrait_of_Leonardo.png/330px-Francesco_Melzi_-_Portrait_of_Leonardo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png",
+  "credit": "Attributed to Francesco Melzi",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q766": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Satellite_image_of_Jamaica_in_November_2001.jpg/330px-Satellite_image_of_Jamaica_in_November_2001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Jamaica_in_November_2001.jpg",
+  "credit": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q79": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/330px-All_Gizah_Pyramids.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "credit": "Ricardo Liberato",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q79876": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Isis.svg/330px-Isis.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Isis.svg",
+  "credit": "Jeff Dahl",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q79961": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/330px-Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+  "credit": "Arne Müseler",
+  "license": "CC BY-SA 3.0 de",
+  "kind": "photo"
+ },
+ "Q8016": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/330px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+  "credit": "Flickr : Sir Winston Churchill",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q8023": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/330px-Nelson_Mandela_1994.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+  "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q8027": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_%28high_quality%29.jpg/330px-The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_%28high_quality%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_(high_quality).jpg",
+  "credit": "Associated Press",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q80344": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mt_Olympus_aerial_2.jpg/330px-Mt_Olympus_aerial_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mt_Olympus_aerial_2.jpg",
+  "credit": "kallerna",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q80702": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Cross_of_Burgundy.svg/330px-Flag_of_Cross_of_Burgundy.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cross_of_Burgundy.svg",
+  "credit": "Ningyou .",
+  "license": "Public domain",
+  "kind": "flag"
+ },
+ "Q8093": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Nintendo.svg/330px-Nintendo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nintendo.svg",
+  "credit": "Nintendo",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q81328": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harrison_Ford_-_Televerse_2025-03.jpg/330px-Harrison_Ford_-_Televerse_2025-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg",
+  "credit": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q8275": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/P._Oxy._221.jpg/330px-P._Oxy._221.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:P._Oxy._221.jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q83160": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Prometheus_Adam_Louvre_MR1745_edit_atoma.jpg/330px-Prometheus_Adam_Louvre_MR1745_edit_atoma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Prometheus_Adam_Louvre_MR1745_edit_atoma.jpg",
+  "credit": "No machine-readable author provided. Atoma assumed (based on copyright claims).",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q83186": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Romeo_and_juliet_brown.jpg/330px-Romeo_and_juliet_brown.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Romeo_and_juliet_brown.jpg",
+  "credit": "Ford Madox Brown",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q8337": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Harry_Potter_Book_and_Wand.jpg/330px-Harry_Potter_Book_and_Wand.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harry_Potter_Book_and_Wand.jpg",
+  "credit": "Suzelfe",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q837": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Satellite_image_of_Nepal_in_October_2002.jpg/330px-Satellite_image_of_Nepal_in_October_2002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Nepal_in_October_2002.jpg",
+  "credit": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q84": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+  "credit": "Ilya Grigorik",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q8409": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alexander_the_Great_mosaic_%28cropped%29.jpg/330px-Alexander_the_Great_mosaic_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic_(cropped).jpg",
+  "credit": "Unknown author Unknown author",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q844675": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/CAPPELLA_SISTINA_Ceiling.jpg/330px-CAPPELLA_SISTINA_Ceiling.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CAPPELLA_SISTINA_Ceiling.jpg",
+  "credit": "Michelangelo",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q8486": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/A_small_cup_of_coffee.JPG/330px-A_small_cup_of_coffee.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+  "credit": "Julius Schorzman",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q8678": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/330px-Cidade_Maravilhosa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+  "credit": "Rafael Rabello de Barros",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q8682": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg/330px-%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg",
+  "credit": "Concepcion AMAT ORTA…",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q8704": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Walt_Disney_1946.JPG/330px-Walt_Disney_1946.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946.JPG",
+  "credit": "Boy Scouts of America",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q8743": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/330px-Thomas_Edison2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+  "credit": "Louis Bachrach, Bachrach Studios , restored by Michel Vuijlsteke",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q884": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/South_Korea_-_Location_Map_%282013%29_-_KOR_-_UNOCHA.svg/330px-South_Korea_-_Location_Map_%282013%29_-_KOR_-_UNOCHA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:South_Korea_-_Location_Map_(2013)_-_KOR_-_UNOCHA.svg",
+  "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+  "license": "CC BY 3.0",
+  "kind": "photo"
+ },
+ "Q885836": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Blue_Origin_new_logo.svg/330px-Blue_Origin_new_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Origin_new_logo.svg",
+  "credit": "Blue Origin",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q886": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Simpsons_Statues_%28cropped%29.jpg/330px-Simpsons_Statues_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Simpsons_Statues_(cropped).jpg",
+  "credit": "NordhornerII",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q8877": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Steven_Spielberg_2025.jpg/330px-Steven_Spielberg_2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steven_Spielberg_2025.jpg",
+  "credit": "Raph_PH",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
+ "Q892": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg/330px-J._R._R._Tolkien%2C_ca._1925.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg",
+  "credit": "Unknown photo studio commissioned by Tolkien's students 1925/6 (private communication from Catherin…",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q90": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+  "credit": "Yann Caradec from Paris, France",
+  "license": "CC BY-SA 2.0",
+  "kind": "photo"
+ },
+ "Q9036": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tesla_circa_1890.jpeg/330px-Tesla_circa_1890.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+  "credit": "Napoleon Sarony",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q907311": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/330px-Netflix_2015_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg",
+  "credit": "TM/®Netflix Inc.",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q91": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/330px-Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+  "credit": "Alexander Gardner",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q9141": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg/330px-Taj_Mahal%2C_Agra%2C_India_edit3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg",
+  "credit": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk )",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q9188": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Empire_State_Building_%28aerial_view%29.jpg/330px-Empire_State_Building_%28aerial_view%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+  "credit": "Sam Valadi",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q9202": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Statue_of_Liberty_and_a_sightseeing_boat%2C_Liberty_Island%2C_New_York.jpg/330px-Statue_of_Liberty_and_a_sightseeing_boat%2C_Liberty_Island%2C_New_York.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_and_a_sightseeing_boat,_Liberty_Island,_New_York.jpg",
+  "credit": "Christian David",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo"
+ },
+ "Q92764": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sergey_Brin_DC_Summit_2026_%28cropped%29.jpg/330px-Sergey_Brin_DC_Summit_2026_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sergey_Brin_DC_Summit_2026_(cropped).jpg",
+  "credit": "The White House",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q935": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/GodfreyKneller-IsaacNewton-1689.jpg/330px-GodfreyKneller-IsaacNewton-1689.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+  "credit": "Godfrey Kneller",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q937": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/330px-Albert_Einstein_Head_cleaned.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+  "credit": "Oren Jack Turner",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q9439": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Queen_Victoria_by_Bassano.jpg/330px-Queen_Victoria_by_Bassano.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg",
+  "credit": "Alexander Bassano",
+  "license": "Public domain",
+  "kind": "photo"
+ },
+ "Q95": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_2026_logo.svg/330px-Google_2026_logo.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+  "credit": "Google LLC",
+  "license": "Public domain",
+  "kind": "logo"
+ },
+ "Q96": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ciudad.de.Mexico.City.Distrito.Federal.DF.Paseo.Reforma.Skyline.jpg/330px-Ciudad.de.Mexico.City.Distrito.Federal.DF.Paseo.Reforma.Skyline.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ciudad.de.Mexico.City.Distrito.Federal.DF.Paseo.Reforma.Skyline.jpg",
+  "credit": "Alejandro Islas Photograph AC",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q9616": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Stamford_Bridge_-_West_Stand.jpg/330px-Stamford_Bridge_-_West_Stand.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stamford_Bridge_-_West_Stand.jpg",
+  "credit": "Vespa125125CFC ( talk )",
+  "license": "CC BY-SA 3.0",
+  "kind": "photo"
+ },
+ "Q9617": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Arsenal_dressing_room_Emirates_Stadium_2024-04-26.jpg/330px-Arsenal_dressing_room_Emirates_Stadium_2024-04-26.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arsenal_dressing_room_Emirates_Stadium_2024-04-26.jpg",
+  "credit": "Matt Brown",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q9671": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Michael_Schumacher%2C_September_2005.jpg/330px-Michael_Schumacher%2C_September_2005.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
+  "credit": "Original: Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work: F1fans , FMSky",
+  "license": "CC BY 2.0",
+  "kind": "photo"
+ },
+ "Q9673": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/330px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg",
+  "credit": "Picture by Lauren Hurley / No 10 Downing Street",
+  "license": "OGL 3",
+  "kind": "photo"
+ },
+ "Q9682": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg/330px-Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
+  "credit": "Donald McKague",
   "license": "Public domain",
   "kind": "photo"
  }
