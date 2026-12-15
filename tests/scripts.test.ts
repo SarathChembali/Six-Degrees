@@ -105,6 +105,9 @@ describe('import: pictures', () => {
     const series = { property: 'P179', label: 'The Dark Knight Trilogy', file: 'Trilogy.jpg' };
     expect(pickRelatedPicture([director, series])).toEqual(series);
     expect(pickRelatedPicture([{ property: 'P31', label: 'film', file: 'Film.jpg' }])).toBeNull();
+    const registry = { property: 'P361', label: 'National Film Registry', file: 'NFR.svg' };
+    const basedOn = { property: 'P144', label: 'Batman', file: 'Batman.png' };
+    expect(pickRelatedPicture([registry, basedOn])).toEqual(basedOn);
   });
 
   it('prefers the latest edition of a contest over looser relations', () => {

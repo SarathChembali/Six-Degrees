@@ -129,17 +129,17 @@ export function commonsFileName(value: string): string {
  * e.g. "Eurovision Song Contest 2025".
  */
 export const RELATED_PICTURE_PROPERTIES = [
-  'P179',
+  'P179', // part of the series
   'edition',
-  'P361',
-  'P1027',
-  'P8345',
-  'P170',
-  'P57',
-  'P50',
-  'P86',
-  'P144',
-  'P279',
+  'P144', // based on (a film → its comic or novel)
+  'P1027', // conferred by
+  'P8345', // media franchise
+  'P170', // creator
+  'P57', // director
+  'P50', // author
+  'P86', // composer
+  'P361', // part of (often a catalogue, e.g. "National Film Registry")
+  'P279', // subclass of
 ] as const;
 
 export interface RelatedPicture {
