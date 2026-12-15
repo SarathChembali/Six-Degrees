@@ -106,4 +106,11 @@ describe('import: pictures', () => {
     expect(pickRelatedPicture([director, series])).toEqual(series);
     expect(pickRelatedPicture([{ property: 'P31', label: 'film', file: 'Film.jpg' }])).toBeNull();
   });
+
+  it('prefers the latest edition of a contest over looser relations', () => {
+    const older = { property: 'edition', label: 'Contest 2019', file: 'A.jpg', date: '2019-05-18T00:00:00Z' };
+    const latest = { property: 'edition', label: 'Contest 2025', file: 'B.jpg', date: '2025-05-17T00:00:00Z' };
+    const basedOn = { property: 'P144', label: 'Sanremo Music Festival', file: 'C.jpg' };
+    expect(pickRelatedPicture([basedOn, older, latest])).toEqual(latest);
+  });
 });

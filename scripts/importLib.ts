@@ -124,14 +124,29 @@ export function commonsFileName(value: string): string {
 
 /**
  * Fallback pictures: when an item has none of its own, show a closely related item's picture,
- * best relation first (a film's franchise before its director, an award's ceremony before its category).
+ * best relation first. 'edition' is the reverse of "part of the series" (P179): the latest
+ * edition of a contest or ceremony, e.g. "Eurovision Song Contest 2025".
  */
-export const RELATED_PICTURE_PROPERTIES = ['P179', 'P144', 'P361', 'P1027', 'P8345', 'P170', 'P57', 'P50', 'P86', 'P279'] as const;
+export const RELATED_PICTURE_PROPERTIES = [
+  'P179',
+  'edition',
+  'P361',
+  'P1027',
+  'P8345',
+  'P170',
+  'P57',
+  'P50',
+  'P86',
+  'P144',
+  'P279',
+] as const;
 
 export interface RelatedPicture {
   property: string;
   label: string;
   file: string;
+  /** For editions: when it took place (ISO date), so the latest wins. */
+  date?: string;
 }
 
 export function pickRelatedPicture(options: RelatedPicture[]): RelatedPicture | null {
@@ -139,5 +154,9 @@ export function pickRelatedPicture(options: RelatedPicture[]): RelatedPicture | 
     const i = (RELATED_PICTURE_PROPERTIES as readonly string[]).indexOf(o.property);
     return i === -1 ? Infinity : i;
   };
-  return [...options].filter((o) => rank(o) !== Infinity).sort((a, b) => rank(a) - rank(b))[0] ?? null;
+  return (
+    [...options]
+      .filter((o) => rank(o) !== Infinity)
+      .sort((a, b) => rank(a) - rank(b) || (b.date ?? '').localeCompare(a.date ?? ''))[0] ?? null
+  );
 }

@@ -212,21 +212,34 @@ if (missing().length) {
 // ---------- 4. Fallback: a closely related item's picture, captioned "pictured: …" ----------
 if (missing().length) {
   const values = missing().map((e) => `wd:${e.id}`).join(' ');
-  const rel = RELATED_PICTURE_PROPERTIES.map((p) => `wdt:${p}`).join(' ');
+  const rel = RELATED_PICTURE_PROPERTIES.filter((p) => p.startsWith('P'))
+    .map((p) => `wdt:${p}`)
+    .join(' ');
   const json = await sparql(
-    `SELECT ?item ?p ?label ?file WHERE { VALUES ?item { ${values} } VALUES ?p { ${rel} } ?item ?p ?other . ?other wdt:P18 ?file ; rdfs:label ?label . FILTER(LANG(?label) = "en") }`,
+    `SELECT ?item ?p ?label ?file ?date WHERE { VALUES ?item { ${values} } ` +
+      `{ VALUES ?p { ${rel} } ?item ?p ?other . } ` +
+      `UNION { ?other wdt:P179 ?item . BIND("edition" AS ?p) OPTIONAL { ?other wdt:P585 ?date } } ` +
+      `?other wdt:P18 ?file ; rdfs:label ?label . FILTER(LANG(?label) = "en") }`,
   );
   const options = new Map<string, RelatedPicture[]>();
   for (const b of json.results.bindings) {
     const id = qid(b.item!.value);
     const list = options.get(id) ?? [];
-    list.push({ property: qid(b.p!.value), label: b.label!.value, file: commonsFileName(b.file!.value) });
+    list.push({
+      property: qid(b.p!.value),
+      label: b.label!.value,
+      file: commonsFileName(b.file!.value),
+      ...(b.date ? { date: b.date.value } : {}),
+    });
     options.set(id, list);
   }
   const related = new Map<string, Candidate>();
   for (const [id, list] of options) {
     const pick = pickRelatedPicture(list);
-    if (pick) related.set(id, { file: pick.file, kind: 'photo', pictured: pick.label });
+    if (!pick) continue;
+    const name = entities.find((e) => e.id === id)?.name ?? '';
+    const same = pick.label.toLowerCase() === name.toLowerCase();
+    related.set(id, { file: pick.file, kind: 'photo', ...(same ? {} : { pictured: pick.label }) });
   }
   await tryCandidates(related, 'related pictures');
 }

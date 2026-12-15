@@ -255,7 +255,8 @@
   {
    "name": "Telephone",
    "category": "concept",
-   "qid": "Q188770",
+   "hint": "device",
+   "qid": "Q11035",
    "the": true
   },
   {
