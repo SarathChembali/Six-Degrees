@@ -112,7 +112,7 @@ function connectivityWarnings(g: Graph): string[] {
 /** Pictures may only come from Wikimedia Commons, and must carry their credit and licence. */
 export function isValidImage(image: EntityImage): boolean {
   return (
-    /^https:\/\/upload\.wikimedia\.org\//.test(image.url) &&
+    /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(image.url) &&
     /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(image.page) &&
     image.credit.trim().length > 0 &&
     image.license.trim().length > 0 &&

@@ -7,7 +7,7 @@
  * 2. Asks Wikimedia Commons for a thumbnail, the author and the licence of the chosen file.
  * 3. Writes data/imported/images.json, keyed by entity ID. Files without a known licence are skipped.
  *
- * Pictures are not downloaded: the game loads the thumbnails from upload.wikimedia.org.
+ * Pictures are not downloaded: the game loads the thumbnails from Wikimedia's servers.
  * Like import-wikidata.ts this runs in the "Import from Wikidata" GitHub Actions workflow.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';

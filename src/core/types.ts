@@ -17,7 +17,7 @@ export type Category = (typeof CATEGORIES)[number];
 
 /** A free-licensed picture from Wikimedia Commons, with the credit its licence asks for. */
 export interface EntityImage {
-  /** Thumbnail on upload.wikimedia.org. */
+  /** Thumbnail on upload.wikimedia.org or thumb.wikimedia.org. */
   url: string;
   /** The file's page on Wikimedia Commons (author, licence, full size). */
   page: string;

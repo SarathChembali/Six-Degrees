@@ -87,6 +87,7 @@ describe('import: pictures', () => {
       kind: 'photo' as const,
     };
     expect(isValidImage(ok)).toBe(true);
+    expect(isValidImage({ ...ok, url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/J.jpg/330px-J.jpg' })).toBe(true);
     expect(isValidImage({ ...ok, url: 'https://example.com/a.jpg' })).toBe(false);
     expect(isValidImage({ ...ok, license: '' })).toBe(false);
   });
