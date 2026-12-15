@@ -48,6 +48,9 @@ export const ALLOWED_PROPERTIES: Readonly<Record<string, PropertyRule>> = {
   P1376: { type: 'capital_of', reverseType: 'capital', forward: '{s} is the capital of {o}.', reverse: '{s} is the capital of {o}.' },
   P47: { type: 'borders', reverseType: 'borders', forward: '{s} shares a border with {o}.', reverse: '{o} shares a border with {s}.' },
   P159: { type: 'headquartered_in', reverseType: 'headquarters_of', forward: '{s} is headquartered in {o}.', reverse: "{o} is home to {s}'s headquarters." },
+  P3842: { type: 'covered_present_day', reverseType: 'former_state', forward: '{s} covered land in present-day {o}.', reverse: '{s} covered land in present-day {o}.' },
+  P1365: { type: 'replaced', reverseType: 'replaced_by', forward: '{s} replaced {o}.', reverse: '{o} was replaced by {s}.' },
+  P1366: { type: 'replaced_by', reverseType: 'replaced', forward: '{s} was replaced by {o}.', reverse: '{o} replaced {s}.' },
   P495: { type: 'from_country', reverseType: 'origin_of', forward: '{s} comes from {o}.', reverse: '{o} is where {s} comes from.' },
   // Organizations
   P112: { type: 'founded_by', reverseType: 'founded', forward: '{s} was founded by {o}.', reverse: '{o} founded {s}.' },
@@ -79,6 +82,35 @@ export const ALLOWED_PROPERTIES: Readonly<Record<string, PropertyRule>> = {
 };
 
 export const ALLOWED_PROPERTY_IDS: readonly string[] = Object.keys(ALLOWED_PROPERTIES);
+
+/**
+ * Former states. A country today counts as having done what the states it grew out of did:
+ * Germany took part in World War II because Nazi Germany did. Only for taking part in things and
+ * belonging to alliances: Germany is not "in" Auschwitz just because Nazi Germany once held it.
+ */
+export const FORMER_STATE_PROPERTIES: readonly string[] = ['P1344', 'P710', 'P1923', 'P463'];
+
+/**
+ * How a former state relates to today's country, as Wikidata records it:
+ * former —P3842→ country (located in present-day), former —P1366→ country (replaced by),
+ * or country —P1365→ former (replaces).
+ */
+export const FORMER_STATE_RELATIONS = ['P3842', 'P1366', 'P1365'] as const;
+export type FormerStateRelation = (typeof FORMER_STATE_RELATIONS)[number];
+
+/** "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Germany." */
+export function explainViaFormerState(
+  statement: { property: string; direction: 'forward' | 'reverse'; subjectName: string; objectName: string },
+  relation: FormerStateRelation,
+  formerName: string,
+  countryName: string,
+): { type: string; explanation: string } | null {
+  const base = explain(statement.property, statement.direction, statement.subjectName, statement.objectName);
+  if (!base) return null;
+  const how =
+    relation === 'P3842' ? `${formerName} covered land in present-day ${countryName}.` : `${countryName} succeeded ${formerName}.`;
+  return { type: `${base.type}_as_former_state`, explanation: `${base.explanation} ${capitalise(how)}` };
+}
 
 /** How an entity reads inside a sentence: "the United Kingdom", "Zeus". */
 export function phrase(entity: { name: string; the?: boolean }): string {

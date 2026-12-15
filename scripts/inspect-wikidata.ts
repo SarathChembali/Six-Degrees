@@ -33,7 +33,7 @@ if (ids.length === 0) {
   process.exit(1);
 }
 
-type Claims = Record<string, { mainsnak: { datavalue?: { value?: { id?: string } } } }[]>;
+type Claims = Record<string, { rank?: string; mainsnak: { datavalue?: { value?: { id?: string } } } }[]>;
 const json = (await (await get(`${API}?action=wbgetentities&ids=${ids.join('|')}&props=claims|labels&languages=en&format=json`)).json()) as {
   entities: Record<string, { labels?: { en?: { value: string } }; claims?: Claims }>;
 };
@@ -55,10 +55,12 @@ const name = (id: string) => `${labels.get(id) ?? id} (${id})`;
 for (const [id, e] of Object.entries(json.entities)) {
   console.log(`\n== ${name(id)}`);
   for (const [p, cs] of Object.entries(e.claims ?? {})) {
-    const vals = cs.map((c) => c.mainsnak.datavalue?.value?.id).filter((v): v is string => !!v);
+    // Rank matters: the live check's wdt: only sees best-rank statements. ★ preferred, ✗ deprecated.
+    const mark = (rank?: string) => (rank === 'preferred' ? '★' : rank === 'deprecated' ? '✗' : '');
+    const vals = cs.filter((c) => c.mainsnak.datavalue?.value?.id).map((c) => ({ id: c.mainsnak.datavalue!.value!.id!, rank: c.rank }));
     if (vals.length === 0) continue;
-    const shown = vals.slice(0, 6).map(name).join(', ');
-    console.log(`  ${p.padEnd(6)} ${shown}${vals.length > 6 ? ` … (+${vals.length - 6})` : ''}`);
+    const shown = vals.slice(0, 15).map((v) => mark(v.rank) + name(v.id)).join(', ');
+    console.log(`  ${p.padEnd(6)} ${shown}${vals.length > 15 ? ` … (+${vals.length - 15})` : ''}`);
   }
 }
 

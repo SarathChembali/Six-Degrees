@@ -2,7 +2,7 @@ import type { EntityDirectory } from '../core/directory';
 import type { Graph } from '../core/graph';
 import type { EntityId } from '../core/types';
 import type { LinkChecker, LinkResult } from '../core/validation';
-import { explain } from '../core/wikidataRules';
+import { explain, explainViaFormerState } from '../core/wikidataRules';
 import { WikidataUnavailableError, type WikidataClient } from './wikidataClient';
 
 /** Phase 1: instant lookup in the curated graph. */
@@ -57,9 +57,17 @@ export class WikidataChecker implements LinkChecker {
     const best = links[0];
     if (!best) return { ok: false, reason: 'NO_RELATIONSHIP' };
 
+    // The items the statement is about: a former state stands in for the item it belongs to.
+    const via = best.via;
+    const [a, b] = [via?.side === 'from' ? via.id : from, via?.side === 'to' ? via.id : to];
+    const name = (id: EntityId) => (id === via?.id ? via.label : this.directory.phrase(id));
     // The Wikidata statement's subject and object, which may run opposite to the player's move.
-    const [subject, object] = best.direction === 'forward' ? [from, to] : [to, from];
-    const text = explain(best.property, best.direction, this.directory.phrase(subject), this.directory.phrase(object))!;
+    const [subject, object] = best.direction === 'forward' ? [a, b] : [b, a];
+    const statement = { property: best.property, direction: best.direction, subjectName: name(subject), objectName: name(object) };
+    const text = via
+      ? explainViaFormerState(statement, via.relation, via.label, this.directory.phrase(via.side === 'from' ? from : to))
+      : explain(best.property, best.direction, statement.subjectName, statement.objectName);
+    if (!text) return { ok: false, reason: 'NO_RELATIONSHIP' };
     return {
       ok: true,
       edge: {

@@ -1,6 +1,11 @@
 import { isValidImage } from '../core/dataset';
 import { cleanCredit, IMAGE_PROPERTIES, pickImageFile, type ImageProperty } from '../core/images';
-import { ALLOWED_PROPERTY_IDS } from '../core/wikidataRules';
+import {
+  ALLOWED_PROPERTY_IDS,
+  FORMER_STATE_PROPERTIES,
+  FORMER_STATE_RELATIONS,
+  type FormerStateRelation,
+} from '../core/wikidataRules';
 import type { Category, EntityId, EntityImage } from '../core/types';
 
 export const WIKIDATA_API = 'https://www.wikidata.org/w/api.php';
@@ -13,6 +18,11 @@ export interface WikidataLink {
   property: string; // e.g. "P54"
   /** forward: the statement is `from —P→ to`. reverse: the statement is `to —P→ from`. */
   direction: 'forward' | 'reverse';
+  /**
+   * Set when the fact belongs to a former state of one of the two items (Nazi Germany for Germany).
+   * `side` says which item it stands in for; the statement then reads with the former state in that place.
+   */
+  via?: { id: EntityId; label: string; relation: FormerStateRelation; side: 'from' | 'to' };
 }
 
 export interface WikidataSearchResult {
@@ -37,30 +47,65 @@ function locationChain(start: EntityId, end: EntityId, hops: number): string {
     .join(' ');
 }
 
+/** Wikidata's "historical country": the only kind of item that stands in for a country today. */
+const HISTORICAL_COUNTRY = 'Q3024240';
+
+/** `subject —P→ object` in any statement that isn't deprecated (wdt: alone sees only the best-ranked ones). */
+function anyRankStatement(subject: string, object: string): string {
+  return `${subject} ?claim ?st . ?st ?ps ${object} . FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank }`;
+}
+
+/** A former state of `country` (bound to ?via), with how Wikidata relates the two (?rel). */
+function formerStatesOf(country: string): string {
+  const rel: Record<FormerStateRelation, string> = {
+    P3842: `?via wdt:P3842 ${country} .`,
+    P1366: `?via wdt:P1366 ${country} .`,
+    P1365: `${country} wdt:P1365 ?via .`,
+  };
+  const branches = FORMER_STATE_RELATIONS.map((r) => `{ ${rel[r]} BIND("${r}" AS ?rel) }`).join(' UNION ');
+  return `${branches} ?via wdt:P31 wd:${HISTORICAL_COUNTRY} . FILTER(?via != ${country})`;
+}
+
 /**
  * Builds the one SPARQL query that finds approved facts between two items, in either direction.
- * Location also counts through a chain of "located in" (P131) statements, so Manchester → England
- * holds even though Wikidata records Manchester → Greater Manchester → North West England → England.
  *
- * The chain is spelled out step by step from the smaller place upward, and the query planner is
- * told to keep that order: left to itself it may start from the country and walk through
- * everything located in it (thousands of places), which made checks like Germany → Auschwitz time out.
+ * - Any statement counts unless Wikidata marks it deprecated: Auschwitz was in Nazi Germany even
+ *   though its preferred "country" today is Poland.
+ * - Location also counts through a chain of "located in" (P131) statements, so Manchester → England
+ *   holds even though Wikidata records Manchester → Greater Manchester → North West England → England.
+ *   The chain is spelled out step by step from the smaller place upward, and the query planner is
+ *   told to keep that order: left to itself it may start from the country and walk through
+ *   everything located in it (thousands of places), which made checks like Germany → Auschwitz time out.
+ * - A country also counts as taking part in what its former states took part in (Germany → World War II
+ *   through Nazi Germany); see FORMER_STATE_PROPERTIES.
  */
 export function linkQuery(from: EntityId, to: EntityId, properties: readonly string[] = ALLOWED_PROPERTY_IDS): string {
   if (!QID.test(from) || !QID.test(to)) throw new Error(`Not a Wikidata ID: ${from} / ${to}`);
-  const values = properties.map((p) => `wdt:${p}`).join(' ');
-  const direct = `{ VALUES ?p { ${values} } { wd:${from} ?p wd:${to} . BIND("forward" AS ?dir) } UNION { wd:${to} ?p wd:${from} . BIND("reverse" AS ?dir) } }`;
-  if (!properties.includes('P131')) return `SELECT ?p ?dir WHERE { ${direct} }`;
-  const chains: string[] = [];
-  for (let hops = 2; hops <= MAX_LOCATION_HOPS; hops++) {
-    chains.push(`{ ${locationChain(from, to, hops)} BIND(wdt:P131 AS ?p) BIND("forward" AS ?dir) }`);
-    chains.push(`{ ${locationChain(to, from, hops)} BIND(wdt:P131 AS ?p) BIND("reverse" AS ?dir) }`);
-  }
-  return `SELECT DISTINCT ?p ?dir WHERE { hint:Query hint:optimizer "None" . ${direct} UNION ${chains.join(' UNION ')} }`;
+  const [f, t] = [`wd:${from}`, `wd:${to}`];
+  const values = properties.map((p) => `(wdt:${p} p:${p} ps:${p})`).join(' ');
+  const parts = [
+    `{ VALUES (?p ?claim ?ps) { ${values} } { ${anyRankStatement(f, t)} BIND("forward" AS ?dir) } UNION { ${anyRankStatement(t, f)} BIND("reverse" AS ?dir) } }`,
+  ];
+  if (properties.includes('P131'))
+    for (let hops = 2; hops <= MAX_LOCATION_HOPS; hops++) {
+      parts.push(`{ ${locationChain(from, to, hops)} BIND(wdt:P131 AS ?p) BIND("forward" AS ?dir) }`);
+      parts.push(`{ ${locationChain(to, from, hops)} BIND(wdt:P131 AS ?p) BIND("reverse" AS ?dir) }`);
+    }
+  const former = FORMER_STATE_PROPERTIES.filter((p) => properties.includes(p));
+  if (former.length > 0)
+    for (const side of ['from', 'to'] as const) {
+      const [a, b] = side === 'from' ? ['?via', t] : [f, '?via'];
+      parts.push(
+        `{ ${formerStatesOf(side === 'from' ? f : t)} VALUES ?p { ${former.map((p) => `wdt:${p}`).join(' ')} } ` +
+          `{ ${a} ?p ${b} . BIND("forward" AS ?dir) } UNION { ${b} ?p ${a} . BIND("reverse" AS ?dir) } ` +
+          `BIND("${side}" AS ?side) OPTIONAL { ?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") } }`,
+      );
+    }
+  return `SELECT DISTINCT ?p ?dir ?via ?viaLabel ?rel ?side WHERE { hint:Query hint:optimizer "None" . ${parts.join(' UNION ')} }`;
 }
 
 interface SparqlResponse {
-  results: { bindings: { p?: { value: string }; dir?: { value: string } }[] };
+  results: { bindings: Partial<Record<'p' | 'dir' | 'via' | 'viaLabel' | 'rel' | 'side', { value: string }>>[] };
 }
 
 interface SearchResponse {
@@ -80,7 +125,7 @@ export class WikidataClient {
 
   constructor(options: { fetch?: typeof fetch; timeoutMs?: number } = {}) {
     this.fetchFn = options.fetch ?? ((...args) => fetch(...args));
-    this.timeoutMs = options.timeoutMs ?? 4000;
+    this.timeoutMs = options.timeoutMs ?? 8000; // the query service is sometimes slow for a few seconds
   }
 
   /** All approved facts linking `from` and `to`, best first. Throws WikidataUnavailableError on network trouble. */
@@ -197,17 +242,28 @@ export class WikidataClient {
   }
 }
 
-/** Turns SPARQL bindings into links, ordered by the rule list (then forward before reverse). */
+/** Turns SPARQL bindings into links, ordered by the rule list (then forward before reverse), former states last. */
 export function parseLinks(json: SparqlResponse): WikidataLink[] {
   const links: WikidataLink[] = [];
+  const key = (l: WikidataLink) => `${l.property}|${l.direction}|${l.via?.side ?? ''}|${l.via?.id ?? ''}`;
   for (const b of json.results.bindings) {
     const property = b.p?.value.split('/').pop() ?? '';
     const direction = b.dir?.value;
     if (!ALLOWED_PROPERTY_IDS.includes(property)) continue;
     if (direction !== 'forward' && direction !== 'reverse') continue;
-    if (links.some((l) => l.property === property && l.direction === direction)) continue;
-    links.push({ property, direction });
+    const link: WikidataLink = { property, direction };
+    if (b.via) {
+      const id = b.via.value.split('/').pop() ?? '';
+      const relation = b.rel?.value as FormerStateRelation;
+      const side = b.side?.value;
+      if (!QID.test(id) || !FORMER_STATE_RELATIONS.includes(relation) || (side !== 'from' && side !== 'to')) continue;
+      if (!FORMER_STATE_PROPERTIES.includes(property)) continue;
+      link.via = { id, label: b.viaLabel?.value ?? id, relation, side };
+    }
+    if (links.some((l) => key(l) === key(link))) continue;
+    links.push(link);
   }
-  const rank = (l: WikidataLink) => ALLOWED_PROPERTY_IDS.indexOf(l.property) * 2 + (l.direction === 'forward' ? 0 : 1);
+  const rank = (l: WikidataLink) =>
+    (l.via ? 1000 : 0) + ALLOWED_PROPERTY_IDS.indexOf(l.property) * 2 + (l.direction === 'forward' ? 0 : 1);
   return links.sort((a, b) => rank(a) - rank(b));
 }

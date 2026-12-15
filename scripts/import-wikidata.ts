@@ -15,7 +15,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { DatasetInput, EntityInput } from '../src/core/types';
-import { ALLOWED_PROPERTY_IDS, phrase } from '../src/core/wikidataRules';
+import { ALLOWED_PROPERTY_IDS, FORMER_STATE_PROPERTIES, phrase, type FormerStateRelation } from '../src/core/wikidataRules';
 import { pickBest, toRelationships, type Fact, type SearchHit, type Seed } from './importLib';
 
 const DATA = resolve(import.meta.dirname, '../data');
@@ -137,14 +137,18 @@ async function fetchLabels(qids: string[]): Promise<Map<string, { label: string;
 
 async function fetchFacts(qids: string[]): Promise<Fact[]> {
   const objects = qids.map((q) => `wd:${q}`).join(' ');
-  const props = ALLOWED_PROPERTY_IDS.map((p) => `wdt:${p}`).join(' ');
+  // Same rules as the live check (src/services/wikidataClient.ts linkQuery): any statement that isn't deprecated.
+  const props = ALLOWED_PROPERTY_IDS.map((p) => `(wdt:${p} p:${p} ps:${p})`).join(' ');
+  const formerProps = FORMER_STATE_PROPERTIES.map((p) => `wdt:${p}`).join(' ');
   const facts: Fact[] = [];
   for (let i = 0; i < qids.length; i += 60) {
     const subjects = qids
       .slice(i, i + 60)
       .map((q) => `wd:${q}`)
       .join(' ');
-    const query = `SELECT ?s ?p ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } VALUES ?p { ${props} } ?s ?p ?o . }`;
+    const query =
+      `SELECT DISTINCT ?s ?p ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } VALUES (?p ?claim ?ps) { ${props} } ` +
+      `?s ?claim ?st . ?st ?ps ?o . FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }`;
     const json = await getJson<{ results: { bindings: Record<string, { value: string }>[] } }>(
       `${SPARQL}?format=json&query=${encodeURIComponent(query)}`,
     );
@@ -161,6 +165,26 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
     for (const b of chained.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
       if (id('s') !== id('o')) facts.push({ s: id('s'), p: 'P131', o: id('o') });
+    }
+    // Countries also take part in what their former states took part in (Germany → World War II via Nazi Germany).
+    const former =
+      `SELECT DISTINCT ?s ?via ?viaLabel ?rel ?p ?dir ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } ` +
+      `{ ?via wdt:P3842 ?s . BIND("P3842" AS ?rel) } UNION { ?via wdt:P1366 ?s . BIND("P1366" AS ?rel) } UNION { ?s wdt:P1365 ?via . BIND("P1365" AS ?rel) } ` +
+      `?via wdt:P31 wd:Q3024240 . FILTER(?via != ?s && ?o != ?s) VALUES ?p { ${formerProps} } ` +
+      `{ ?via ?p ?o . BIND("forward" AS ?dir) } UNION { ?o ?p ?via . BIND("reverse" AS ?dir) } ` +
+      `?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") }`;
+    const viaFormer = await getJson<{ results: { bindings: Record<string, { value: string }>[] } }>(
+      `${SPARQL}?format=json&query=${encodeURIComponent(former)}`,
+    );
+    for (const b of viaFormer.results.bindings) {
+      const id = (k: string) => b[k]!.value.split('/').pop()!;
+      if (id('via') === id('o')) continue; // that's a direct link already (e.g. Germany → Nazi Germany)
+      facts.push({
+        s: id('s'),
+        p: id('p'),
+        o: id('o'),
+        via: { id: id('via'), label: b.viaLabel!.value, relation: b.rel!.value as FormerStateRelation, direction: b.dir!.value as 'forward' | 'reverse' },
+      });
     }
     console.log(`  facts: subjects ${i + 1}–${Math.min(i + 60, qids.length)} of ${qids.length}`);
     await sleep(1000);

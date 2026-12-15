@@ -55,10 +55,10 @@ describe('wikidataRules', () => {
 describe('linkQuery / parseLinks', () => {
   it('builds a query that checks both directions for approved properties only', () => {
     const q = linkQuery(RONALDO, REAL_MADRID);
-    expect(q).toContain(`wd:${RONALDO} ?p wd:${REAL_MADRID}`);
-    expect(q).toContain(`wd:${REAL_MADRID} ?p wd:${RONALDO}`);
-    expect(q).toContain('wdt:P54');
-    expect(q).not.toContain('wdt:P31 ');
+    expect(q).toContain(`wd:${RONALDO} ?claim ?st . ?st ?ps wd:${REAL_MADRID}`);
+    expect(q).toContain(`wd:${REAL_MADRID} ?claim ?st . ?st ?ps wd:${RONALDO}`);
+    expect(q).toContain('(wdt:P54 p:P54 ps:P54)');
+    expect(q).not.toContain('(wdt:P31 p:P31'); // "instance of" is never a link (it's only used to recognise former states)
   });
 
   it('also follows chains of "located in" (P131) in both directions', () => {
@@ -70,6 +70,50 @@ describe('linkQuery / parseLinks', () => {
     expect(q).toContain('hint:Query hint:optimizer "None"');
     expect(q).not.toContain('P131+');
     expect(linkQuery('Q1', 'Q2', ['P54'])).not.toContain('P131');
+  });
+
+  it('counts every statement Wikidata does not mark deprecated, not only the preferred one', () => {
+    // Auschwitz's preferred country is Poland; "Nazi Germany" is an ordinary statement and still true.
+    expect(linkQuery('Q7318', 'Q7341')).toContain('FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank }');
+  });
+
+  it("also asks about each side's former states, for taking part in things only", () => {
+    const q = linkQuery('Q183', 'Q362');
+    expect(q).toContain('?via wdt:P3842 wd:Q183 .');
+    expect(q).toContain('wd:Q183 wdt:P1365 ?via .');
+    expect(q).toContain('?via wdt:P1366 wd:Q362 .');
+    expect(q).toContain('VALUES ?p { wdt:P1344 wdt:P710 wdt:P1923 wdt:P463 }');
+    expect(linkQuery('Q1', 'Q2', ['P54'])).not.toContain('?via wdt:');
+  });
+
+  it('reads a fact through a former state', () => {
+    const json = {
+      results: {
+        bindings: [
+          {
+            p: { value: 'http://www.wikidata.org/prop/direct/P710' },
+            dir: { value: 'reverse' },
+            via: { value: 'http://www.wikidata.org/entity/Q7318' },
+            viaLabel: { value: 'Nazi Germany' },
+            rel: { value: 'P3842' },
+            side: { value: 'from' },
+          },
+          // A former-state fact on a property that isn't allowed one is ignored.
+          {
+            p: { value: 'http://www.wikidata.org/prop/direct/P17' },
+            dir: { value: 'forward' },
+            via: { value: 'http://www.wikidata.org/entity/Q7318' },
+            rel: { value: 'P3842' },
+            side: { value: 'from' },
+          },
+          { p: { value: 'http://www.wikidata.org/prop/direct/P47' }, dir: { value: 'forward' } },
+        ],
+      },
+    };
+    expect(parseLinks(json)).toEqual([
+      { property: 'P47', direction: 'forward' },
+      { property: 'P710', direction: 'reverse', via: { id: 'Q7318', label: 'Nazi Germany', relation: 'P3842', side: 'from' } },
+    ]);
   });
 
   it('reports a fact found both directly and through a chain only once', () => {
@@ -140,6 +184,33 @@ describe('WikidataChecker', () => {
       explanation: "Real Madrid CF's players have included Cristiano Ronaldo.",
     });
     expect(r.edge.reference).toBe(`https://www.wikidata.org/wiki/${RONALDO}#P54`);
+  });
+
+  it('explains a link through a former state, in both directions of play', async () => {
+    const wwii = {
+      results: {
+        bindings: [
+          {
+            p: { value: 'http://www.wikidata.org/prop/direct/P710' },
+            dir: { value: 'reverse' },
+            via: { value: 'http://www.wikidata.org/entity/Q7318' },
+            viaLabel: { value: 'Nazi Germany' },
+            rel: { value: 'P3842' },
+            side: { value: 'from' },
+          },
+        ],
+      },
+    };
+    const { checker, directory } = setup(fakeFetch(wwii));
+    directory.add({ id: 'Q183', name: 'Germany', aliases: [], category: 'place', description: '', hub: false });
+    directory.add({ id: 'Q362', name: 'World War II', aliases: [], category: 'event', description: '', hub: false });
+    const r = await checker.check('Q183', 'Q362');
+    expect(r.ok && r.edge).toMatchObject({
+      from: 'Q183',
+      to: 'Q362',
+      explanation: 'Nazi Germany took part in World War II. Nazi Germany covered land in present-day Germany.',
+      reference: 'https://www.wikidata.org/wiki/Q362#P710',
+    });
   });
 
   it('uses names of live entities picked from search', async () => {
