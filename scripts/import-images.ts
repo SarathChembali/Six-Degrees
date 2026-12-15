@@ -45,11 +45,44 @@ interface ImageInfo {
   extmetadata?: Record<string, { value?: string }>;
 }
 interface CommonsResponse {
+  continue?: Record<string, string>;
+  warnings?: unknown;
   query?: {
     normalized?: { from: string; to: string }[];
     pages?: Record<string, { title: string; missing?: string; imageinfo?: ImageInfo[] }>;
   };
 }
+
+/** Commons answers big requests in parts: follow `continue` until every file has its info. */
+async function fetchImageInfo(batch: string[]): Promise<Map<string, ImageInfo>> {
+  const out = new Map<string, ImageInfo>();
+  const base =
+    `${COMMONS}?action=query&format=json&formatversion=1&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${THUMB_WIDTH}` +
+    `&iiextmetadatafilter=Artist|Credit|LicenseShortName&titles=${encodeURIComponent(batch.join('|'))}`;
+  let cont: Record<string, string> | undefined = {};
+  for (let part = 0; cont && part < 20; part++) {
+    const extra = Object.entries(cont)
+      .map(([k, v]) => `&${k}=${encodeURIComponent(v)}`)
+      .join('');
+    const json: CommonsResponse = await getJson<CommonsResponse>(base + extra);
+    if (json.warnings) console.warn('  commons warnings:', JSON.stringify(json.warnings).slice(0, 300));
+    const renamed = new Map((json.query?.normalized ?? []).map((n) => [n.to, n.from]));
+    for (const page of Object.values(json.query?.pages ?? {})) {
+      const info = page.imageinfo?.[0];
+      if (!info) continue;
+      const merged = { ...out.get(page.title), ...info };
+      out.set(page.title, merged);
+      const original = renamed.get(page.title);
+      if (original) out.set(original, merged);
+    }
+    cont = json.continue;
+    if (cont) await sleep(500);
+  }
+  return out;
+}
+
+/** Thumbnail URL without the tracking query Commons appends. */
+const cleanUrl = (url: string | undefined) => (url ?? '').split('?')[0]!;
 
 const dataset = loadDataset();
 const entities = dataset.entities;
@@ -85,20 +118,9 @@ console.log(`  ${chosen.size} of ${ids.length} have a picture on Wikidata.`);
 // ---------- 2. Thumbnail, author and licence on Commons ----------
 const infoByTitle = new Map<string, ImageInfo>();
 const titles = [...new Set([...chosen.values()].map((c) => `File:${c.file}`))];
-for (let i = 0; i < titles.length; i += 50) {
-  const batch = titles.slice(i, i + 50);
-  const url =
-    `${COMMONS}?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${THUMB_WIDTH}` +
-    `&iiextmetadatafilter=Artist|Credit|LicenseShortName&titles=${encodeURIComponent(batch.join('|'))}`;
-  const json = await getJson<CommonsResponse>(url);
-  const renamed = new Map((json.query?.normalized ?? []).map((n) => [n.to, n.from]));
-  for (const page of Object.values(json.query?.pages ?? {})) {
-    const info = page.imageinfo?.[0];
-    if (!info) continue;
-    infoByTitle.set(renamed.get(page.title) ?? page.title, info);
-    infoByTitle.set(page.title, info);
-  }
-  console.log(`  commons: files ${i + 1}–${Math.min(i + 50, titles.length)} of ${titles.length}`);
+for (let i = 0; i < titles.length; i += 25) {
+  for (const [title, info] of await fetchImageInfo(titles.slice(i, i + 25))) infoByTitle.set(title, info);
+  console.log(`  commons: files ${i + 1}–${Math.min(i + 25, titles.length)} of ${titles.length}`);
   await sleep(1000);
 }
 
@@ -110,14 +132,18 @@ for (const e of entities) {
   const info = infoByTitle.get(`File:${c.file}`);
   const meta = info?.extmetadata ?? {};
   const image: EntityImage = {
-    url: info?.thumburl ?? '',
+    url: cleanUrl(info?.thumburl),
     page: info?.descriptionurl ?? '',
     credit: cleanCredit(meta.Artist?.value) || cleanCredit(meta.Credit?.value) || 'Wikimedia Commons',
     license: cleanCredit(meta.LicenseShortName?.value),
     kind: c.kind,
   };
   if (isValidImage(image)) images[e.id] = image;
-  else skipped.push(`${e.name} (${c.file})`);
+  else {
+    skipped.push(`${e.name} (${c.file})`);
+    // Show what Commons sent for the first few misses, so a failed run explains itself.
+    if (skipped.length <= 3) console.warn(`  no usable info for ${c.file}:`, JSON.stringify(info ?? null).slice(0, 400));
+  }
 }
 
 mkdirSync(resolve(OUT_FILE, '..'), { recursive: true });
