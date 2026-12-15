@@ -7,19 +7,23 @@
  * own live-check query for every pair and reports what it finds and how long it takes.
  * Also runnable from GitHub: Actions → Inspect Wikidata.
  */
-import { linkQuery, parseLinks } from '../src/services/wikidataClient';
+import { linkQuery, parseLinks } from "../src/services/wikidataClient";
 
-const API = 'https://www.wikidata.org/w/api.php';
-const SPARQL = 'https://query.wikidata.org/sparql';
+const API = "https://www.wikidata.org/w/api.php";
+const SPARQL = "https://query.wikidata.org/sparql";
 const contact = process.env.WIKIDATA_CONTACT;
-const headers = { 'User-Agent': `SixDegreesInspect/0.1${contact ? ` (${contact})` : ''}`, Accept: 'application/json' };
+const headers = {
+  "User-Agent": `SixDegreesInspect/0.1${contact ? ` (${contact})` : ""}`,
+  Accept: "application/json",
+};
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 /** GET with retries: Wikimedia answers 429 when busy. */
 async function get(url: string, attempt = 1): Promise<Response> {
   const res = await fetch(url, { headers });
   if ((res.status === 429 || res.status >= 500) && attempt < 6) {
-    const wait = Number(res.headers.get('retry-after') ?? 0) * 1000 || 3000 * attempt;
+    const wait =
+      Number(res.headers.get("retry-after") ?? 0) * 1000 || 3000 * attempt;
     console.warn(`  HTTP ${res.status}, retrying in ${wait / 1000}s…`);
     await sleep(wait);
     return get(url, attempt + 1);
@@ -29,25 +33,54 @@ async function get(url: string, attempt = 1): Promise<Response> {
 
 const ids = process.argv.slice(2).filter((a) => /^Q\d+$/.test(a));
 if (ids.length === 0) {
-  console.error('Usage: npm run inspect -- Q7318 Q183');
+  console.error("Usage: npm run inspect -- Q7318 Q183");
   process.exit(1);
 }
 
-type Claims = Record<string, { rank?: string; mainsnak: { datavalue?: { value?: { id?: string } } } }[]>;
-const json = (await (await get(`${API}?action=wbgetentities&ids=${ids.join('|')}&props=claims|labels&languages=en&format=json`)).json()) as {
-  entities: Record<string, { labels?: { en?: { value: string } }; claims?: Claims }>;
+type Snak = { datavalue?: { value?: unknown } };
+type Claims = Record<
+  string,
+  {
+    rank?: string;
+    mainsnak: { datavalue?: { value?: { id?: string } } };
+    qualifiers?: Record<string, Snak[]>;
+  }[]
+>;
+const json = (await (
+  await get(
+    `${API}?action=wbgetentities&ids=${ids.join("|")}&props=claims|labels&languages=en&format=json`,
+  )
+).json()) as {
+  entities: Record<
+    string,
+    { labels?: { en?: { value: string } }; claims?: Claims }
+  >;
 };
 
 const targets = new Set<string>();
 for (const e of Object.values(json.entities))
-  for (const cs of Object.values(e.claims ?? {})) for (const c of cs) if (c.mainsnak.datavalue?.value?.id) targets.add(c.mainsnak.datavalue.value.id);
+  for (const cs of Object.values(e.claims ?? {}))
+    for (const c of cs) {
+      if (c.mainsnak.datavalue?.value?.id)
+        targets.add(c.mainsnak.datavalue.value.id);
+      for (const snaks of Object.values(c.qualifiers ?? {}))
+        for (const sn of snaks) {
+          const v = sn.datavalue?.value as { id?: string } | undefined;
+          if (v?.id) targets.add(v.id);
+        }
+    }
 const labelIds = [...targets, ...Object.keys(json.entities)];
 const labels = new Map<string, string>();
 for (let i = 0; i < labelIds.length; i += 50) {
-  const l = (await (await get(`${API}?action=wbgetentities&ids=${labelIds.slice(i, i + 50).join('|')}&props=labels&languages=en|mul&format=json`)).json()) as {
+  const l = (await (
+    await get(
+      `${API}?action=wbgetentities&ids=${labelIds.slice(i, i + 50).join("|")}&props=labels&languages=en|mul&format=json`,
+    )
+  ).json()) as {
     entities: Record<string, { labels?: Record<string, { value: string }> }>;
   };
-  for (const [id, e] of Object.entries(l.entities)) labels.set(id, e.labels?.en?.value ?? e.labels?.mul?.value ?? id);
+  for (const [id, e] of Object.entries(l.entities))
+    labels.set(id, e.labels?.en?.value ?? e.labels?.mul?.value ?? id);
   await sleep(1000);
 }
 const name = (id: string) => `${labels.get(id) ?? id} (${id})`;
@@ -56,22 +89,60 @@ for (const [id, e] of Object.entries(json.entities)) {
   console.log(`\n== ${name(id)}`);
   for (const [p, cs] of Object.entries(e.claims ?? {})) {
     // Rank matters: the live check's wdt: only sees best-rank statements. ★ preferred, ✗ deprecated.
-    const mark = (rank?: string) => (rank === 'preferred' ? '★' : rank === 'deprecated' ? '✗' : '');
-    const vals = cs.filter((c) => c.mainsnak.datavalue?.value?.id).map((c) => ({ id: c.mainsnak.datavalue!.value!.id!, rank: c.rank }));
+    const mark = (rank?: string) =>
+      rank === "preferred" ? "★" : rank === "deprecated" ? "✗" : "";
+    const vals = cs
+      .filter((c) => c.mainsnak.datavalue?.value?.id)
+      .map((c) => ({ id: c.mainsnak.datavalue!.value!.id!, rank: c.rank }));
     if (vals.length === 0) continue;
-    const shown = vals.slice(0, 15).map((v) => mark(v.rank) + name(v.id)).join(', ');
-    console.log(`  ${p.padEnd(6)} ${shown}${vals.length > 15 ? ` … (+${vals.length - 15})` : ''}`);
+    const shown = vals
+      .slice(0, 15)
+      .map((v) => mark(v.rank) + name(v.id))
+      .join(", ");
+    console.log(
+      `  ${p.padEnd(6)} ${shown}${vals.length > 15 ? ` … (+${vals.length - 15})` : ""}`,
+    );
+    // Statements between two of the inspected items: show their qualifiers too.
+    for (const c of cs) {
+      const target = c.mainsnak.datavalue?.value?.id;
+      if (!target || !ids.includes(target)) continue;
+      const qs = Object.entries(c.qualifiers ?? {}).map(
+        ([q, snaks]) =>
+          `${q}=${snaks
+            .map((sn) => {
+              const v = sn.datavalue?.value as
+                | { id?: string; time?: string }
+                | string
+                | undefined;
+              return typeof v === "string"
+                ? v
+                : v?.id
+                  ? name(v.id)
+                  : (v?.time ?? JSON.stringify(v));
+            })
+            .join("|")}`,
+      );
+      console.log(
+        `         ↳ ${p} ${name(target)} [${c.rank}] ${qs.join("; ") || "no qualifiers"}`,
+      );
+    }
   }
 }
 
-console.log('\n== Live check (the game’s own query)');
+console.log("\n== Live check (the game’s own query)");
 for (let i = 0; i < ids.length; i++)
   for (let j = i + 1; j < ids.length; j++) {
     const [a, b] = [ids[i]!, ids[j]!];
     const started = Date.now();
-    const res = await get(`${SPARQL}?format=json&query=${encodeURIComponent(linkQuery(a, b))}`);
+    const res = await get(
+      `${SPARQL}?format=json&query=${encodeURIComponent(linkQuery(a, b))}`,
+    );
     const ms = Date.now() - started;
-    const found = res.ok ? parseLinks((await res.json()) as Parameters<typeof parseLinks>[0]) : [];
+    const found = res.ok
+      ? parseLinks((await res.json()) as Parameters<typeof parseLinks>[0])
+      : [];
     await sleep(500);
-    console.log(`  ${name(a)} ↔ ${name(b)}: HTTP ${res.status} in ${ms} ms → ${found.map((l) => `${l.property} ${l.direction}`).join(', ') || 'no link'}`);
+    console.log(
+      `  ${name(a)} ↔ ${name(b)}: HTTP ${res.status} in ${ms} ms → ${found.map((l) => `${l.property} ${l.direction}`).join(", ") || "no link"}`,
+    );
   }
