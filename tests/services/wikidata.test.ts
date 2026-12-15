@@ -63,8 +63,12 @@ describe('linkQuery / parseLinks', () => {
 
   it('also follows chains of "located in" (P131) in both directions', () => {
     const q = linkQuery('Q18125', 'Q21');
-    expect(q).toContain('wd:Q18125 wdt:P131/wdt:P131+ wd:Q21');
-    expect(q).toContain('wd:Q21 wdt:P131/wdt:P131+ wd:Q18125');
+    // Spelled out from the smaller place upward, never "everything located in the country".
+    expect(q).toContain('wd:Q18125 wdt:P131 ?up1 . ?up1 wdt:P131 wd:Q21 .');
+    expect(q).toContain('wd:Q18125 wdt:P131 ?up1 . ?up1 wdt:P131 ?up2 . ?up2 wdt:P131 ?up3 . ?up3 wdt:P131 ?up4 . ?up4 wdt:P131 wd:Q21 .');
+    expect(q).toContain('wd:Q21 wdt:P131 ?up1 . ?up1 wdt:P131 wd:Q18125 .');
+    expect(q).toContain('hint:Query hint:optimizer "None"');
+    expect(q).not.toContain('P131+');
     expect(linkQuery('Q1', 'Q2', ['P54'])).not.toContain('P131');
   });
 

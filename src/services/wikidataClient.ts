@@ -25,20 +25,38 @@ export class WikidataUnavailableError extends Error {}
 
 const QID = /^Q\d+$/;
 
+/** How many "located in" steps up the live check follows (Manchester → … → England is 4). */
+export const MAX_LOCATION_HOPS = 5;
+
+/** `wd:start` located in … located in `wd:end`, exactly `hops` steps, written from the start upward. */
+function locationChain(start: EntityId, end: EntityId, hops: number): string {
+  const nodes = [`wd:${start}`, ...Array.from({ length: hops - 1 }, (_, i) => `?up${i + 1}`), `wd:${end}`];
+  return nodes
+    .slice(0, -1)
+    .map((n, i) => `${n} wdt:P131 ${nodes[i + 1]} .`)
+    .join(' ');
+}
+
 /**
  * Builds the one SPARQL query that finds approved facts between two items, in either direction.
  * Location also counts through a chain of "located in" (P131) statements, so Manchester → England
  * holds even though Wikidata records Manchester → Greater Manchester → North West England → England.
+ *
+ * The chain is spelled out step by step from the smaller place upward, and the query planner is
+ * told to keep that order: left to itself it may start from the country and walk through
+ * everything located in it (thousands of places), which made checks like Germany → Auschwitz time out.
  */
 export function linkQuery(from: EntityId, to: EntityId, properties: readonly string[] = ALLOWED_PROPERTY_IDS): string {
   if (!QID.test(from) || !QID.test(to)) throw new Error(`Not a Wikidata ID: ${from} / ${to}`);
   const values = properties.map((p) => `wdt:${p}`).join(' ');
   const direct = `{ VALUES ?p { ${values} } { wd:${from} ?p wd:${to} . BIND("forward" AS ?dir) } UNION { wd:${to} ?p wd:${from} . BIND("reverse" AS ?dir) } }`;
   if (!properties.includes('P131')) return `SELECT ?p ?dir WHERE { ${direct} }`;
-  const chain =
-    `{ wd:${from} wdt:P131/wdt:P131+ wd:${to} . BIND(wdt:P131 AS ?p) BIND("forward" AS ?dir) }` +
-    ` UNION { wd:${to} wdt:P131/wdt:P131+ wd:${from} . BIND(wdt:P131 AS ?p) BIND("reverse" AS ?dir) }`;
-  return `SELECT DISTINCT ?p ?dir WHERE { ${direct} UNION ${chain} }`;
+  const chains: string[] = [];
+  for (let hops = 2; hops <= MAX_LOCATION_HOPS; hops++) {
+    chains.push(`{ ${locationChain(from, to, hops)} BIND(wdt:P131 AS ?p) BIND("forward" AS ?dir) }`);
+    chains.push(`{ ${locationChain(to, from, hops)} BIND(wdt:P131 AS ?p) BIND("reverse" AS ?dir) }`);
+  }
+  return `SELECT DISTINCT ?p ?dir WHERE { hint:Query hint:optimizer "None" . ${direct} UNION ${chains.join(' UNION ')} }`;
 }
 
 interface SparqlResponse {

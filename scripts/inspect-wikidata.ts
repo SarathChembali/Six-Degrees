@@ -14,6 +14,19 @@ const SPARQL = 'https://query.wikidata.org/sparql';
 const contact = process.env.WIKIDATA_CONTACT;
 const headers = { 'User-Agent': `SixDegreesInspect/0.1${contact ? ` (${contact})` : ''}`, Accept: 'application/json' };
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+/** GET with retries: Wikimedia answers 429 when busy. */
+async function get(url: string, attempt = 1): Promise<Response> {
+  const res = await fetch(url, { headers });
+  if ((res.status === 429 || res.status >= 500) && attempt < 6) {
+    const wait = Number(res.headers.get('retry-after') ?? 0) * 1000 || 3000 * attempt;
+    console.warn(`  HTTP ${res.status}, retrying in ${wait / 1000}s…`);
+    await sleep(wait);
+    return get(url, attempt + 1);
+  }
+  return res;
+}
+
 const ids = process.argv.slice(2).filter((a) => /^Q\d+$/.test(a));
 if (ids.length === 0) {
   console.error('Usage: npm run inspect -- Q7318 Q183');
@@ -21,7 +34,7 @@ if (ids.length === 0) {
 }
 
 type Claims = Record<string, { mainsnak: { datavalue?: { value?: { id?: string } } } }[]>;
-const json = (await (await fetch(`${API}?action=wbgetentities&ids=${ids.join('|')}&props=claims|labels&languages=en&format=json`, { headers })).json()) as {
+const json = (await (await get(`${API}?action=wbgetentities&ids=${ids.join('|')}&props=claims|labels&languages=en&format=json`)).json()) as {
   entities: Record<string, { labels?: { en?: { value: string } }; claims?: Claims }>;
 };
 
@@ -31,10 +44,11 @@ for (const e of Object.values(json.entities))
 const labelIds = [...targets, ...Object.keys(json.entities)];
 const labels = new Map<string, string>();
 for (let i = 0; i < labelIds.length; i += 50) {
-  const l = (await (await fetch(`${API}?action=wbgetentities&ids=${labelIds.slice(i, i + 50).join('|')}&props=labels&languages=en|mul&format=json`, { headers })).json()) as {
+  const l = (await (await get(`${API}?action=wbgetentities&ids=${labelIds.slice(i, i + 50).join('|')}&props=labels&languages=en|mul&format=json`)).json()) as {
     entities: Record<string, { labels?: Record<string, { value: string }> }>;
   };
   for (const [id, e] of Object.entries(l.entities)) labels.set(id, e.labels?.en?.value ?? e.labels?.mul?.value ?? id);
+  await sleep(1000);
 }
 const name = (id: string) => `${labels.get(id) ?? id} (${id})`;
 
@@ -53,8 +67,9 @@ for (let i = 0; i < ids.length; i++)
   for (let j = i + 1; j < ids.length; j++) {
     const [a, b] = [ids[i]!, ids[j]!];
     const started = Date.now();
-    const res = await fetch(`${SPARQL}?format=json&query=${encodeURIComponent(linkQuery(a, b))}`, { headers });
+    const res = await get(`${SPARQL}?format=json&query=${encodeURIComponent(linkQuery(a, b))}`);
     const ms = Date.now() - started;
     const found = res.ok ? parseLinks((await res.json()) as Parameters<typeof parseLinks>[0]) : [];
+    await sleep(500);
     console.log(`  ${name(a)} ↔ ${name(b)}: HTTP ${res.status} in ${ms} ms → ${found.map((l) => `${l.property} ${l.direction}`).join(', ') || 'no link'}`);
   }
