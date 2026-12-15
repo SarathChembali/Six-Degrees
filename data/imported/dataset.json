@@ -464,11 +464,14 @@
    "description": "Molecule that encodes the genetic instructions used in the development and functioning of all known living organisms and many viruses"
   },
   {
-   "id": "Q188770",
+   "id": "Q11035",
    "name": "Telephone",
-   "aliases": [],
+   "aliases": [
+    "phone",
+    "telephone set"
+   ],
    "category": "concept",
-   "description": "2010 single by Lady Gaga ft. Beyoncé",
+   "description": "Telecommunications device that permits two or more users to conduct a conversation",
    "the": true
   },
   {
@@ -2975,6 +2978,28 @@
    "reverseExplanation": "Stanford University counts Tiger Woods among its alumni."
   },
   {
+   "id": "wd-Q11035-P495-Q30",
+   "source": "Q11035",
+   "target": "Q30",
+   "type": "from_country",
+   "explanation": "The Telephone comes from the United States.",
+   "reference": "https://www.wikidata.org/wiki/Q11035#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "The United States is where the Telephone comes from."
+  },
+  {
+   "id": "wd-Q11035-P61-Q34286",
+   "source": "Q11035",
+   "target": "Q34286",
+   "type": "discovered_by",
+   "explanation": "The Telephone was discovered or invented by Alexander Graham Bell.",
+   "reference": "https://www.wikidata.org/wiki/Q11035#P61",
+   "bidirectional": true,
+   "reverseType": "discovered",
+   "reverseExplanation": "Alexander Graham Bell discovered or invented the Telephone."
+  },
+  {
    "id": "wd-Q11036-P495-Q145",
    "source": "Q11036",
    "target": "Q145",
@@ -4414,17 +4439,6 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "The United States is home to the Museum of Modern Art."
-  },
-  {
-   "id": "wd-Q188770-P175-Q36153",
-   "source": "Q188770",
-   "target": "Q36153",
-   "type": "performed_by",
-   "explanation": "The Telephone was performed by Beyoncé.",
-   "reference": "https://www.wikidata.org/wiki/Q188770#P175",
-   "bidirectional": true,
-   "reverseType": "performed",
-   "reverseExplanation": "Beyoncé performed the Telephone."
   },
   {
    "id": "wd-Q19020-P159-Q34006",
