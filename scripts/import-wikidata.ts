@@ -29,17 +29,24 @@ const USER_AGENT = `SixDegreesDatasetImport/0.2${contact ? ` (${contact})` : ''}
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function getJson<T>(url: string, attempt = 1): Promise<T> {
-  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } });
+/** GET, or POST a form when `body` is given (long SPARQL queries don't fit in a URL: HTTP 431). */
+async function getJson<T>(url: string, attempt = 1, body?: URLSearchParams): Promise<T> {
+  const res = await fetch(url, {
+    method: body ? 'POST' : 'GET',
+    headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' },
+    ...(body ? { body } : {}),
+  });
   if ((res.status === 429 || res.status >= 500) && attempt < 5) {
     const wait = Number(res.headers.get('retry-after') ?? 0) * 1000 || 2000 * attempt;
     console.warn(`  Wikidata HTTP ${res.status}, retrying in ${wait / 1000}s…`);
     await sleep(wait);
-    return getJson<T>(url, attempt + 1);
+    return getJson<T>(url, attempt + 1, body);
   }
   if (!res.ok) throw new Error(`Wikidata HTTP ${res.status} for ${url.slice(0, 120)}…`);
   return (await res.json()) as T;
 }
+
+const sparql = <T>(query: string) => getJson<T>(SPARQL, 1, new URLSearchParams({ format: 'json', query }));
 
 // ---------- 1. Resolve names to QIDs ----------
 
@@ -61,7 +68,7 @@ async function candidatesByLabel(names: string[]): Promise<Map<string, SearchHit
       OPTIONAL { ?item schema:description ?desc . FILTER(LANG(?desc) = "en") }
     }`;
     type B = Record<string, { value: string }>;
-    const json = await getJson<{ results: { bindings: B[] } }>(`${SPARQL}?format=json&query=${encodeURIComponent(query)}`);
+    const json = await sparql<{ results: { bindings: B[] } }>(query);
     for (const b of json.results.bindings) {
       const label = b.name!.value;
       const name = batch.find((n) => n.toLowerCase() === label.toLowerCase()) ?? label;
@@ -149,9 +156,7 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
     const query =
       `SELECT DISTINCT ?s ?p ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } VALUES (?p ?claim ?ps) { ${props} } ` +
       `?s ?claim ?st . ?st ?ps ?o . FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }`;
-    const json = await getJson<{ results: { bindings: Record<string, { value: string }>[] } }>(
-      `${SPARQL}?format=json&query=${encodeURIComponent(query)}`,
-    );
+    const json = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(query);
     for (const b of json.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
       if (id('s') !== id('o')) facts.push({ s: id('s'), p: id('p'), o: id('o') });
@@ -159,9 +164,7 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
     // Places also count as "in" everything further up their chain of P131 (located in), e.g.
     // Manchester → Greater Manchester → North West England → England. Same rule as the live check.
     const chain = `SELECT DISTINCT ?s ?o WHERE { VALUES ?s { ${subjects} } VALUES ?o { ${objects} } ?s wdt:P131/wdt:P131+ ?o . }`;
-    const chained = await getJson<{ results: { bindings: Record<string, { value: string }>[] } }>(
-      `${SPARQL}?format=json&query=${encodeURIComponent(chain)}`,
-    );
+    const chained = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(chain);
     for (const b of chained.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
       if (id('s') !== id('o')) facts.push({ s: id('s'), p: 'P131', o: id('o') });
@@ -173,9 +176,7 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
       `?via wdt:P31 wd:Q3024240 . FILTER(?via != ?s && ?o != ?s) VALUES ?p { ${formerProps} } ` +
       `{ ?via ?p ?o . BIND("forward" AS ?dir) } UNION { ?o ?p ?via . BIND("reverse" AS ?dir) } ` +
       `?via rdfs:label ?viaLabel . FILTER(LANG(?viaLabel) = "en") }`;
-    const viaFormer = await getJson<{ results: { bindings: Record<string, { value: string }>[] } }>(
-      `${SPARQL}?format=json&query=${encodeURIComponent(former)}`,
-    );
+    const viaFormer = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(former);
     for (const b of viaFormer.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
       if (id('via') === id('o')) continue; // that's a direct link already (e.g. Germany → Nazi Germany)
