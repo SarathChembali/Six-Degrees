@@ -2962,7 +2962,7 @@
    "source": "Q10520",
    "target": "Q18656",
    "type": "played_for",
-   "explanation": "David Beckham played for Manchester United F.C..",
+   "explanation": "David Beckham played for Manchester United F.C.",
    "reference": "https://www.wikidata.org/wiki/Q10520#P54",
    "bidirectional": true,
    "reverseType": "player",
@@ -2973,7 +2973,7 @@
    "source": "Q10520",
    "target": "Q483020",
    "type": "played_for",
-   "explanation": "David Beckham played for Paris Saint-Germain F.C..",
+   "explanation": "David Beckham played for Paris Saint-Germain F.C.",
    "reference": "https://www.wikidata.org/wiki/Q10520#P54",
    "bidirectional": true,
    "reverseType": "player",
@@ -3109,7 +3109,7 @@
    "reference": "https://www.wikidata.org/wiki/Q1130849#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "The United Kingdom is home to Liverpool F.C.."
+   "reverseExplanation": "The United Kingdom is home to Liverpool F.C."
   },
   {
    "id": "wd-Q11459-P27-Q30",
@@ -3160,7 +3160,7 @@
    "source": "Q11571",
    "target": "Q18656",
    "type": "played_for",
-   "explanation": "Cristiano Ronaldo played for Manchester United F.C..",
+   "explanation": "Cristiano Ronaldo played for Manchester United F.C.",
    "reference": "https://www.wikidata.org/wiki/Q11571#P54",
    "bidirectional": true,
    "reverseType": "player",
@@ -3633,7 +3633,7 @@
    "source": "Q142794",
    "target": "Q483020",
    "type": "played_for",
-   "explanation": "Neymar played for Paris Saint-Germain F.C..",
+   "explanation": "Neymar played for Paris Saint-Germain F.C.",
    "reference": "https://www.wikidata.org/wiki/Q142794#P54",
    "bidirectional": true,
    "reverseType": "player",
@@ -3660,39 +3660,6 @@
    "bidirectional": true,
    "reverseType": "featured",
    "reverseExplanation": "The International Space Station featured France."
-  },
-  {
-   "id": "wd-Q142-P36-Q84",
-   "source": "Q142",
-   "target": "Q84",
-   "type": "capital",
-   "explanation": "London is the capital of France.",
-   "reference": "https://www.wikidata.org/wiki/Q142#P36",
-   "bidirectional": true,
-   "reverseType": "capital_of",
-   "reverseExplanation": "London is the capital of France."
-  },
-  {
-   "id": "wd-Q142-P47-Q145",
-   "source": "Q142",
-   "target": "Q145",
-   "type": "borders",
-   "explanation": "France shares a border with the United Kingdom.",
-   "reference": "https://www.wikidata.org/wiki/Q142#P47",
-   "bidirectional": true,
-   "reverseType": "borders",
-   "reverseExplanation": "The United Kingdom shares a border with France."
-  },
-  {
-   "id": "wd-Q142-P47-Q155",
-   "source": "Q142",
-   "target": "Q155",
-   "type": "borders",
-   "explanation": "France shares a border with Brazil.",
-   "reference": "https://www.wikidata.org/wiki/Q142#P47",
-   "bidirectional": true,
-   "reverseType": "borders",
-   "reverseExplanation": "Brazil shares a border with France."
   },
   {
    "id": "wd-Q142-P47-Q183",
@@ -3831,11 +3798,11 @@
    "source": "Q148",
    "target": "Q362",
    "type": "featured_as_former_state",
-   "explanation": "Republic of China took part in World War II. Republic of China covered land in present-day China.",
+   "explanation": "Republic of China took part in World War II. Republic of China covered land that is now part of China.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
    "reverseType": "featured_as_former_state",
-   "reverseExplanation": "Republic of China took part in World War II. Republic of China covered land in present-day China."
+   "reverseExplanation": "Republic of China took part in World War II. Republic of China covered land that is now part of China."
   },
   {
    "id": "wd-Q1490-P17-Q17",
@@ -3864,11 +3831,11 @@
    "source": "Q15180",
    "target": "Q159",
    "type": "covered_present_day",
-   "explanation": "The Soviet Union covered land in present-day Russia.",
+   "explanation": "The Soviet Union covered land that is now part of Russia.",
    "reference": "https://www.wikidata.org/wiki/Q15180#P3842",
    "bidirectional": true,
    "reverseType": "former_state",
-   "reverseExplanation": "The Soviet Union covered land in present-day Russia."
+   "reverseExplanation": "The Soviet Union covered land that is now part of Russia."
   },
   {
    "id": "wd-Q15180-P47-Q148",
@@ -3968,6 +3935,17 @@
    "bidirectional": true,
    "reverseType": "featured",
    "reverseExplanation": "The International Space Station featured Brazil."
+  },
+  {
+   "id": "wd-Q155-P47-Q142",
+   "source": "Q155",
+   "target": "Q142",
+   "type": "borders",
+   "explanation": "Brazil shares a border with France.",
+   "reference": "https://www.wikidata.org/wiki/Q155#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "France shares a border with Brazil."
   },
   {
    "id": "wd-Q155-P47-Q414",
@@ -4117,11 +4095,11 @@
    "source": "Q161885",
    "target": "Q145",
    "type": "covered_present_day",
-   "explanation": "Kingdom of Great Britain covered land in present-day the United Kingdom.",
+   "explanation": "Kingdom of Great Britain covered land that is now part of the United Kingdom.",
    "reference": "https://www.wikidata.org/wiki/Q161885#P3842",
    "bidirectional": true,
    "reverseType": "former_state",
-   "reverseExplanation": "Kingdom of Great Britain covered land in present-day the United Kingdom."
+   "reverseExplanation": "Kingdom of Great Britain covered land that is now part of the United Kingdom."
   },
   {
    "id": "wd-Q162797-P22-Q41127",
@@ -4209,7 +4187,7 @@
    "reference": "https://www.wikidata.org/wiki/Q165219#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "The United States is the home country of Robert Downey Jr.."
+   "reverseExplanation": "The United States is the home country of Robert Downey Jr."
   },
   {
    "id": "wd-Q167726-P495-Q30",
@@ -4634,11 +4612,11 @@
    "source": "Q183",
    "target": "Q362",
    "type": "featured_as_former_state",
-   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Germany.",
+   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Germany.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
    "reverseType": "featured_as_former_state",
-   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Germany."
+   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Germany."
   },
   {
    "id": "wd-Q186447-P495-Q30",
@@ -4671,7 +4649,7 @@
    "reference": "https://www.wikidata.org/wiki/Q18656#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "The United Kingdom is home to Manchester United F.C.."
+   "reverseExplanation": "The United Kingdom is home to Manchester United F.C."
   },
   {
    "id": "wd-Q186587-P144-Q8275",
@@ -4788,7 +4766,7 @@
    "source": "Q192724",
    "target": "Q165219",
    "type": "features_actor",
-   "explanation": "Iron Man (film) stars Robert Downey Jr..",
+   "explanation": "Iron Man (film) stars Robert Downey Jr.",
    "reference": "https://www.wikidata.org/wiki/Q192724#P161",
    "bidirectional": true,
    "reverseType": "acted_in",
@@ -4865,7 +4843,7 @@
    "source": "Q19837",
    "target": "Q312",
    "type": "worked_for",
-   "explanation": "Steve Jobs worked for Apple Inc..",
+   "explanation": "Steve Jobs worked for Apple Inc.",
    "reference": "https://www.wikidata.org/wiki/Q19837#P108",
    "bidirectional": true,
    "reverseType": "employed",
@@ -4942,7 +4920,7 @@
    "source": "Q21621995",
    "target": "Q483020",
    "type": "played_for",
-   "explanation": "Kylian Mbappé played for Paris Saint-Germain F.C..",
+   "explanation": "Kylian Mbappé played for Paris Saint-Germain F.C.",
    "reference": "https://www.wikidata.org/wiki/Q21621995#P54",
    "bidirectional": true,
    "reverseType": "player",
@@ -5481,7 +5459,7 @@
    "source": "Q265852",
    "target": "Q312",
    "type": "worked_for",
-   "explanation": "Tim Cook worked for Apple Inc..",
+   "explanation": "Tim Cook worked for Apple Inc.",
    "reference": "https://www.wikidata.org/wiki/Q265852#P108",
    "bidirectional": true,
    "reverseType": "employed",
@@ -5760,7 +5738,7 @@
    "reference": "https://www.wikidata.org/wiki/Q312#P1056",
    "bidirectional": true,
    "reverseType": "made_by",
-   "reverseExplanation": "IPhone is made by Apple Inc.."
+   "reverseExplanation": "IPhone is made by Apple Inc."
   },
   {
    "id": "wd-Q312-P17-Q30",
@@ -5771,7 +5749,7 @@
    "reference": "https://www.wikidata.org/wiki/Q312#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "The United States is home to Apple Inc.."
+   "reverseExplanation": "The United States is home to Apple Inc."
   },
   {
    "id": "wd-Q313-P138-Q47652",
@@ -5811,7 +5789,7 @@
    "source": "Q317521",
    "target": "Q478214",
    "type": "worked_for",
-   "explanation": "Elon Musk worked for Tesla, Inc..",
+   "explanation": "Elon Musk worked for Tesla, Inc.",
    "reference": "https://www.wikidata.org/wiki/Q317521#P108",
    "bidirectional": true,
    "reverseType": "employed",
@@ -6405,11 +6383,11 @@
    "source": "Q36",
    "target": "Q362",
    "type": "featured_as_former_state",
-   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Poland.",
+   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Poland.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
    "reverseType": "featured_as_former_state",
-   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Poland."
+   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Poland."
   },
   {
    "id": "wd-Q37064-P20-Q84",
@@ -6812,11 +6790,11 @@
    "source": "Q40",
    "target": "Q362",
    "type": "featured_as_former_state",
-   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Austria.",
+   "explanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Austria.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
    "reverseType": "featured_as_former_state",
-   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land in present-day Austria."
+   "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Austria."
   },
   {
    "id": "wd-Q41127-P1441-Q35160",
@@ -7329,7 +7307,7 @@
    "source": "Q4653",
    "target": "Q165219",
    "type": "performed_by",
-   "explanation": "Sherlock Holmes was performed by Robert Downey Jr..",
+   "explanation": "Sherlock Holmes was performed by Robert Downey Jr.",
    "reference": "https://www.wikidata.org/wiki/Q4653#P175",
    "bidirectional": true,
    "reverseType": "performed",
@@ -7399,7 +7377,7 @@
    "reference": "https://www.wikidata.org/wiki/Q478214#P138",
    "bidirectional": true,
    "reverseType": "namesake_of",
-   "reverseExplanation": "Nikola Tesla is the namesake of Tesla, Inc.."
+   "reverseExplanation": "Nikola Tesla is the namesake of Tesla, Inc."
   },
   {
    "id": "wd-Q478214-P17-Q30",
@@ -7410,7 +7388,7 @@
    "reference": "https://www.wikidata.org/wiki/Q478214#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "The United States is home to Tesla, Inc.."
+   "reverseExplanation": "The United States is home to Tesla, Inc."
   },
   {
    "id": "wd-Q483020-P159-Q90",
@@ -7432,7 +7410,7 @@
    "reference": "https://www.wikidata.org/wiki/Q483020#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "France is home to Paris Saint-Germain F.C.."
+   "reverseExplanation": "France is home to Paris Saint-Germain F.C."
   },
   {
    "id": "wd-Q4934-P108-Q95",
@@ -7692,7 +7670,7 @@
    "source": "Q615",
    "target": "Q483020",
    "type": "worked_for",
-   "explanation": "Lionel Messi worked for Paris Saint-Germain F.C..",
+   "explanation": "Lionel Messi worked for Paris Saint-Germain F.C.",
    "reference": "https://www.wikidata.org/wiki/Q615#P108",
    "bidirectional": true,
    "reverseType": "employed",
@@ -8202,7 +8180,7 @@
    "reference": "https://www.wikidata.org/wiki/Q8027#P27",
    "bidirectional": true,
    "reverseType": "home_country_of",
-   "reverseExplanation": "The United States is the home country of Martin Luther King Jr.."
+   "reverseExplanation": "The United States is the home country of Martin Luther King Jr."
   },
   {
    "id": "wd-Q80344-P17-Q41",
@@ -8818,7 +8796,7 @@
    "reference": "https://www.wikidata.org/wiki/Q9616#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "The United Kingdom is home to Chelsea F.C.."
+   "reverseExplanation": "The United Kingdom is home to Chelsea F.C."
   },
   {
    "id": "wd-Q9617-P159-Q84",
@@ -8840,7 +8818,7 @@
    "reference": "https://www.wikidata.org/wiki/Q9617#P17",
    "bidirectional": true,
    "reverseType": "location_of",
-   "reverseExplanation": "The United Kingdom is home to Arsenal F.C.."
+   "reverseExplanation": "The United Kingdom is home to Arsenal F.C."
   },
   {
    "id": "wd-Q9671-P27-Q183",
