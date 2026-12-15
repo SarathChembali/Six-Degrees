@@ -41,6 +41,10 @@ describe('wikidataRules', () => {
     for (const p of ['P31', 'P279', 'P21', 'P106', 'P1412', 'P641', 'P30']) expect(ALLOWED_PROPERTY_IDS).not.toContain(p);
   });
 
+  it('does not double the full stop after a name that ends in one', () => {
+    expect(explain('P54', 'forward', 'Neymar', 'Paris Saint-Germain F.C.')!.explanation).toBe('Neymar played for Paris Saint-Germain F.C.');
+  });
+
   it('explains a statement read in either direction', () => {
     expect(explain('P54', 'forward', 'Cristiano Ronaldo', 'Real Madrid CF')!.explanation).toBe(
       'Cristiano Ronaldo played for Real Madrid CF.',
@@ -74,7 +78,10 @@ describe('linkQuery / parseLinks', () => {
 
   it('counts every statement Wikidata does not mark deprecated, not only the preferred one', () => {
     // Auschwitz's preferred country is Poland; "Nazi Germany" is an ordinary statement and still true.
-    expect(linkQuery('Q7318', 'Q7341')).toContain('FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank }');
+    const q = linkQuery('Q7318', 'Q7341');
+    expect(q).toContain('FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank }');
+    // …but a hedged one ("de facto", "allegedly") only when it is the preferred statement.
+    expect(q).toContain('FILTER(EXISTS { ?st a wikibase:BestRank } || NOT EXISTS { ?st pq:P5102|pq:P1480 ?hedge })');
   });
 
   it("also asks about each side's former states, for taking part in things only", () => {
@@ -208,7 +215,7 @@ describe('WikidataChecker', () => {
     expect(r.ok && r.edge).toMatchObject({
       from: 'Q183',
       to: 'Q362',
-      explanation: 'Nazi Germany took part in World War II. Nazi Germany covered land in present-day Germany.',
+      explanation: 'Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Germany.',
       reference: 'https://www.wikidata.org/wiki/Q362#P710',
     });
   });

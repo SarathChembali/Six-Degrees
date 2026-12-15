@@ -2,6 +2,7 @@ import { isValidImage } from '../core/dataset';
 import { cleanCredit, IMAGE_PROPERTIES, pickImageFile, type ImageProperty } from '../core/images';
 import {
   ALLOWED_PROPERTY_IDS,
+  COUNTED_STATEMENT_FILTER,
   FORMER_STATE_PROPERTIES,
   FORMER_STATE_RELATIONS,
   type FormerStateRelation,
@@ -50,9 +51,9 @@ function locationChain(start: EntityId, end: EntityId, hops: number): string {
 /** Wikidata's "historical country": the only kind of item that stands in for a country today. */
 const HISTORICAL_COUNTRY = 'Q3024240';
 
-/** `subject —P→ object` in any statement that isn't deprecated (wdt: alone sees only the best-ranked ones). */
+/** `subject —P→ object` in any statement that counts (wdt: alone sees only the best-ranked ones). */
 function anyRankStatement(subject: string, object: string): string {
-  return `${subject} ?claim ?st . ?st ?ps ${object} . FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank }`;
+  return `${subject} ?claim ?st . ?st ?ps ${object} . ${COUNTED_STATEMENT_FILTER}`;
 }
 
 /** A former state of `country` (bound to ?via), with how Wikidata relates the two (?rel). */
@@ -70,7 +71,7 @@ function formerStatesOf(country: string): string {
  * Builds the one SPARQL query that finds approved facts between two items, in either direction.
  *
  * - Any statement counts unless Wikidata marks it deprecated: Auschwitz was in Nazi Germany even
- *   though its preferred "country" today is Poland.
+ *   though its preferred "country" today is Poland. Hedged ones ("de facto") count only if preferred.
  * - Location also counts through a chain of "located in" (P131) statements, so Manchester → England
  *   holds even though Wikidata records Manchester → Greater Manchester → North West England → England.
  *   The chain is spelled out step by step from the smaller place upward, and the query planner is

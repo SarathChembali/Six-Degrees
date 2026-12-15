@@ -15,7 +15,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { DatasetInput, EntityInput } from '../src/core/types';
-import { ALLOWED_PROPERTY_IDS, FORMER_STATE_PROPERTIES, phrase, type FormerStateRelation } from '../src/core/wikidataRules';
+import { ALLOWED_PROPERTY_IDS, COUNTED_STATEMENT_FILTER, FORMER_STATE_PROPERTIES, phrase, type FormerStateRelation } from '../src/core/wikidataRules';
 import { pickBest, toRelationships, type Fact, type SearchHit, type Seed } from './importLib';
 
 const DATA = resolve(import.meta.dirname, '../data');
@@ -167,7 +167,7 @@ async function fetchFacts(qids: string[]): Promise<Fact[]> {
     const query =
       // Kept in this order (optimizer "None"): each subject's own statements, then keep those pointing at a known entity.
       `SELECT DISTINCT ?s ?p ?o WHERE { hint:Query hint:optimizer "None" . VALUES ?s { ${subjects} } VALUES (?p ?claim ?ps) { ${props} } ` +
-      `?s ?claim ?st . ?st ?ps ?o . ${isKnown('?o')} FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }`;
+      `?s ?claim ?st . ?st ?ps ?o . ${isKnown('?o')} ${COUNTED_STATEMENT_FILTER} }`;
     const json = await sparql<{ results: { bindings: Record<string, { value: string }>[] } }>(query);
     for (const b of json.results.bindings) {
       const id = (k: string) => b[k]!.value.split('/').pop()!;
