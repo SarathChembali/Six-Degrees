@@ -27,6 +27,13 @@
   "license": "Public domain",
   "kind": "photo"
  },
+ "Q103916": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Michael_B_Jordan_-_Sinners_%28cropped%29.jpg/330px-Michael_B_Jordan_-_Sinners_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_B_Jordan_-_Sinners_(cropped).jpg",
+  "credit": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "kind": "photo"
+ },
  "Q1048": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg/330px-Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg",
@@ -205,7 +212,7 @@
  "Q12897": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/330px-Pele_con_brasil_%28cropped%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -373,7 +380,7 @@
  "Q15869": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Freddie_Mercury_at_Sheraton_Hotel_Buenos_Aires.jpg/330px-Freddie_Mercury_at_Sheraton_Hotel_Buenos_Aires.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_at_Sheraton_Hotel_Buenos_Aires.jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -401,7 +408,7 @@
  "Q1615": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/330px-Neil_Armstrong_pose.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -418,6 +425,14 @@
   "credit": "Johann Bayer",
   "license": "Public domain",
   "kind": "photo"
+ },
+ "Q163872": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Batman_in_Justice_League_TV_series.png/330px-Batman_in_Justice_League_TV_series.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Batman_in_Justice_League_TV_series.png",
+  "credit": "DC Kids",
+  "license": "CC BY 3.0",
+  "kind": "photo",
+  "pictured": "Batman"
  },
  "Q165219": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/330px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg",
@@ -499,7 +514,7 @@
  "Q17515": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Argentina_celebrando_copa_%28cropped%29.jpg/330px-Argentina_celebrando_copa_%28cropped%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -586,6 +601,14 @@
   "credit": "Museum of Modern Art Matthew Carter",
   "license": "Public domain",
   "kind": "logo"
+ },
+ "Q188770": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/FameMonsterLogo.png/330px-FameMonsterLogo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:FameMonsterLogo.png",
+  "credit": "Haus Of GaGa, Hedi Slimane",
+  "license": "Public domain",
+  "kind": "photo",
+  "pictured": "The Fame Monster"
  },
  "Q19020": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Red_carpet_Academy_Awards_2009.jpg/330px-Red_carpet_Academy_Awards_2009.jpg",
@@ -832,6 +855,14 @@
   "license": "Public domain",
   "kind": "photo"
  },
+ "Q25442668": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Batman_in_Justice_League_TV_series.png/330px-Batman_in_Justice_League_TV_series.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Batman_in_Justice_League_TV_series.png",
+  "credit": "DC Kids",
+  "license": "CC BY 3.0",
+  "kind": "photo",
+  "pictured": "Batman"
+ },
  "Q255": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/330px-Beethoven.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
@@ -880,6 +911,14 @@
   "credit": "Ferrari",
   "license": "Public domain",
   "kind": "logo"
+ },
+ "Q276": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Esterno_del_teatro_Ariston_Festival_di_Sanremo_2026.jpg/330px-Esterno_del_teatro_Ariston_Festival_di_Sanremo_2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esterno_del_teatro_Ariston_Festival_di_Sanremo_2026.jpg",
+  "credit": "Ferdinando Traversa",
+  "license": "CC BY-SA 4.0",
+  "kind": "photo",
+  "pictured": "Sanremo Music Festival"
  },
  "Q2766": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_17_Pro_Vector.svg/330px-IPhone_17_Pro_Vector.svg.png",
@@ -1325,7 +1364,7 @@
  "Q41506": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Stanford_wordmark_%282012%29.svg/330px-Stanford_wordmark_%282012%29.svg.png",
   "page": "https://commons.wikimedia.org/wiki/File:Stanford_wordmark_(2012).svg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "logo"
  },
@@ -1738,7 +1777,7 @@
  "Q7186": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Marie_Curie_%281900%29_%28cropped%29.jpg/330px-Marie_Curie_%281900%29_%28cropped%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_(1900)_(cropped).jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -1752,14 +1791,14 @@
  "Q720": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/YuanEmperorAlbumGenghisPortrait.jpg/330px-YuanEmperorAlbumGenghisPortrait.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
  "Q7245": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MarkTwain.LOC.jpg/330px-MarkTwain.LOC.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:MarkTwain.LOC.jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -1906,7 +1945,7 @@
  "Q8275": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/P._Oxy._221.jpg/330px-P._Oxy._221.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:P._Oxy._221.jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
@@ -1948,7 +1987,7 @@
  "Q8409": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alexander_the_Great_mosaic_%28cropped%29.jpg/330px-Alexander_the_Great_mosaic_%28cropped%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic_(cropped).jpg",
-  "credit": "Unknown author Unknown author",
+  "credit": "Unknown author",
   "license": "Public domain",
   "kind": "photo"
  },
