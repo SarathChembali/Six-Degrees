@@ -2746,6 +2746,17 @@
    "description": "Historic kingdom on the British Isles (927–1649; 1660–1707)"
   },
   {
+   "id": "Q21",
+   "name": "England",
+   "aliases": [
+    "England, United Kingdom",
+    "England, UK",
+    "ENG"
+   ],
+   "category": "place",
+   "description": "Country in north-west Europe, part of the United Kingdom"
+  },
+  {
    "id": "Q11768",
    "name": "Ancient Egypt",
    "aliases": [
@@ -4174,6 +4185,17 @@
    "reverseExplanation": "South Korea shares a border with Japan."
   },
   {
+   "id": "wd-Q18125-P131-Q21",
+   "source": "Q18125",
+   "target": "Q21",
+   "type": "located_in",
+   "explanation": "Manchester is located in England.",
+   "reference": "https://www.wikidata.org/wiki/Q18125#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "England contains Manchester."
+  },
+  {
    "id": "wd-Q18125-P17-Q145",
    "source": "Q18125",
    "target": "Q145",
@@ -4372,15 +4394,15 @@
    "reverseExplanation": "The United States is where Troy (film) comes from."
   },
   {
-   "id": "wd-Q188740-P159-Q60",
+   "id": "wd-Q188740-P131-Q60",
    "source": "Q188740",
    "target": "Q60",
-   "type": "headquartered_in",
-   "explanation": "The Museum of Modern Art is headquartered in New York City.",
-   "reference": "https://www.wikidata.org/wiki/Q188740#P159",
+   "type": "located_in",
+   "explanation": "The Museum of Modern Art is located in New York City.",
+   "reference": "https://www.wikidata.org/wiki/Q188740#P131",
    "bidirectional": true,
-   "reverseType": "headquarters_of",
-   "reverseExplanation": "New York City is home to the Museum of Modern Art's headquarters."
+   "reverseType": "location_of",
+   "reverseExplanation": "New York City contains the Museum of Modern Art."
   },
   {
    "id": "wd-Q188740-P17-Q30",
@@ -4504,6 +4526,17 @@
    "reverseExplanation": "Napoleon founded the Louvre."
   },
   {
+   "id": "wd-Q19675-P131-Q90",
+   "source": "Q19675",
+   "target": "Q90",
+   "type": "located_in",
+   "explanation": "The Louvre is located in Paris.",
+   "reference": "https://www.wikidata.org/wiki/Q19675#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Paris contains the Louvre."
+  },
+  {
    "id": "wd-Q19675-P17-Q142",
    "source": "Q19675",
    "target": "Q142",
@@ -4623,6 +4656,17 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "The United States is where Thor (film) comes from."
+  },
+  {
+   "id": "wd-Q21-P17-Q145",
+   "source": "Q21",
+   "target": "Q145",
+   "type": "located_in",
+   "explanation": "England is in the United Kingdom.",
+   "reference": "https://www.wikidata.org/wiki/Q21#P17",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "The United Kingdom is home to England."
   },
   {
    "id": "wd-Q220-P17-Q38",
@@ -4823,6 +4867,17 @@
    "reverseExplanation": "The United States is the home country of George Washington."
   },
   {
+   "id": "wd-Q243-P131-Q90",
+   "source": "Q243",
+   "target": "Q90",
+   "type": "located_in",
+   "explanation": "The Eiffel Tower is located in Paris.",
+   "reference": "https://www.wikidata.org/wiki/Q243#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Paris contains the Eiffel Tower."
+  },
+  {
    "id": "wd-Q243-P17-Q142",
    "source": "Q243",
    "target": "Q142",
@@ -4832,6 +4887,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "France is home to the Eiffel Tower."
+  },
+  {
+   "id": "wd-Q24826-P131-Q21",
+   "source": "Q24826",
+   "target": "Q21",
+   "type": "located_in",
+   "explanation": "Liverpool is located in England.",
+   "reference": "https://www.wikidata.org/wiki/Q24826#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "England contains Liverpool."
   },
   {
    "id": "wd-Q24826-P17-Q145",
@@ -5571,6 +5637,17 @@
    "reverseExplanation": "The United States is the home country of Alexander Graham Bell."
   },
   {
+   "id": "wd-Q34433-P131-Q21",
+   "source": "Q34433",
+   "target": "Q21",
+   "type": "located_in",
+   "explanation": "University of Oxford is located in England.",
+   "reference": "https://www.wikidata.org/wiki/Q34433#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "England contains University of Oxford."
+  },
+  {
    "id": "wd-Q34433-P17-Q145",
    "source": "Q34433",
    "target": "Q145",
@@ -5690,6 +5767,17 @@
    "bidirectional": true,
    "reverseType": "home_country_of",
    "reverseExplanation": "The United Kingdom is the home country of Arthur Conan Doyle."
+  },
+  {
+   "id": "wd-Q35794-P131-Q21",
+   "source": "Q35794",
+   "target": "Q21",
+   "type": "located_in",
+   "explanation": "University of Cambridge is located in England.",
+   "reference": "https://www.wikidata.org/wiki/Q35794#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "England contains University of Cambridge."
   },
   {
    "id": "wd-Q35794-P17-Q145",
@@ -6396,6 +6484,17 @@
    "reverseExplanation": "The United States is home to Stanford University."
   },
   {
+   "id": "wd-Q41520-P131-Q21",
+   "source": "Q41520",
+   "target": "Q21",
+   "type": "located_in",
+   "explanation": "The Wimbledon Championships is located in England.",
+   "reference": "https://www.wikidata.org/wiki/Q41520#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "England contains the Wimbledon Championships."
+  },
+  {
    "id": "wd-Q41520-P17-Q145",
    "source": "Q41520",
    "target": "Q145",
@@ -6405,6 +6504,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "The United Kingdom is home to the Wimbledon Championships."
+  },
+  {
+   "id": "wd-Q41567-P495-Q21",
+   "source": "Q41567",
+   "target": "Q21",
+   "type": "from_country",
+   "explanation": "Hamlet comes from England.",
+   "reference": "https://www.wikidata.org/wiki/Q41567#P495",
+   "bidirectional": true,
+   "reverseType": "origin_of",
+   "reverseExplanation": "England is where Hamlet comes from."
   },
   {
    "id": "wd-Q41746-P1441-Q8275",
@@ -7452,6 +7562,17 @@
    "reverseExplanation": "Isis is a parent of Anubis."
   },
   {
+   "id": "wd-Q79961-P131-Q8678",
+   "source": "Q79961",
+   "target": "Q8678",
+   "type": "located_in",
+   "explanation": "Christ the Redeemer is located in Rio de Janeiro.",
+   "reference": "https://www.wikidata.org/wiki/Q79961#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "Rio de Janeiro contains Christ the Redeemer."
+  },
+  {
    "id": "wd-Q79961-P17-Q155",
    "source": "Q79961",
    "target": "Q155",
@@ -7593,6 +7714,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "Vatican City is home to the Sistine Chapel ceiling."
+  },
+  {
+   "id": "wd-Q84-P131-Q21",
+   "source": "Q84",
+   "target": "Q21",
+   "type": "located_in",
+   "explanation": "London is located in England.",
+   "reference": "https://www.wikidata.org/wiki/Q84#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "England contains London."
   },
   {
    "id": "wd-Q84-P17-Q145",
@@ -7824,6 +7956,17 @@
    "bidirectional": true,
    "reverseType": "location_of",
    "reverseExplanation": "India is home to the Taj Mahal."
+  },
+  {
+   "id": "wd-Q9188-P131-Q60",
+   "source": "Q9188",
+   "target": "Q60",
+   "type": "located_in",
+   "explanation": "The Empire State Building is located in New York City.",
+   "reference": "https://www.wikidata.org/wiki/Q9188#P131",
+   "bidirectional": true,
+   "reverseType": "location_of",
+   "reverseExplanation": "New York City contains the Empire State Building."
   },
   {
    "id": "wd-Q9188-P17-Q30",
