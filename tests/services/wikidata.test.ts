@@ -61,6 +61,18 @@ describe('linkQuery / parseLinks', () => {
     expect(q).not.toContain('wdt:P31 ');
   });
 
+  it('also follows chains of "located in" (P131) in both directions', () => {
+    const q = linkQuery('Q18125', 'Q21');
+    expect(q).toContain('wd:Q18125 wdt:P131/wdt:P131+ wd:Q21');
+    expect(q).toContain('wd:Q21 wdt:P131/wdt:P131+ wd:Q18125');
+    expect(linkQuery('Q1', 'Q2', ['P54'])).not.toContain('P131');
+  });
+
+  it('reports a fact found both directly and through a chain only once', () => {
+    const p131 = { p: { value: 'http://www.wikidata.org/prop/direct/P131' }, dir: { value: 'forward' } };
+    expect(parseLinks({ results: { bindings: [p131, p131] } })).toEqual([{ property: 'P131', direction: 'forward' }]);
+  });
+
   it('rejects anything that is not a Wikidata ID (no query injection)', () => {
     expect(() => linkQuery('Q1 } DELETE', 'Q2')).toThrow();
   });

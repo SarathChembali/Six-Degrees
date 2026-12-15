@@ -1308,6 +1308,12 @@
    "qid": "Q179876"
   },
   {
+   "name": "England",
+   "category": "place",
+   "hint": "country",
+   "qid": "Q21"
+  },
+  {
    "name": "Ancient Egypt",
    "category": "place",
    "hint": "civilization",

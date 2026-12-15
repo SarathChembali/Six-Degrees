@@ -22,6 +22,18 @@ describe('known facts players expect (regression)', () => {
   const FRANCE = 'Q142';
   const WORLD_CUP = 'Q19317';
 
+  it('has modern England as well as the historic Kingdom of England, linked to its cities', () => {
+    const ENGLAND = 'Q21';
+    const KINGDOM = 'Q179876';
+    expect(g.getEntity(ENGLAND)?.name).toBe('England');
+    for (const city of ['Q18125', 'Q24826', 'Q84']) {
+      expect(g.getEdge(city, ENGLAND)).toBeDefined();
+      expect(g.getEdge(ENGLAND, city)).toBeDefined();
+    }
+    expect(g.getEdge('Q18125', KINGDOM)).toBeDefined(); // Manchester → Kingdom of England
+    expect(g.getEdge(ENGLAND, 'Q145')).toBeDefined();
+  });
+
   it('links France and the FIFA World Cup in both directions', () => {
     expect(g.getEdge(WORLD_CUP, FRANCE)).toBeDefined();
     expect(g.getEdge(FRANCE, WORLD_CUP)).toBeDefined();

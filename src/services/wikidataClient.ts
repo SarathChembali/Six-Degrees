@@ -20,11 +20,20 @@ export class WikidataUnavailableError extends Error {}
 
 const QID = /^Q\d+$/;
 
-/** Builds the one SPARQL query that finds approved facts between two items, in either direction. */
+/**
+ * Builds the one SPARQL query that finds approved facts between two items, in either direction.
+ * Location also counts through a chain of "located in" (P131) statements, so Manchester → England
+ * holds even though Wikidata records Manchester → Greater Manchester → North West England → England.
+ */
 export function linkQuery(from: EntityId, to: EntityId, properties: readonly string[] = ALLOWED_PROPERTY_IDS): string {
   if (!QID.test(from) || !QID.test(to)) throw new Error(`Not a Wikidata ID: ${from} / ${to}`);
   const values = properties.map((p) => `wdt:${p}`).join(' ');
-  return `SELECT ?p ?dir WHERE { VALUES ?p { ${values} } { wd:${from} ?p wd:${to} . BIND("forward" AS ?dir) } UNION { wd:${to} ?p wd:${from} . BIND("reverse" AS ?dir) } }`;
+  const direct = `{ VALUES ?p { ${values} } { wd:${from} ?p wd:${to} . BIND("forward" AS ?dir) } UNION { wd:${to} ?p wd:${from} . BIND("reverse" AS ?dir) } }`;
+  if (!properties.includes('P131')) return `SELECT ?p ?dir WHERE { ${direct} }`;
+  const chain =
+    `{ wd:${from} wdt:P131/wdt:P131+ wd:${to} . BIND(wdt:P131 AS ?p) BIND("forward" AS ?dir) }` +
+    ` UNION { wd:${to} wdt:P131/wdt:P131+ wd:${from} . BIND(wdt:P131 AS ?p) BIND("reverse" AS ?dir) }`;
+  return `SELECT DISTINCT ?p ?dir WHERE { ${direct} UNION ${chain} }`;
 }
 
 interface SparqlResponse {
@@ -117,6 +126,7 @@ export function parseLinks(json: SparqlResponse): WikidataLink[] {
     const direction = b.dir?.value;
     if (!ALLOWED_PROPERTY_IDS.includes(property)) continue;
     if (direction !== 'forward' && direction !== 'reverse') continue;
+    if (links.some((l) => l.property === property && l.direction === direction)) continue;
     links.push({ property, direction });
   }
   const rank = (l: WikidataLink) => ALLOWED_PROPERTY_IDS.indexOf(l.property) * 2 + (l.direction === 'forward' ? 0 : 1);
