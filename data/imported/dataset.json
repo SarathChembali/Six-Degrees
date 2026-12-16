@@ -3112,6 +3112,17 @@
    "reverseExplanation": "Jupiter (god) is Mars (god)'s father."
   },
   {
+   "id": "wd-Q112-P460-Q40901",
+   "source": "Q112",
+   "target": "Q40901",
+   "type": "same_as",
+   "explanation": "Mars (god) is identified with Ares.",
+   "reference": "https://www.wikidata.org/wiki/Q112#P460",
+   "bidirectional": true,
+   "reverseType": "same_as",
+   "reverseExplanation": "Ares is identified with Mars (god)."
+  },
+  {
    "id": "wd-Q1130849-P159-Q24826",
    "source": "Q1130849",
    "target": "Q24826",
@@ -3165,6 +3176,28 @@
    "bidirectional": true,
    "reverseType": "father_of",
    "reverseExplanation": "Jupiter (god) is Mercury (god)'s father."
+  },
+  {
+   "id": "wd-Q1150-P460-Q41484",
+   "source": "Q1150",
+   "target": "Q41484",
+   "type": "same_as",
+   "explanation": "Mercury (god) is identified with Hermes.",
+   "reference": "https://www.wikidata.org/wiki/Q1150#P460",
+   "bidirectional": true,
+   "reverseType": "same_as",
+   "reverseExplanation": "Hermes is identified with Mercury (god)."
+  },
+  {
+   "id": "wd-Q1150-P460-Q43610",
+   "source": "Q1150",
+   "target": "Q43610",
+   "type": "same_as",
+   "explanation": "Mercury (god) is identified with Odin.",
+   "reference": "https://www.wikidata.org/wiki/Q1150#P460",
+   "bidirectional": true,
+   "reverseType": "same_as",
+   "reverseExplanation": "Odin is identified with Mercury (god)."
   },
   {
    "id": "wd-Q11571-P1344-Q19317-edition",
@@ -3772,17 +3805,6 @@
    "reverseExplanation": "The International Space Station featured France."
   },
   {
-   "id": "wd-Q142-P47-Q155",
-   "source": "Q142",
-   "target": "Q155",
-   "type": "borders",
-   "explanation": "France shares a border with Brazil.",
-   "reference": "https://www.wikidata.org/wiki/Q142#P47",
-   "bidirectional": true,
-   "reverseType": "borders",
-   "reverseExplanation": "Brazil shares a border with France."
-  },
-  {
    "id": "wd-Q142-P47-Q183",
    "source": "Q142",
    "target": "Q183",
@@ -3919,11 +3941,11 @@
    "source": "Q148",
    "target": "Q362",
    "type": "participated_in_as_former_state",
-   "explanation": "Republic of China took part in World War II. Republic of China covered land that is now part of China.",
+   "explanation": "Republic of China took part in World War II. China succeeded Republic of China.",
    "reference": "https://www.wikidata.org/wiki/Q362#P710",
    "bidirectional": true,
    "reverseType": "participated_in_as_former_state",
-   "reverseExplanation": "Republic of China took part in World War II. Republic of China covered land that is now part of China."
+   "reverseExplanation": "Republic of China took part in World War II. China succeeded Republic of China."
   },
   {
    "id": "wd-Q1490-P17-Q17",
@@ -4056,6 +4078,17 @@
    "bidirectional": true,
    "reverseType": "featured",
    "reverseExplanation": "The International Space Station featured Brazil."
+  },
+  {
+   "id": "wd-Q155-P47-Q142",
+   "source": "Q155",
+   "target": "Q142",
+   "type": "borders",
+   "explanation": "Brazil shares a border with France.",
+   "reference": "https://www.wikidata.org/wiki/Q155#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "France shares a border with Brazil."
   },
   {
    "id": "wd-Q155-P47-Q414",
@@ -6379,6 +6412,28 @@
    "reverseExplanation": "Aphrodite was in a relationship with Zeus."
   },
   {
+   "id": "wd-Q34201-P460-Q42952",
+   "source": "Q34201",
+   "target": "Q42952",
+   "type": "same_as",
+   "explanation": "Zeus is identified with Thor.",
+   "reference": "https://www.wikidata.org/wiki/Q34201#P460",
+   "bidirectional": true,
+   "reverseType": "same_as",
+   "reverseExplanation": "Thor is identified with Zeus."
+  },
+  {
+   "id": "wd-Q34201-P460-Q4649",
+   "source": "Q34201",
+   "target": "Q4649",
+   "type": "same_as",
+   "explanation": "Zeus is identified with Jupiter (god).",
+   "reference": "https://www.wikidata.org/wiki/Q34201#P460",
+   "bidirectional": true,
+   "reverseType": "same_as",
+   "reverseExplanation": "Jupiter (god) is identified with Zeus."
+  },
+  {
    "id": "wd-Q34286-P27-Q30",
    "source": "Q34286",
    "target": "Q30",
@@ -6553,6 +6608,17 @@
    "bidirectional": true,
    "reverseType": "partner_of",
    "reverseExplanation": "Hermes was in a relationship with Aphrodite."
+  },
+  {
+   "id": "wd-Q35500-P460-Q47652",
+   "source": "Q35500",
+   "target": "Q47652",
+   "type": "same_as",
+   "explanation": "Aphrodite is identified with Venus (goddess).",
+   "reference": "https://www.wikidata.org/wiki/Q35500#P460",
+   "bidirectional": true,
+   "reverseType": "same_as",
+   "reverseExplanation": "Venus (goddess) is identified with Aphrodite."
   },
   {
    "id": "wd-Q355-P112-Q36215",
@@ -7039,15 +7105,15 @@
    "reverseExplanation": "Austria shares a border with Italy."
   },
   {
-   "id": "wd-Q3954-P3373-Q4649",
+   "id": "wd-Q3954-P460-Q41127",
    "source": "Q3954",
-   "target": "Q4649",
-   "type": "sibling_of",
-   "explanation": "Neptune (god) and Jupiter (god) are siblings.",
-   "reference": "https://www.wikidata.org/wiki/Q3954#P3373",
+   "target": "Q41127",
+   "type": "same_as",
+   "explanation": "Neptune (god) is identified with Poseidon.",
+   "reference": "https://www.wikidata.org/wiki/Q3954#P460",
    "bidirectional": true,
-   "reverseType": "sibling_of",
-   "reverseExplanation": "Neptune (god) and Jupiter (god) are siblings."
+   "reverseType": "same_as",
+   "reverseExplanation": "Poseidon is identified with Neptune (god)."
   },
   {
    "id": "wd-Q39-P1344-Q25271",
@@ -7631,6 +7697,28 @@
    "bidirectional": true,
    "reverseType": "married_to",
    "reverseExplanation": "Isis is or was married to Osiris."
+  },
+  {
+   "id": "wd-Q4649-P3373-Q3954",
+   "source": "Q4649",
+   "target": "Q3954",
+   "type": "sibling_of",
+   "explanation": "Jupiter (god) and Neptune (god) are siblings.",
+   "reference": "https://www.wikidata.org/wiki/Q4649#P3373",
+   "bidirectional": true,
+   "reverseType": "sibling_of",
+   "reverseExplanation": "Jupiter (god) and Neptune (god) are siblings."
+  },
+  {
+   "id": "wd-Q4649-P460-Q42952",
+   "source": "Q4649",
+   "target": "Q42952",
+   "type": "same_as",
+   "explanation": "Jupiter (god) is identified with Thor.",
+   "reference": "https://www.wikidata.org/wiki/Q4649#P460",
+   "bidirectional": true,
+   "reverseType": "same_as",
+   "reverseExplanation": "Thor is identified with Jupiter (god)."
   },
   {
    "id": "wd-Q4653-P170-Q35610",
