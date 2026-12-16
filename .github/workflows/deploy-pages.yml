@@ -1,0 +1,46 @@
+name: Deploy to GitHub Pages
+# Builds the game and publishes it at https://sarathchembali.github.io/Six-Degrees/ on every push to main.
+# One-time setup: repository Settings → Pages → Source: "GitHub Actions".
+# Testing mode (check log): open the site with ?debug at the end of the address; ?debug=off hides it.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      # The site lives under /Six-Degrees/, not at the root of the domain.
+      - run: npm run build -- --base=/Six-Degrees/
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true # switches Pages on if the token may; otherwise do the one-time setup above
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
