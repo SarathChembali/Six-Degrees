@@ -3563,6 +3563,17 @@
    "reverseExplanation": "Christopher Nolan directed Interstellar."
   },
   {
+   "id": "wd-Q13417189-P915-Q65",
+   "source": "Q13417189",
+   "target": "Q65",
+   "type": "filmed_in",
+   "explanation": "Interstellar was filmed in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q13417189#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Interstellar was filmed in Los Angeles."
+  },
+  {
    "id": "wd-Q134773-P161-Q1203",
    "source": "Q134773",
    "target": "Q1203",
@@ -3605,6 +3616,28 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "The United States is where Forrest Gump comes from."
+  },
+  {
+   "id": "wd-Q134773-P674-Q303",
+   "source": "Q134773",
+   "target": "Q303",
+   "type": "features_character",
+   "explanation": "Elvis Presley is a character in Forrest Gump.",
+   "reference": "https://www.wikidata.org/wiki/Q134773#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Elvis Presley is a character in Forrest Gump."
+  },
+  {
+   "id": "wd-Q134773-P840-Q60",
+   "source": "Q134773",
+   "target": "Q60",
+   "type": "set_in",
+   "explanation": "Forrest Gump is set in New York City.",
+   "reference": "https://www.wikidata.org/wiki/Q134773#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Forrest Gump is set in New York City."
   },
   {
    "id": "wd-Q13909-P19-Q65",
@@ -3737,6 +3770,17 @@
    "bidirectional": true,
    "reverseType": "featured",
    "reverseExplanation": "The International Space Station featured France."
+  },
+  {
+   "id": "wd-Q142-P47-Q155",
+   "source": "Q142",
+   "target": "Q155",
+   "type": "borders",
+   "explanation": "France shares a border with Brazil.",
+   "reference": "https://www.wikidata.org/wiki/Q142#P47",
+   "bidirectional": true,
+   "reverseType": "borders",
+   "reverseExplanation": "Brazil shares a border with France."
   },
   {
    "id": "wd-Q142-P47-Q183",
@@ -4014,17 +4058,6 @@
    "reverseExplanation": "The International Space Station featured Brazil."
   },
   {
-   "id": "wd-Q155-P47-Q142",
-   "source": "Q155",
-   "target": "Q142",
-   "type": "borders",
-   "explanation": "Brazil shares a border with France.",
-   "reference": "https://www.wikidata.org/wiki/Q155#P47",
-   "bidirectional": true,
-   "reverseType": "borders",
-   "reverseExplanation": "France shares a border with Brazil."
-  },
-  {
    "id": "wd-Q155-P47-Q414",
    "source": "Q155",
    "target": "Q414",
@@ -4254,6 +4287,28 @@
    "bidirectional": true,
    "reverseType": "directed",
    "reverseExplanation": "Christopher Nolan directed The Dark Knight."
+  },
+  {
+   "id": "wd-Q163872-P915-Q1297",
+   "source": "Q163872",
+   "target": "Q1297",
+   "type": "filmed_in",
+   "explanation": "The Dark Knight was filmed in Chicago.",
+   "reference": "https://www.wikidata.org/wiki/Q163872#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "The Dark Knight was filmed in Chicago."
+  },
+  {
+   "id": "wd-Q163872-P915-Q65",
+   "source": "Q163872",
+   "target": "Q65",
+   "type": "filmed_in",
+   "explanation": "The Dark Knight was filmed in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q163872#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "The Dark Knight was filmed in Los Angeles."
   },
   {
    "id": "wd-Q165219-P27-Q30",
@@ -4817,6 +4872,61 @@
    "reverseExplanation": "The United States is where Troy (film) comes from."
   },
   {
+   "id": "wd-Q186587-P674-Q41746",
+   "source": "Q186587",
+   "target": "Q41746",
+   "type": "features_character",
+   "explanation": "Achilles is a character in Troy (film).",
+   "reference": "https://www.wikidata.org/wiki/Q186587#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Achilles is a character in Troy (film)."
+  },
+  {
+   "id": "wd-Q186587-P674-Q47231",
+   "source": "Q186587",
+   "target": "Q47231",
+   "type": "features_character",
+   "explanation": "Odysseus is a character in Troy (film).",
+   "reference": "https://www.wikidata.org/wiki/Q186587#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Odysseus is a character in Troy (film)."
+  },
+  {
+   "id": "wd-Q186587-P840-Q11772",
+   "source": "Q186587",
+   "target": "Q11772",
+   "type": "set_in",
+   "explanation": "Troy (film) is set in Ancient Greece.",
+   "reference": "https://www.wikidata.org/wiki/Q186587#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Troy (film) is set in Ancient Greece."
+  },
+  {
+   "id": "wd-Q186587-P915-Q96",
+   "source": "Q186587",
+   "target": "Q96",
+   "type": "filmed_in",
+   "explanation": "Troy (film) was filmed in Mexico.",
+   "reference": "https://www.wikidata.org/wiki/Q186587#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Troy (film) was filmed in Mexico."
+  },
+  {
+   "id": "wd-Q186587-P921-Q42937",
+   "source": "Q186587",
+   "target": "Q42937",
+   "type": "about",
+   "explanation": "Troy (film) is about the Trojan War.",
+   "reference": "https://www.wikidata.org/wiki/Q186587#P921",
+   "bidirectional": true,
+   "reverseType": "subject_of",
+   "reverseExplanation": "Troy (film) is about the Trojan War."
+  },
+  {
    "id": "wd-Q188740-P131-Q60",
    "source": "Q188740",
    "target": "Q60",
@@ -4894,6 +5004,17 @@
    "reverseExplanation": "Robert Downey Jr. acted in Iron Man (film)."
   },
   {
+   "id": "wd-Q192724-P272-Q367466",
+   "source": "Q192724",
+   "target": "Q367466",
+   "type": "produced_by",
+   "explanation": "Iron Man (film) was produced by Marvel Studios.",
+   "reference": "https://www.wikidata.org/wiki/Q192724#P272",
+   "bidirectional": true,
+   "reverseType": "produced",
+   "reverseExplanation": "Marvel Studios produced Iron Man (film)."
+  },
+  {
    "id": "wd-Q192724-P495-Q30",
    "source": "Q192724",
    "target": "Q30",
@@ -4903,6 +5024,17 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "The United States is where Iron Man (film) comes from."
+  },
+  {
+   "id": "wd-Q192724-P840-Q65",
+   "source": "Q192724",
+   "target": "Q65",
+   "type": "set_in",
+   "explanation": "Iron Man (film) is set in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q192724#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Iron Man (film) is set in Los Angeles."
   },
   {
    "id": "wd-Q193701-P17-Q30",
@@ -5015,6 +5147,17 @@
    "reverseExplanation": "The United Kingdom is where Nineteen Eighty-Four comes from."
   },
   {
+   "id": "wd-Q208460-P840-Q84",
+   "source": "Q208460",
+   "target": "Q84",
+   "type": "set_in",
+   "explanation": "Nineteen Eighty-Four is set in London.",
+   "reference": "https://www.wikidata.org/wiki/Q208460#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Nineteen Eighty-Four is set in London."
+  },
+  {
    "id": "wd-Q21621995-P1344-Q19317-edition",
    "source": "Q21621995",
    "target": "Q19317",
@@ -5081,6 +5224,17 @@
    "reverseExplanation": "Chris Hemsworth acted in Thor (film)."
   },
   {
+   "id": "wd-Q217020-P272-Q367466",
+   "source": "Q217020",
+   "target": "Q367466",
+   "type": "produced_by",
+   "explanation": "Thor (film) was produced by Marvel Studios.",
+   "reference": "https://www.wikidata.org/wiki/Q217020#P272",
+   "bidirectional": true,
+   "reverseType": "produced",
+   "reverseExplanation": "Marvel Studios produced Thor (film)."
+  },
+  {
    "id": "wd-Q217020-P495-Q30",
    "source": "Q217020",
    "target": "Q30",
@@ -5090,6 +5244,17 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "The United States is where Thor (film) comes from."
+  },
+  {
+   "id": "wd-Q217020-P915-Q65",
+   "source": "Q217020",
+   "target": "Q65",
+   "type": "filmed_in",
+   "explanation": "Thor (film) was filmed in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q217020#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Thor (film) was filmed in Los Angeles."
   },
   {
    "id": "wd-Q21-P17-Q145",
@@ -5301,6 +5466,39 @@
    "reverseExplanation": "The United States is where Game of Thrones comes from."
   },
   {
+   "id": "wd-Q23572-P915-Q145",
+   "source": "Q23572",
+   "target": "Q145",
+   "type": "filmed_in",
+   "explanation": "Game of Thrones was filmed in the United Kingdom.",
+   "reference": "https://www.wikidata.org/wiki/Q23572#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Game of Thrones was filmed in the United Kingdom."
+  },
+  {
+   "id": "wd-Q23572-P915-Q16",
+   "source": "Q23572",
+   "target": "Q16",
+   "type": "filmed_in",
+   "explanation": "Game of Thrones was filmed in Canada.",
+   "reference": "https://www.wikidata.org/wiki/Q23572#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Game of Thrones was filmed in Canada."
+  },
+  {
+   "id": "wd-Q23572-P915-Q29",
+   "source": "Q23572",
+   "target": "Q29",
+   "type": "filmed_in",
+   "explanation": "Game of Thrones was filmed in Spain.",
+   "reference": "https://www.wikidata.org/wiki/Q23572#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Game of Thrones was filmed in Spain."
+  },
+  {
    "id": "wd-Q237-P47-Q38",
    "source": "Q237",
    "target": "Q38",
@@ -5464,6 +5662,61 @@
    "bidirectional": true,
    "reverseType": "directed",
    "reverseExplanation": "Christopher Nolan directed Inception."
+  },
+  {
+   "id": "wd-Q25188-P840-Q408",
+   "source": "Q25188",
+   "target": "Q408",
+   "type": "set_in",
+   "explanation": "Inception is set in Australia.",
+   "reference": "https://www.wikidata.org/wiki/Q25188#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Inception is set in Australia."
+  },
+  {
+   "id": "wd-Q25188-P840-Q65",
+   "source": "Q25188",
+   "target": "Q65",
+   "type": "set_in",
+   "explanation": "Inception is set in Los Angeles.",
+   "reference": "https://www.wikidata.org/wiki/Q25188#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Inception is set in Los Angeles."
+  },
+  {
+   "id": "wd-Q25188-P840-Q90",
+   "source": "Q25188",
+   "target": "Q90",
+   "type": "set_in",
+   "explanation": "Inception is set in Paris.",
+   "reference": "https://www.wikidata.org/wiki/Q25188#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Inception is set in Paris."
+  },
+  {
+   "id": "wd-Q25188-P915-Q1490",
+   "source": "Q25188",
+   "target": "Q1490",
+   "type": "filmed_in",
+   "explanation": "Inception was filmed in Tokyo.",
+   "reference": "https://www.wikidata.org/wiki/Q25188#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Inception was filmed in Tokyo."
+  },
+  {
+   "id": "wd-Q25188-P915-Q17",
+   "source": "Q25188",
+   "target": "Q17",
+   "type": "filmed_in",
+   "explanation": "Inception was filmed in Japan.",
+   "reference": "https://www.wikidata.org/wiki/Q25188#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Inception was filmed in Japan."
   },
   {
    "id": "wd-Q25191-P27-Q145",
@@ -6082,28 +6335,6 @@
    "reverseExplanation": "The United States is home to Hollywood."
   },
   {
-   "id": "wd-Q34201-P1441-Q35160",
-   "source": "Q34201",
-   "target": "Q35160",
-   "type": "appears_in",
-   "explanation": "Zeus appears in the Odyssey.",
-   "reference": "https://www.wikidata.org/wiki/Q34201#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Odyssey features Zeus."
-  },
-  {
-   "id": "wd-Q34201-P1441-Q8275",
-   "source": "Q34201",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Zeus appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q34201#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Zeus."
-  },
-  {
    "id": "wd-Q34201-P26-Q38012",
    "source": "Q34201",
    "target": "Q38012",
@@ -6234,6 +6465,61 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "Ancient Greece is where the Odyssey comes from."
+  },
+  {
+   "id": "wd-Q35160-P674-Q34201",
+   "source": "Q35160",
+   "target": "Q34201",
+   "type": "features_character",
+   "explanation": "Zeus is a character in the Odyssey.",
+   "reference": "https://www.wikidata.org/wiki/Q35160#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Zeus is a character in the Odyssey."
+  },
+  {
+   "id": "wd-Q35160-P674-Q37122",
+   "source": "Q35160",
+   "target": "Q37122",
+   "type": "features_character",
+   "explanation": "Athena is a character in the Odyssey.",
+   "reference": "https://www.wikidata.org/wiki/Q35160#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Athena is a character in the Odyssey."
+  },
+  {
+   "id": "wd-Q35160-P674-Q41127",
+   "source": "Q35160",
+   "target": "Q41127",
+   "type": "features_character",
+   "explanation": "Poseidon is a character in the Odyssey.",
+   "reference": "https://www.wikidata.org/wiki/Q35160#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Poseidon is a character in the Odyssey."
+  },
+  {
+   "id": "wd-Q35160-P674-Q41484",
+   "source": "Q35160",
+   "target": "Q41484",
+   "type": "features_character",
+   "explanation": "Hermes is a character in the Odyssey.",
+   "reference": "https://www.wikidata.org/wiki/Q35160#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Hermes is a character in the Odyssey."
+  },
+  {
+   "id": "wd-Q35160-P674-Q47231",
+   "source": "Q35160",
+   "target": "Q47231",
+   "type": "features_character",
+   "explanation": "Odysseus is a character in the Odyssey.",
+   "reference": "https://www.wikidata.org/wiki/Q35160#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Odysseus is a character in the Odyssey."
   },
   {
    "id": "wd-Q35332-P27-Q30",
@@ -6544,28 +6830,6 @@
    "reverseExplanation": "The United Kingdom is the home country of Alexander Fleming."
   },
   {
-   "id": "wd-Q37122-P1441-Q35160",
-   "source": "Q37122",
-   "target": "Q35160",
-   "type": "appears_in",
-   "explanation": "Athena appears in the Odyssey.",
-   "reference": "https://www.wikidata.org/wiki/Q37122#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Odyssey features Athena."
-  },
-  {
-   "id": "wd-Q37122-P1441-Q8275",
-   "source": "Q37122",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Athena appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q37122#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Athena."
-  },
-  {
    "id": "wd-Q37122-P22-Q34201",
    "source": "Q37122",
    "target": "Q34201",
@@ -6597,17 +6861,6 @@
    "bidirectional": true,
    "reverseType": "father_of",
    "reverseExplanation": "Zeus is Apollo's father."
-  },
-  {
-   "id": "wd-Q38012-P1441-Q8275",
-   "source": "Q38012",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Hera appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q38012#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Hera."
   },
   {
    "id": "wd-Q38012-P3373-Q41127",
@@ -6863,17 +7116,6 @@
    "reverseExplanation": "Elizabeth II is or was head of state of Australia."
   },
   {
-   "id": "wd-Q40901-P1441-Q8275",
-   "source": "Q40901",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Ares appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q40901#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Ares."
-  },
-  {
    "id": "wd-Q40901-P22-Q34201",
    "source": "Q40901",
    "target": "Q34201",
@@ -6927,28 +7169,6 @@
    "bidirectional": true,
    "reverseType": "participated_in_as_former_state",
    "reverseExplanation": "Nazi Germany took part in World War II. Nazi Germany covered land that is now part of Austria."
-  },
-  {
-   "id": "wd-Q41127-P1441-Q35160",
-   "source": "Q41127",
-   "target": "Q35160",
-   "type": "appears_in",
-   "explanation": "Poseidon appears in the Odyssey.",
-   "reference": "https://www.wikidata.org/wiki/Q41127#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Odyssey features Poseidon."
-  },
-  {
-   "id": "wd-Q41127-P1441-Q8275",
-   "source": "Q41127",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Poseidon appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q41127#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Poseidon."
   },
   {
    "id": "wd-Q41127-P3373-Q41410",
@@ -7017,28 +7237,6 @@
    "reverseExplanation": "Chicago Bulls's players have included Michael Jordan."
   },
   {
-   "id": "wd-Q41484-P1441-Q35160",
-   "source": "Q41484",
-   "target": "Q35160",
-   "type": "appears_in",
-   "explanation": "Hermes appears in the Odyssey.",
-   "reference": "https://www.wikidata.org/wiki/Q41484#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Odyssey features Hermes."
-  },
-  {
-   "id": "wd-Q41484-P1441-Q8275",
-   "source": "Q41484",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Hermes appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q41484#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Hermes."
-  },
-  {
    "id": "wd-Q41484-P22-Q34201",
    "source": "Q41484",
    "target": "Q34201",
@@ -7103,17 +7301,6 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "England is where Hamlet comes from."
-  },
-  {
-   "id": "wd-Q41746-P1441-Q8275",
-   "source": "Q41746",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Achilles appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q41746#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Achilles."
   },
   {
    "id": "wd-Q41-P463-Q42262",
@@ -7314,6 +7501,28 @@
    "reverseExplanation": "The United States is where Titanic comes from."
   },
   {
+   "id": "wd-Q44578-P840-Q60",
+   "source": "Q44578",
+   "target": "Q60",
+   "type": "set_in",
+   "explanation": "Titanic is set in New York City.",
+   "reference": "https://www.wikidata.org/wiki/Q44578#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Titanic is set in New York City."
+  },
+  {
+   "id": "wd-Q44578-P915-Q96",
+   "source": "Q44578",
+   "target": "Q96",
+   "type": "filmed_in",
+   "explanation": "Titanic was filmed in Mexico.",
+   "reference": "https://www.wikidata.org/wiki/Q44578#P915",
+   "bidirectional": true,
+   "reverseType": "filming_location_of",
+   "reverseExplanation": "Titanic was filmed in Mexico."
+  },
+  {
    "id": "wd-Q45178-P17-Q408",
    "source": "Q45178",
    "target": "Q408",
@@ -7444,28 +7653,6 @@
    "bidirectional": true,
    "reverseType": "performed",
    "reverseExplanation": "Robert Downey Jr. performed Sherlock Holmes."
-  },
-  {
-   "id": "wd-Q47231-P1441-Q35160",
-   "source": "Q47231",
-   "target": "Q35160",
-   "type": "appears_in",
-   "explanation": "Odysseus appears in the Odyssey.",
-   "reference": "https://www.wikidata.org/wiki/Q47231#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Odyssey features Odysseus."
-  },
-  {
-   "id": "wd-Q47231-P1441-Q8275",
-   "source": "Q47231",
-   "target": "Q8275",
-   "type": "appears_in",
-   "explanation": "Odysseus appears in the Iliad.",
-   "reference": "https://www.wikidata.org/wiki/Q47231#P1441",
-   "bidirectional": true,
-   "reverseType": "features",
-   "reverseExplanation": "The Iliad features Odysseus."
   },
   {
    "id": "wd-Q47447-P27-Q145",
@@ -8392,6 +8579,94 @@
    "reverseExplanation": "Ancient Greece is where the Iliad comes from."
   },
   {
+   "id": "wd-Q8275-P674-Q34201",
+   "source": "Q8275",
+   "target": "Q34201",
+   "type": "features_character",
+   "explanation": "Zeus is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Zeus is a character in the Iliad."
+  },
+  {
+   "id": "wd-Q8275-P674-Q37122",
+   "source": "Q8275",
+   "target": "Q37122",
+   "type": "features_character",
+   "explanation": "Athena is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Athena is a character in the Iliad."
+  },
+  {
+   "id": "wd-Q8275-P674-Q38012",
+   "source": "Q8275",
+   "target": "Q38012",
+   "type": "features_character",
+   "explanation": "Hera is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Hera is a character in the Iliad."
+  },
+  {
+   "id": "wd-Q8275-P674-Q40901",
+   "source": "Q8275",
+   "target": "Q40901",
+   "type": "features_character",
+   "explanation": "Ares is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Ares is a character in the Iliad."
+  },
+  {
+   "id": "wd-Q8275-P674-Q41127",
+   "source": "Q8275",
+   "target": "Q41127",
+   "type": "features_character",
+   "explanation": "Poseidon is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Poseidon is a character in the Iliad."
+  },
+  {
+   "id": "wd-Q8275-P674-Q41484",
+   "source": "Q8275",
+   "target": "Q41484",
+   "type": "features_character",
+   "explanation": "Hermes is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Hermes is a character in the Iliad."
+  },
+  {
+   "id": "wd-Q8275-P674-Q41746",
+   "source": "Q8275",
+   "target": "Q41746",
+   "type": "features_character",
+   "explanation": "Achilles is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Achilles is a character in the Iliad."
+  },
+  {
+   "id": "wd-Q8275-P674-Q47231",
+   "source": "Q8275",
+   "target": "Q47231",
+   "type": "features_character",
+   "explanation": "Odysseus is a character in the Iliad.",
+   "reference": "https://www.wikidata.org/wiki/Q8275#P674",
+   "bidirectional": true,
+   "reverseType": "character_in",
+   "reverseExplanation": "Odysseus is a character in the Iliad."
+  },
+  {
    "id": "wd-Q83186-P495-Q179876",
    "source": "Q83186",
    "target": "Q179876",
@@ -8412,6 +8687,17 @@
    "bidirectional": true,
    "reverseType": "origin_of",
    "reverseExplanation": "The United Kingdom is where Harry Potter comes from."
+  },
+  {
+   "id": "wd-Q8337-P840-Q21",
+   "source": "Q8337",
+   "target": "Q21",
+   "type": "set_in",
+   "explanation": "Harry Potter is set in England.",
+   "reference": "https://www.wikidata.org/wiki/Q8337#P840",
+   "bidirectional": true,
+   "reverseType": "setting_of",
+   "reverseExplanation": "Harry Potter is set in England."
   },
   {
    "id": "wd-Q844675-P17-Q237",
