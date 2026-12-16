@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  actions: write # to ask for a Pages deploy afterwards
 
 jobs:
   import:
@@ -44,3 +45,8 @@ jobs:
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Data: import from Wikidata"
           git push
+      # Commits made by this workflow don't start other workflows, so ask for the deploy explicitly.
+      - name: Redeploy the site
+        run: gh workflow run deploy-pages.yml --ref main --repo "${{ github.repository }}"
+        env:
+          GH_TOKEN: ${{ github.token }}
