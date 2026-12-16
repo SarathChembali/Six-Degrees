@@ -79,14 +79,15 @@ export class CheckLog {
 }
 
 /** One entry as plain text: what a person would want in a bug report. */
-export function formatEntry(e: CheckLogEntry, { withQuery = true } = {}): string {
+// The query itself is left out: it is several thousand characters, and the IDs are enough to rebuild it
+// (linkQuery). The panel still links to it.
+export function formatEntry(e: CheckLogEntry): string {
   const lines = [`#${e.n} ${e.at}  ${e.fromName} (${e.from}) → ${e.toName} (${e.to})`, `  ${RESULT_WORDS[e.result]} in ${seconds(e.ms)}`];
   if (e.explanation) lines.push(`  "${e.explanation}"`);
   for (const t of e.trace) {
     const head = `  ${t.checker}: ${t.outcome}${t.checker === 'wikidata' ? ` in ${seconds(t.ms)}${t.cached ? ' (cached)' : ''}` : ''}`;
     lines.push(t.problem ? `${head} — ${t.problem}` : head);
     for (const f of t.found ?? []) lines.push(`    found: ${f}`);
-    if (t.queryUrl && withQuery) lines.push(`    query: ${t.queryUrl}`);
   }
   const d = e.diagnosis;
   if (d?.status === 'pending') lines.push('  why not: asking Wikidata…');
@@ -149,7 +150,7 @@ export class LoggingChecker implements LinkChecker {
       trace: result.trace ?? [],
       ...(this.diagnose && !result.ok && result.reason === 'NO_RELATIONSHIP' ? { diagnosis: { status: 'pending' as const } } : {}),
     });
-    console.info(`[six-degrees] ${formatEntry(entry, { withQuery: false })}`);
+    console.info(`[six-degrees] ${formatEntry(entry)}`);
     if (entry.diagnosis) void this.explainDeadEnd(entry);
     return result;
   }

@@ -30,6 +30,7 @@ describe('check log', () => {
     expect(text).toContain("COULDN'T CHECK (no strike)");
     expect(text).toContain('wikidata: unavailable in 8.00 s — query.wikidata.org timed out: no answer within 8 s');
     expect(info).toHaveBeenCalledTimes(2);
+    expect(formatEntry({ ...first!, trace: [{ checker: 'wikidata', outcome: 'no_link', ms: 5, queryUrl: 'https://query.wikidata.org/#SELECT' }] })).not.toContain('SELECT');
     info.mockRestore();
   });
 

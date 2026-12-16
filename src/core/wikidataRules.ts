@@ -77,6 +77,12 @@ export const ALLOWED_PROPERTIES: Readonly<Record<string, PropertyRule>> = {
   P175: { type: 'performed_by', reverseType: 'performed', forward: '{s} was performed by {o}.', reverse: '{o} performed {s}.' },
   P170: { type: 'created_by', reverseType: 'created', forward: '{s} was created by {o}.', reverse: '{o} created {s}.' },
   P144: { type: 'based_on', reverseType: 'inspired', forward: '{s} is based on {o}.', reverse: '{o} inspired {s}.' },
+  P4969: { type: 'adapted_into', reverseType: 'based_on', forward: '{o} is based on {s}.', reverse: '{o} is based on {s}.' },
+  P921: { type: 'about', reverseType: 'subject_of', forward: '{s} is about {o}.', reverse: '{s} is about {o}.' },
+  P840: { type: 'set_in', reverseType: 'setting_of', forward: '{s} is set in {o}.', reverse: '{s} is set in {o}.' },
+  P915: { type: 'filmed_in', reverseType: 'filming_location_of', forward: '{s} was filmed in {o}.', reverse: '{s} was filmed in {o}.' },
+  P272: { type: 'produced_by', reverseType: 'produced', forward: '{s} was produced by {o}.', reverse: '{o} produced {s}.' },
+  P674: { type: 'features_character', reverseType: 'character_in', forward: '{o} is a character in {s}.', reverse: '{o} is a character in {s}.' },
   P1441: { type: 'appears_in', reverseType: 'features', forward: '{s} appears in {o}.', reverse: '{o} features {s}.' },
   P138: { type: 'named_after', reverseType: 'namesake_of', forward: '{s} is named after {o}.', reverse: '{o} is the namesake of {s}.' },
   // Space

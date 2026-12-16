@@ -41,6 +41,13 @@ describe('wikidataRules', () => {
     for (const p of ['P31', 'P279', 'P21', 'P106', 'P1412', 'P30']) expect(ALLOWED_PROPERTY_IDS).not.toContain(p);
   });
 
+  it('words facts about creative works', () => {
+    expect(explain('P921', 'forward', 'Troy', 'the Trojan War')!.explanation).toBe('Troy is about the Trojan War.');
+    expect(explain('P840', 'reverse', 'Troy', 'Ancient Greece')!.explanation).toBe('Troy is set in Ancient Greece.');
+    expect(explain('P674', 'forward', 'the Iliad', 'Achilles')!.explanation).toBe('Achilles is a character in the Iliad.');
+    expect(explain('P272', 'reverse', 'Troy', 'Warner Bros.')!.explanation).toBe('Warner Bros. produced Troy.');
+  });
+
   it('does not double the full stop after a name that ends in one', () => {
     expect(explain('P54', 'forward', 'Neymar', 'Paris Saint-Germain F.C.')!.explanation).toBe('Neymar played for Paris Saint-Germain F.C.');
   });
