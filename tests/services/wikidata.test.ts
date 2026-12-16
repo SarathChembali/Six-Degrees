@@ -41,6 +41,11 @@ describe('wikidataRules', () => {
     for (const p of ['P31', 'P279', 'P21', 'P106', 'P1412', 'P30']) expect(ALLOWED_PROPERTY_IDS).not.toContain(p);
   });
 
+  it('links things Wikidata says are the same, like Roman and Greek gods', () => {
+    expect(explain('P460', 'forward', 'Mars', 'Ares')!.explanation).toBe('Mars is identified with Ares.');
+    expect(explain('P460', 'reverse', 'Mars', 'Ares')!.explanation).toBe('Ares is identified with Mars.');
+  });
+
   it('words facts about creative works', () => {
     expect(explain('P921', 'forward', 'Troy', 'the Trojan War')!.explanation).toBe('Troy is about the Trojan War.');
     expect(explain('P840', 'reverse', 'Troy', 'Ancient Greece')!.explanation).toBe('Troy is set in Ancient Greece.');

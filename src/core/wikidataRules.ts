@@ -84,6 +84,8 @@ export const ALLOWED_PROPERTIES: Readonly<Record<string, PropertyRule>> = {
   P272: { type: 'produced_by', reverseType: 'produced', forward: '{s} was produced by {o}.', reverse: '{o} produced {s}.' },
   P674: { type: 'features_character', reverseType: 'character_in', forward: '{o} is a character in {s}.', reverse: '{o} is a character in {s}.' },
   P1441: { type: 'appears_in', reverseType: 'features', forward: '{s} appears in {o}.', reverse: '{o} features {s}.' },
+  // "Said to be the same as": Mars and Ares, Jupiter and Zeus, and other equivalents across cultures.
+  P460: { type: 'same_as', reverseType: 'same_as', forward: '{s} is identified with {o}.', reverse: '{o} is identified with {s}.' },
   P138: { type: 'named_after', reverseType: 'namesake_of', forward: '{s} is named after {o}.', reverse: '{o} is the namesake of {s}.' },
   // Space
   P397: { type: 'orbits', reverseType: 'orbited_by', forward: '{s} orbits {o}.', reverse: '{o} is orbited by {s}.' },
