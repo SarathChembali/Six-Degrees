@@ -1,10 +1,12 @@
 name: Deploy to GitHub Pages
-# Builds the game and publishes it at https://sarathchembali.github.io/Six-Degrees/ on every push to main.
+# One site, two versions, rebuilt whenever either branch changes:
+#   main → https://sarathchembali.github.io/Six-Degrees/       (stable)
+#   dev  → https://sarathchembali.github.io/Six-Degrees/dev/   (testing, before merging to main)
 # One-time setup: repository Settings → Pages → Source: "GitHub Actions".
-# Testing mode (check log): open the site with ?debug at the end of the address; ?debug=off hides it.
+# Testing mode (check log): add ?debug to the address; ?debug=off hides it again.
 on:
   push:
-    branches: [main]
+    branches: [main, dev]
   workflow_dispatch:
 
 permissions:
@@ -21,20 +23,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm test
-      # The site lives under /Six-Degrees/, not at the root of the domain.
-      - run: npm run build -- --base=/Six-Degrees/
+      - name: Build main
+        working-directory: main
+        run: |
+          npm ci
+          npm test
+          npm run build -- --base=/Six-Degrees/
+      - name: Is there a dev branch?
+        id: dev
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}" dev >/dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.dev.outputs.exists == 'true'
+        with:
+          ref: dev
+          path: dev
+      - name: Build dev
+        if: steps.dev.outputs.exists == 'true'
+        working-directory: dev
+        run: |
+          npm ci
+          npm test
+          npm run build -- --base=/Six-Degrees/dev/
+          cp -r dist ../main/dist/dev
       - uses: actions/configure-pages@v5
         with:
           enablement: true # switches Pages on if the token may; otherwise do the one-time setup above
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: main/dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
